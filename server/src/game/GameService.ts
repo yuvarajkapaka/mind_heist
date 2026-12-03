@@ -293,9 +293,11 @@ export class GameService {
         const keep = new Map(room.teams.map((t) => [t.id, t]));
         room.teams = this.makeTeams(next.teamCount).map((t) => keep.get(t.id) ?? t);
         const valid = new Set(room.teams.map((t) => t.id));
+        const countChanged = next.teamCount !== prev.teamCount && prev.teamMode === 'manual';
         for (const id of room.order) {
           const p = room.players[id];
-          if (p.teamId && !valid.has(p.teamId)) p.teamId = null;
+          // A new team count rebalances everyone; the host can fine-tune afterwards.
+          if (countChanged || (p.teamId && !valid.has(p.teamId))) p.teamId = null;
         }
         this.autoAssign(room, true);
       } else {

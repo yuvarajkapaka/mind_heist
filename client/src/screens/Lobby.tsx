@@ -9,7 +9,9 @@ import { leaveRoom, startGame } from '../net/client';
 const HostSetup = lazy(() => import('../components/HostSetup'));
 
 export default function Lobby() {
-  const code = useGame((s) => s.code)!;
+  // Keep the last code: this screen keeps rendering during its exit animation after a reset.
+  const liveCode = useGame((s) => s.code);
+  const [code] = useState(liveCode ?? '');
   const isHost = useGame(selectIsHost);
   const count = useGame((s) => s.order.length);
   const settings = useGame((s) => s.settings);

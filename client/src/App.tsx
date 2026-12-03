@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect, type ComponentType, type LazyExoticComponent } from 'react';
+import { Component, lazy, Suspense, useEffect, type ComponentType, type LazyExoticComponent, type ReactNode } from 'react';
 import { AnimatePresence, m } from 'motion/react';
 import { useGame } from './state/game';
 import { useFx } from './state/fx';
@@ -67,9 +67,11 @@ export function App() {
           {restoring ? (
             <Loader label="Rejoining your heist…" />
           ) : (
-            <Suspense fallback={<Loader />}>
-              <Current />
-            </Suspense>
+            <Boundary>
+              <Suspense fallback={<Loader />}>
+                <Current />
+              </Suspense>
+            </Boundary>
           )}
         </m.main>
       </AnimatePresence>
@@ -78,6 +80,31 @@ export function App() {
       <ConnBadge />
     </>
   );
+}
+
+/** Never leave a blank page: show a way back instead. */
+class Boundary extends Component<{ children: ReactNode }, { err: Error | null }> {
+  state = { err: null as Error | null };
+  static getDerivedStateFromError(err: Error) {
+    return { err };
+  }
+  componentDidCatch(err: Error) {
+    console.error('[MIND HEIST] screen crashed', err);
+  }
+  render() {
+    if (!this.state.err) return this.props.children;
+    return (
+      <div className="grid min-h-dvh place-items-center p-6 text-center">
+        <div className="panel flex max-w-xs flex-col gap-3 p-5">
+          <p className="font-display text-lg text-danger">Signal lost</p>
+          <p className="font-mono text-xs text-dim">Something glitched on this screen.</p>
+          <button className="h-11 rounded-xl bg-cyan font-display text-sm uppercase text-ink" onClick={() => location.reload()}>
+            Reload
+          </button>
+        </div>
+      </div>
+    );
+  }
 }
 
 function Loader({ label }: { label?: string }) {

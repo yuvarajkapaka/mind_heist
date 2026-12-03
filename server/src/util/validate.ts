@@ -7,6 +7,9 @@ export function cleanText(s: string): string {
   return s.replace(CONTROL, '').replace(/\s+/g, ' ').trim();
 }
 
+/** Integration tests run rounds with a few-second timer. Never set MH_TEST in production. */
+const MIN_TIMER = process.env.MH_TEST === '1' ? 2 : LIMITS.MIN_TIMER;
+
 const codeRe = new RegExp(`^[${ROOM_CODE_ALPHABET}]{${LIMITS.ROOM_CODE_LEN}}$`);
 
 export const nameSchema = z
@@ -30,7 +33,7 @@ export const schemas = {
   settings: z
     .object({
       rounds: z.number().int().min(LIMITS.MIN_ROUNDS).max(LIMITS.MAX_ROUNDS),
-      timerSec: z.number().int().min(LIMITS.MIN_TIMER).max(LIMITS.MAX_TIMER),
+      timerSec: z.number().int().min(MIN_TIMER).max(LIMITS.MAX_TIMER),
       teamMode: z.enum(['auto', 'manual']),
       teamCount: z.number().int().min(LIMITS.MIN_TEAMS).max(LIMITS.MAX_TEAMS),
       puzzleTypes: z.array(z.enum(PUZZLE_TYPES as [PuzzleType, ...PuzzleType[]])).min(1).max(PUZZLE_TYPES.length),
