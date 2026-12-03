@@ -74,7 +74,7 @@ const RoundHeader = memo(function RoundHeader({ accent, teamName }: { accent: st
         <p className="label truncate">
           Round {round.index + 1}/{round.total} · {meta.icon} {meta.name}
         </p>
-        <h1 className="truncate font-display text-lg leading-tight">{round.title}</h1>
+        <h1 className="line-clamp-2 font-display text-lg leading-tight">{round.title}</h1>
         {multi && teamName && (
           <p className="truncate font-mono text-xs" style={{ color: accent }}>
             ● {teamName}
