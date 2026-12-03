@@ -29,7 +29,9 @@ const clientDist = [path.resolve(here, '../../client/dist'), path.resolve(here, 
   existsSync(path.join(p, 'index.html')),
 );
 if (clientDist) {
-  app.use(express.static(clientDist, { maxAge: '1y', index: false, immutable: true }));
+  // Hashed bundles cache forever; fonts/favicon for a day; index.html is never cached.
+  app.use('/assets', express.static(path.join(clientDist, 'assets'), { maxAge: '1y', immutable: true }));
+  app.use(express.static(clientDist, { maxAge: '1d', index: false }));
   app.get(/^(?!\/socket\.io).*/, (_req, res) => {
     res.setHeader('Cache-Control', 'no-cache');
     res.sendFile(path.join(clientDist, 'index.html'));

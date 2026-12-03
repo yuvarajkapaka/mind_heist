@@ -75,7 +75,7 @@ export function App() {
           )}
         </m.main>
       </AnimatePresence>
-      <VaultDoors trigger={key} />
+      <VaultDoors trigger={isBigScreen ? `screen-${phase ?? 'lobby'}` : key} />
       <Toasts />
       <ConnBadge />
     </>

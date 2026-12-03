@@ -3,6 +3,7 @@ import { m } from 'motion/react';
 import type { FinalStanding } from '@shared';
 import { Button, Screen } from '../components/ui';
 import { CountUp, Scoreboard } from '../components/Scoreboard';
+import { Podium } from '../components/Podium';
 import { selectIsHost, useGame } from '../state/game';
 import { leaveRoom, playAgain } from '../net/client';
 import { isReduced } from '../state/fx';
@@ -74,43 +75,6 @@ export default function Final() {
         )}
       </div>
     </Screen>
-  );
-}
-
-const PODIUM = [
-  { place: 1, h: 'h-36', order: 'order-2', delay: 0.9, medal: '🥇' },
-  { place: 2, h: 'h-28', order: 'order-1', delay: 0.5, medal: '🥈' },
-  { place: 3, h: 'h-20', order: 'order-3', delay: 0.2, medal: '🥉' },
-];
-
-/** Podium blocks rise (translateY) from below, 3rd -> 2nd -> 1st. */
-function Podium({ standings }: { standings: FinalStanding[] }) {
-  return (
-    <div className={`mx-auto grid w-full items-end gap-2 overflow-hidden pt-4 ${standings.length >= 3 ? 'grid-cols-3' : 'max-w-[16rem] grid-cols-2'}`}>
-      {PODIUM.filter((p) => standings[p.place - 1]).map(({ place, h, order, delay, medal }) => {
-        const s = standings[place - 1];
-        return (
-          <div key={place} className={`flex flex-col items-center gap-2 ${order}`}>
-            <m.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: delay + 0.5 }} className="text-center">
-              <div className="text-2xl">{medal}</div>
-              <div className="max-w-[6.5rem] truncate font-display text-xs" style={{ color: s.color }}>
-                {s.name}
-              </div>
-              <CountUp to={s.score} delay={(delay + 0.5) * 1000} className="font-mono text-sm font-bold" />
-            </m.div>
-            <m.div
-              className={`w-full ${h} rounded-t-xl border-x border-t`}
-              style={{ background: `linear-gradient(180deg, ${s.color}55, ${s.color}08)`, borderColor: `${s.color}88` }}
-              initial={{ y: '110%' }}
-              animate={{ y: 0 }}
-              transition={{ delay, type: 'spring', stiffness: 140, damping: 18 }}
-            >
-              <div className="pt-2 text-center font-display text-3xl text-white/80">{place}</div>
-            </m.div>
-          </div>
-        );
-      })}
-    </div>
   );
 }
 

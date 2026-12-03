@@ -22,7 +22,7 @@ export const Reels = memo(function Reels({
   const reduced = useFx((s) => s.reduced);
   const reels = useMemo(
     () =>
-      value.split('').map((ch) => {
+      (value ?? '').split('').map((ch) => {
         const strip = Array.from({ length: SPIN }, () => alphabet[Math.floor(Math.random() * alphabet.length)]);
         strip.push(ch);
         return strip;
@@ -31,7 +31,7 @@ export const Reels = memo(function Reels({
   );
   const end = `-${(SPIN / (SPIN + 1)) * 100}%`;
   return (
-    <div className={`flex gap-[0.12em] font-mono font-bold ${className}`} aria-label={value.split('').join(' ')} role="img">
+    <div className={`flex gap-[0.12em] font-mono font-bold ${className}`} aria-label={(value ?? '').split('').join(' ')} role="img">
       {reels.map((strip, i) => (
         <div
           key={i}

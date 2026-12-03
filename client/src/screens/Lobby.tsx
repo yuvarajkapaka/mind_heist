@@ -1,4 +1,4 @@
-import { lazy, memo, Suspense, useState } from 'react';
+import { lazy, memo, Suspense, useRef, useState } from 'react';
 import { AnimatePresence, m } from 'motion/react';
 import { LIMITS, PUZZLE_META } from '@shared';
 import { Avatar, Button, Logo, Screen } from '../components/ui';
@@ -11,7 +11,9 @@ const HostSetup = lazy(() => import('../components/HostSetup'));
 export default function Lobby() {
   // Keep the last code: this screen keeps rendering during its exit animation after a reset.
   const liveCode = useGame((s) => s.code);
-  const [code] = useState(liveCode ?? '');
+  const kept = useRef(liveCode ?? '');
+  if (liveCode) kept.current = liveCode;
+  const code = kept.current;
   const isHost = useGame(selectIsHost);
   const count = useGame((s) => s.order.length);
   const settings = useGame((s) => s.settings);

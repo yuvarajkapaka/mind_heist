@@ -1,0 +1,14 @@
+# Render blueprint: the game server (Socket.io needs a long-lived process, so not serverless).
+services:
+  - type: web
+    name: mind-heist-server
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build -w server
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: CLIENT_ORIGIN
+        sync: false
