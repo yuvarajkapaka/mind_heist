@@ -138,6 +138,7 @@ export class HubSocket {
     if (!Array.isArray(m) || typeof m[0] !== 'string') return this.kill(1003, 'bad frame');
     const ev = m[0];
     if (ev === '#ping') return this.raw('["#pong"]');
+    if (ev === '#bye') return this.kill(1000, 'bye');
     if (ev.startsWith('#') || ev === 'disconnect' || ev === 'connection') return;
     const list = this.handlers.get(ev);
     const args: unknown[] = Array.isArray(m[1]) ? m[1].slice(0, 4) : [];
@@ -154,14 +155,14 @@ export class HubSocket {
     for (const fn of list) this.run(ev, fn, args);
   }
 
-  /** Binary or otherwise unusable input. */
+  /** Close from our side without telling the client to stay away (bad input, idle, client's own #bye). */
   kill(code = 1003, reason = 'bad frame') {
     try {
       this.conn.close(code, reason);
     } catch {
       /* ignore */
     }
-    this.closed('transport close');
+    this.closed(reason === 'bye' ? 'client namespace disconnect' : 'transport close');
   }
 
   /** The transport is gone (client closed, network drop, idle). Idempotent. */

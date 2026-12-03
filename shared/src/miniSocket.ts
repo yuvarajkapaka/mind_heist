@@ -201,6 +201,8 @@ export class MiniSocket<L extends { [K in keyof L]: Fn }, E extends { [K in keyo
   disconnect(): this {
     this.wanted = false;
     clearTimeout(this.retryTimer);
+    // Say goodbye first: proxies can hold the TCP close for seconds, the frame arrives at once.
+    if (this.ws && this.connected) this.ws.send('["#bye"]');
     if (this.ws) this.drop('io client disconnect');
     return this;
   }

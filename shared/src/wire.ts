@@ -5,6 +5,7 @@
  *
  *   client -> server   [event, args[], ackId?]     (ackId: the server answers with #ack)
  *                      ['#ping']
+ *                      ['#bye']                    (client is leaving; close right away)
  *   server -> client   [event, payload]
  *                      ['#ack', ackId, result]
  *                      ['#pong']
