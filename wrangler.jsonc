@@ -1,7 +1,8 @@
 // Cloudflare deploy: one Worker serves the built client (Workers Static Assets) and runs the
 // game in a Durable Object. Build: `npm ci && npm run build -w client`, then `npx wrangler deploy`.
 {
-  "name": "mind-heist",
+  // Served at https://play.mindheist.workers.dev (<name>.<account subdomain>.workers.dev).
+  "name": "play",
   "main": "server/src/cf/worker.ts",
   "tsconfig": "server/tsconfig.json",
   "compatibility_date": "2026-11-01",
@@ -17,5 +18,8 @@
   },
   // SQLite-backed Durable Objects are available on the Workers free plan.
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["GameHub"] }],
+  "workers_dev": true,
+  // Branch preview URLs would share the production Durable Object, so keep them off.
+  "preview_urls": false,
   "observability": { "enabled": true }
 }

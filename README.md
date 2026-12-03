@@ -82,7 +82,7 @@ The game needs a long-lived process (or a Durable Object) for its websockets and
 From the dashboard (auto-deploys on push):
 1. Cloudflare dashboard → **Workers & Pages → Create → Import a repository** → pick this repo.
 2. Build command: `npm run build -w client`. Deploy command: `npx wrangler deploy`. Root directory: `/`.
-3. Deploy, then open `https://mind-heist.<your-subdomain>.workers.dev`.
+3. Deploy, then open `https://play.<your-subdomain>.workers.dev` (the Worker is named `play` in `wrangler.jsonc`; the subdomain is your account's workers.dev subdomain, changeable under Workers & Pages → Account details).
 
 From your terminal:
 ```bash
