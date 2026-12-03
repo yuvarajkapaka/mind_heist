@@ -10,6 +10,7 @@ import { selectIsHost, toLocal, useGame } from '../state/game';
 import { useFx } from '../state/fx';
 import { nextRound, requestHint, submitAnswer } from '../net/client';
 import { buzz } from '../fx/feedback';
+import { COPY } from '../lib/copy';
 import { celebrate, alarm } from '../fx/effects';
 
 export default function Round() {
@@ -237,12 +238,13 @@ function Lockout({ until, now }: { until: number; now: number }) {
 }
 
 function Solved({ accent }: { accent: string }) {
+  const type = useGame((s) => s.round?.type ?? 'vault');
   const last = useGame((s) => s.lastAnswer);
   const multi = useGame((s) => s.teams.length > 1);
   return (
     <m.div initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} className="flex flex-col items-center gap-1 py-6 text-center">
       <span className="text-4xl">🔓</span>
-      <p className="font-display text-2xl text-gold">Vault cracked!</p>
+      <p className="font-display text-2xl text-gold">{COPY[type].solved}</p>
       {last?.correct && (
         <p className="font-mono text-sm text-dim">
           by <span style={{ color: accent }}>{last.byName}</span> · <span className="text-gold">+{last.points} pts</span>

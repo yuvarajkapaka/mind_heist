@@ -6,6 +6,7 @@ import { AnswerReveal } from '../components/AnswerReveal';
 import { CountUp, Scoreboard } from '../components/Scoreboard';
 import { selectIsHost, useGame } from '../state/game';
 import { nextRound } from '../net/client';
+import { COPY } from '../lib/copy';
 
 const secs = (ms: number | null) => (ms == null ? '—' : `${(ms / 1000).toFixed(1)}s`);
 
@@ -41,7 +42,7 @@ export default function RoundResult() {
             <h1 className="font-display text-3xl text-gold">Cracked in {secs(winner!.solveMs)}</h1>
           )
         ) : (
-          <h1 className="font-display text-3xl text-danger">The vault held.</h1>
+          <h1 className="font-display text-3xl text-danger">{COPY[r.type].failed}</h1>
         )}
       </m.header>
 

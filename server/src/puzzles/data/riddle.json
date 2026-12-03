@@ -1,0 +1,146 @@
+[
+  {
+    "id": "riddle-001",
+    "title": "The Silent Tail",
+    "lines": [
+      "I follow you all day but never make a sound.",
+      "Bright light makes me sharp; midnight makes me vanish.",
+      "I copy every move you make, yet I'm never truly there.",
+      "Step into the sun and I'll be right behind you."
+    ],
+    "answers": ["shadow"],
+    "hint": "You've had one your whole life."
+  },
+  {
+    "id": "riddle-002",
+    "title": "Voice in the Canyon",
+    "lines": [
+      "I speak without a mouth and hear without ears.",
+      "Shout across a canyon and I'll shout right back.",
+      "I have no body, but sound brings me to life.",
+      "The last word is always mine — I just borrow yours."
+    ],
+    "answers": ["echo"],
+    "hint": "Mountains and empty halls are full of me."
+  },
+  {
+    "id": "riddle-003",
+    "title": "The Hacker's Toolkit",
+    "lines": [
+      "I have keys, but I open no locks.",
+      "I have a space, but no room inside.",
+      "You can enter, but you can never go in.",
+      "Every hacker in the movies hammers on me."
+    ],
+    "answers": ["keyboard", "computer keyboard"],
+    "hint": "You might be touching one right now."
+  },
+  {
+    "id": "riddle-004",
+    "title": "Pocket World",
+    "lines": [
+      "I have cities, but no houses.",
+      "I have mountains, but no trees.",
+      "I have water, but no fish.",
+      "Fold me up and the whole world fits in your pocket."
+    ],
+    "answers": ["map", "atlas"],
+    "hint": "Every heist crew pins one to the wall."
+  },
+  {
+    "id": "riddle-005",
+    "title": "The Trail",
+    "lines": [
+      "The more you take, the more you leave behind.",
+      "Thieves try very hard to make theirs silent.",
+      "Snow and mud keep a record of every one.",
+      "Count them on a dark staircase."
+    ],
+    "answers": ["footsteps", "footstep", "steps", "footprints"],
+    "hint": "You make them walking."
+  },
+  {
+    "id": "riddle-006",
+    "title": "Burning Wick",
+    "lines": [
+      "I'm tall when I'm young and short when I'm old.",
+      "Give me a flame and I'll give you light.",
+      "Every hour I weep a little wax.",
+      "One breath and my night is over."
+    ],
+    "answers": ["candle"],
+    "hint": "Birthday cakes have a few."
+  },
+  {
+    "id": "riddle-007",
+    "title": "Loose Lips",
+    "lines": [
+      "If you have me, you want to share me.",
+      "If you share me, you no longer have me.",
+      "Every heist begins with one.",
+      "Whisper me once and I start to spread."
+    ],
+    "answers": ["secret", "a secret"],
+    "hint": "Spies trade in them."
+  },
+  {
+    "id": "riddle-008",
+    "title": "The Guard's Wish",
+    "lines": [
+      "Say my name and I disappear.",
+      "The vault guard hopes I'm never broken.",
+      "Libraries are full of me.",
+      "They say I'm golden."
+    ],
+    "answers": ["silence"],
+    "hint": "Shh."
+  },
+  {
+    "id": "riddle-009",
+    "title": "Countdown",
+    "lines": [
+      "I fly without wings.",
+      "I run, yet I have no legs.",
+      "You can waste me, kill me, or save me — but never stop me.",
+      "Every clock in this room is trying to measure me."
+    ],
+    "answers": ["time"],
+    "hint": "Your round timer is eating it."
+  },
+  {
+    "id": "riddle-010",
+    "title": "The Tunnel",
+    "lines": [
+      "The more you take from me, the bigger I get.",
+      "Diggers make me; tunnels are my longest kind.",
+      "I'm empty by definition.",
+      "Patch me up and I'm gone."
+    ],
+    "answers": ["hole", "a hole", "pit"],
+    "hint": "Golfers aim for one."
+  },
+  {
+    "id": "riddle-011",
+    "title": "Night Shift",
+    "lines": [
+      "The more of me there is, the less you see.",
+      "I fall every evening without making a sound.",
+      "A single match can push me back.",
+      "Cat burglars love to work inside me."
+    ],
+    "answers": ["darkness", "dark", "the dark", "night"],
+    "hint": "Turn off the lights."
+  },
+  {
+    "id": "riddle-012",
+    "title": "Heads or Tails",
+    "lines": [
+      "I have a head and a tail, but no body.",
+      "Flip me to settle an argument.",
+      "I jingle in pockets and pile up in vaults.",
+      "I'm round, metal, and easy to spend."
+    ],
+    "answers": ["coin", "a coin"],
+    "hint": "Pirates count them by the chestful."
+  }
+]

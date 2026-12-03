@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { mulberry32 } from '../src/util/random';
 import { checkVault, generateVault, type VaultPuzzle } from '../src/puzzles/vault';
+import { checkMap, generateMap, type MapPuzzle } from '../src/puzzles/map';
 
 const dataDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../src/puzzles/data');
 const write = (file: string, data: unknown) => writeFileSync(path.join(dataDir, file), JSON.stringify(data, null, 2) + '\n');
@@ -59,3 +60,30 @@ for (const p of vault) {
 }
 write('vault.json', vault);
 console.log(`vault.json: ${vault.length} puzzles`);
+
+/* ---------- Split Map ---------- */
+const MAP_TITLES = [
+  'Skull Cove',
+  'Parrot Atoll',
+  'Smuggler Sands',
+  'Volcano Key',
+  'Crocodile Creek',
+  'Mutiny Reef',
+  'Lantern Isle',
+  'Rumrunner Bay',
+  'Coral Crown',
+  'Ghost Lagoon',
+  'Driftwood Spit',
+  'Cutlass Point',
+];
+const maps: MapPuzzle[] = [];
+for (let i = 0, seed = 5000; maps.length < MAP_TITLES.length; seed++) {
+  const p = generateMap(mulberry32(seed), `map-${String(i + 1).padStart(3, '0')}`, MAP_TITLES[i]);
+  if (!p) continue;
+  const err = checkMap(p);
+  if (err) throw new Error(err);
+  maps.push(p);
+  i++;
+}
+write('map.json', maps);
+console.log(`map.json: ${maps.length} puzzles`);

@@ -1,0 +1,925 @@
+[
+  {
+    "id": "map-001",
+    "title": "Skull Cove",
+    "treasure": "F5",
+    "landmarks": [
+      {
+        "id": "parrot",
+        "cell": "D1",
+        "icon": "🦜",
+        "name": "Parrot"
+      },
+      {
+        "id": "fountain",
+        "cell": "A2",
+        "icon": "⛲",
+        "name": "Fountain"
+      },
+      {
+        "id": "anchor",
+        "cell": "E3",
+        "icon": "⚓",
+        "name": "Anchor"
+      },
+      {
+        "id": "boulder",
+        "cell": "G3",
+        "icon": "🪨",
+        "name": "Boulder"
+      },
+      {
+        "id": "volcano",
+        "cell": "A6",
+        "icon": "🌋",
+        "name": "Volcano"
+      },
+      {
+        "id": "hut",
+        "cell": "C5",
+        "icon": "🛖",
+        "name": "Hut"
+      },
+      {
+        "id": "cactus",
+        "cell": "H6",
+        "icon": "🌵",
+        "name": "Cactus"
+      },
+      {
+        "id": "tent",
+        "cell": "G6",
+        "icon": "⛺",
+        "name": "Tent"
+      }
+    ],
+    "clues": [
+      {
+        "t": "dir",
+        "lm": "cactus",
+        "dir": "W"
+      },
+      {
+        "t": "dir",
+        "lm": "tent",
+        "dir": "N"
+      },
+      {
+        "t": "dist",
+        "lm": "tent",
+        "d": 2
+      },
+      {
+        "t": "quad",
+        "q": "SE"
+      }
+    ]
+  },
+  {
+    "id": "map-002",
+    "title": "Parrot Atoll",
+    "treasure": "D1",
+    "landmarks": [
+      {
+        "id": "volcano",
+        "cell": "B1",
+        "icon": "🌋",
+        "name": "Volcano"
+      },
+      {
+        "id": "croc",
+        "cell": "D2",
+        "icon": "🐊",
+        "name": "Croc"
+      },
+      {
+        "id": "bones",
+        "cell": "E1",
+        "icon": "🦴",
+        "name": "Bones"
+      },
+      {
+        "id": "parrot",
+        "cell": "G3",
+        "icon": "🦜",
+        "name": "Parrot"
+      },
+      {
+        "id": "anchor",
+        "cell": "C7",
+        "icon": "⚓",
+        "name": "Anchor"
+      },
+      {
+        "id": "skull",
+        "cell": "C6",
+        "icon": "💀",
+        "name": "Skull"
+      },
+      {
+        "id": "statue",
+        "cell": "G7",
+        "icon": "🗿",
+        "name": "Statue"
+      },
+      {
+        "id": "boulder",
+        "cell": "G8",
+        "icon": "🪨",
+        "name": "Boulder"
+      }
+    ],
+    "clues": [
+      {
+        "t": "dist",
+        "lm": "anchor",
+        "d": 7
+      },
+      {
+        "t": "quad",
+        "q": "NE",
+        "not": true
+      },
+      {
+        "t": "dir",
+        "lm": "volcano",
+        "dir": "E"
+      },
+      {
+        "t": "dir",
+        "lm": "parrot",
+        "dir": "W"
+      }
+    ]
+  },
+  {
+    "id": "map-003",
+    "title": "Smuggler Sands",
+    "treasure": "H5",
+    "landmarks": [
+      {
+        "id": "boulder",
+        "cell": "C4",
+        "icon": "🪨",
+        "name": "Boulder"
+      },
+      {
+        "id": "croc",
+        "cell": "C1",
+        "icon": "🐊",
+        "name": "Croc"
+      },
+      {
+        "id": "mushroom",
+        "cell": "G1",
+        "icon": "🍄",
+        "name": "Mushroom"
+      },
+      {
+        "id": "tent",
+        "cell": "H2",
+        "icon": "⛺",
+        "name": "Tent"
+      },
+      {
+        "id": "campfire",
+        "cell": "D6",
+        "icon": "🔥",
+        "name": "Campfire"
+      },
+      {
+        "id": "volcano",
+        "cell": "B5",
+        "icon": "🌋",
+        "name": "Volcano"
+      },
+      {
+        "id": "anchor",
+        "cell": "G7",
+        "icon": "⚓",
+        "name": "Anchor"
+      },
+      {
+        "id": "hut",
+        "cell": "F6",
+        "icon": "🛖",
+        "name": "Hut"
+      }
+    ],
+    "clues": [
+      {
+        "t": "dir",
+        "lm": "campfire",
+        "dir": "N"
+      },
+      {
+        "t": "quad",
+        "q": "SW",
+        "not": true
+      },
+      {
+        "t": "dist",
+        "lm": "hut",
+        "d": 3
+      },
+      {
+        "t": "dir",
+        "lm": "boulder",
+        "dir": "S"
+      }
+    ]
+  },
+  {
+    "id": "map-004",
+    "title": "Volcano Key",
+    "treasure": "C8",
+    "landmarks": [
+      {
+        "id": "statue",
+        "cell": "B4",
+        "icon": "🗿",
+        "name": "Statue"
+      },
+      {
+        "id": "cactus",
+        "cell": "A1",
+        "icon": "🌵",
+        "name": "Cactus"
+      },
+      {
+        "id": "parrot",
+        "cell": "F4",
+        "icon": "🦜",
+        "name": "Parrot"
+      },
+      {
+        "id": "campfire",
+        "cell": "E3",
+        "icon": "🔥",
+        "name": "Campfire"
+      },
+      {
+        "id": "boulder",
+        "cell": "D5",
+        "icon": "🪨",
+        "name": "Boulder"
+      },
+      {
+        "id": "hut",
+        "cell": "C6",
+        "icon": "🛖",
+        "name": "Hut"
+      },
+      {
+        "id": "anchor",
+        "cell": "H5",
+        "icon": "⚓",
+        "name": "Anchor"
+      },
+      {
+        "id": "bones",
+        "cell": "E7",
+        "icon": "🦴",
+        "name": "Bones"
+      }
+    ],
+    "clues": [
+      {
+        "t": "dir",
+        "lm": "boulder",
+        "dir": "W"
+      },
+      {
+        "t": "dir",
+        "lm": "statue",
+        "dir": "E"
+      },
+      {
+        "t": "dir",
+        "lm": "parrot",
+        "dir": "S"
+      },
+      {
+        "t": "dist",
+        "lm": "hut",
+        "d": 2
+      }
+    ]
+  },
+  {
+    "id": "map-005",
+    "title": "Crocodile Creek",
+    "treasure": "E6",
+    "landmarks": [
+      {
+        "id": "statue",
+        "cell": "C1",
+        "icon": "🗿",
+        "name": "Statue"
+      },
+      {
+        "id": "boulder",
+        "cell": "B3",
+        "icon": "🪨",
+        "name": "Boulder"
+      },
+      {
+        "id": "tower",
+        "cell": "F3",
+        "icon": "🗼",
+        "name": "Tower"
+      },
+      {
+        "id": "campfire",
+        "cell": "E4",
+        "icon": "🔥",
+        "name": "Campfire"
+      },
+      {
+        "id": "volcano",
+        "cell": "C8",
+        "icon": "🌋",
+        "name": "Volcano"
+      },
+      {
+        "id": "palm",
+        "cell": "C5",
+        "icon": "🌴",
+        "name": "Palm"
+      },
+      {
+        "id": "cactus",
+        "cell": "G7",
+        "icon": "🌵",
+        "name": "Cactus"
+      },
+      {
+        "id": "anchor",
+        "cell": "F5",
+        "icon": "⚓",
+        "name": "Anchor"
+      }
+    ],
+    "clues": [
+      {
+        "t": "dist",
+        "lm": "volcano",
+        "d": 4
+      },
+      {
+        "t": "dir",
+        "lm": "palm",
+        "dir": "S"
+      },
+      {
+        "t": "dir",
+        "lm": "anchor",
+        "dir": "W"
+      },
+      {
+        "t": "quad",
+        "q": "SW",
+        "not": true
+      }
+    ]
+  },
+  {
+    "id": "map-006",
+    "title": "Mutiny Reef",
+    "treasure": "G4",
+    "landmarks": [
+      {
+        "id": "tent",
+        "cell": "B4",
+        "icon": "⛺",
+        "name": "Tent"
+      },
+      {
+        "id": "statue",
+        "cell": "C1",
+        "icon": "🗿",
+        "name": "Statue"
+      },
+      {
+        "id": "hut",
+        "cell": "F3",
+        "icon": "🛖",
+        "name": "Hut"
+      },
+      {
+        "id": "bones",
+        "cell": "E2",
+        "icon": "🦴",
+        "name": "Bones"
+      },
+      {
+        "id": "anchor",
+        "cell": "D7",
+        "icon": "⚓",
+        "name": "Anchor"
+      },
+      {
+        "id": "palm",
+        "cell": "C5",
+        "icon": "🌴",
+        "name": "Palm"
+      },
+      {
+        "id": "mushroom",
+        "cell": "E6",
+        "icon": "🍄",
+        "name": "Mushroom"
+      },
+      {
+        "id": "cactus",
+        "cell": "G8",
+        "icon": "🌵",
+        "name": "Cactus"
+      }
+    ],
+    "clues": [
+      {
+        "t": "dir",
+        "lm": "anchor",
+        "dir": "N"
+      },
+      {
+        "t": "dir",
+        "lm": "statue",
+        "dir": "S"
+      },
+      {
+        "t": "quad",
+        "q": "SE",
+        "not": true
+      },
+      {
+        "t": "dist",
+        "lm": "tent",
+        "d": 5
+      }
+    ]
+  },
+  {
+    "id": "map-007",
+    "title": "Lantern Isle",
+    "treasure": "A2",
+    "landmarks": [
+      {
+        "id": "anchor",
+        "cell": "A1",
+        "icon": "⚓",
+        "name": "Anchor"
+      },
+      {
+        "id": "volcano",
+        "cell": "D4",
+        "icon": "🌋",
+        "name": "Volcano"
+      },
+      {
+        "id": "campfire",
+        "cell": "H2",
+        "icon": "🔥",
+        "name": "Campfire"
+      },
+      {
+        "id": "cactus",
+        "cell": "E3",
+        "icon": "🌵",
+        "name": "Cactus"
+      },
+      {
+        "id": "mushroom",
+        "cell": "C8",
+        "icon": "🍄",
+        "name": "Mushroom"
+      },
+      {
+        "id": "palm",
+        "cell": "B6",
+        "icon": "🌴",
+        "name": "Palm"
+      },
+      {
+        "id": "fountain",
+        "cell": "H5",
+        "icon": "⛲",
+        "name": "Fountain"
+      },
+      {
+        "id": "boulder",
+        "cell": "G5",
+        "icon": "🪨",
+        "name": "Boulder"
+      }
+    ],
+    "clues": [
+      {
+        "t": "dir",
+        "lm": "fountain",
+        "dir": "N"
+      },
+      {
+        "t": "dist",
+        "lm": "volcano",
+        "d": 5
+      },
+      {
+        "t": "dist",
+        "lm": "cactus",
+        "d": 5
+      },
+      {
+        "t": "dir",
+        "lm": "anchor",
+        "dir": "S"
+      }
+    ]
+  },
+  {
+    "id": "map-008",
+    "title": "Rumrunner Bay",
+    "treasure": "H5",
+    "landmarks": [
+      {
+        "id": "volcano",
+        "cell": "C1",
+        "icon": "🌋",
+        "name": "Volcano"
+      },
+      {
+        "id": "bones",
+        "cell": "B1",
+        "icon": "🦴",
+        "name": "Bones"
+      },
+      {
+        "id": "croc",
+        "cell": "F3",
+        "icon": "🐊",
+        "name": "Croc"
+      },
+      {
+        "id": "mushroom",
+        "cell": "E2",
+        "icon": "🍄",
+        "name": "Mushroom"
+      },
+      {
+        "id": "parrot",
+        "cell": "C5",
+        "icon": "🦜",
+        "name": "Parrot"
+      },
+      {
+        "id": "cactus",
+        "cell": "D7",
+        "icon": "🌵",
+        "name": "Cactus"
+      },
+      {
+        "id": "boulder",
+        "cell": "E5",
+        "icon": "🪨",
+        "name": "Boulder"
+      },
+      {
+        "id": "fountain",
+        "cell": "G7",
+        "icon": "⛲",
+        "name": "Fountain"
+      }
+    ],
+    "clues": [
+      {
+        "t": "dist",
+        "lm": "cactus",
+        "d": 6
+      },
+      {
+        "t": "dir",
+        "lm": "volcano",
+        "dir": "E"
+      },
+      {
+        "t": "dir",
+        "lm": "volcano",
+        "dir": "S"
+      },
+      {
+        "t": "quad",
+        "q": "NE",
+        "not": true
+      }
+    ]
+  },
+  {
+    "id": "map-009",
+    "title": "Coral Crown",
+    "treasure": "D5",
+    "landmarks": [
+      {
+        "id": "anchor",
+        "cell": "B1",
+        "icon": "⚓",
+        "name": "Anchor"
+      },
+      {
+        "id": "croc",
+        "cell": "C4",
+        "icon": "🐊",
+        "name": "Croc"
+      },
+      {
+        "id": "tent",
+        "cell": "G2",
+        "icon": "⛺",
+        "name": "Tent"
+      },
+      {
+        "id": "fountain",
+        "cell": "E4",
+        "icon": "⛲",
+        "name": "Fountain"
+      },
+      {
+        "id": "tower",
+        "cell": "D8",
+        "icon": "🗼",
+        "name": "Tower"
+      },
+      {
+        "id": "palm",
+        "cell": "B6",
+        "icon": "🌴",
+        "name": "Palm"
+      },
+      {
+        "id": "bones",
+        "cell": "H7",
+        "icon": "🦴",
+        "name": "Bones"
+      },
+      {
+        "id": "mushroom",
+        "cell": "H5",
+        "icon": "🍄",
+        "name": "Mushroom"
+      }
+    ],
+    "clues": [
+      {
+        "t": "dist",
+        "lm": "palm",
+        "d": 3
+      },
+      {
+        "t": "quad",
+        "q": "SE",
+        "not": true
+      },
+      {
+        "t": "dir",
+        "lm": "bones",
+        "dir": "N"
+      },
+      {
+        "t": "dir",
+        "lm": "croc",
+        "dir": "S"
+      }
+    ]
+  },
+  {
+    "id": "map-010",
+    "title": "Ghost Lagoon",
+    "treasure": "D1",
+    "landmarks": [
+      {
+        "id": "statue",
+        "cell": "A2",
+        "icon": "🗿",
+        "name": "Statue"
+      },
+      {
+        "id": "hut",
+        "cell": "C4",
+        "icon": "🛖",
+        "name": "Hut"
+      },
+      {
+        "id": "mushroom",
+        "cell": "F3",
+        "icon": "🍄",
+        "name": "Mushroom"
+      },
+      {
+        "id": "cactus",
+        "cell": "F4",
+        "icon": "🌵",
+        "name": "Cactus"
+      },
+      {
+        "id": "palm",
+        "cell": "A8",
+        "icon": "🌴",
+        "name": "Palm"
+      },
+      {
+        "id": "parrot",
+        "cell": "C5",
+        "icon": "🦜",
+        "name": "Parrot"
+      },
+      {
+        "id": "tower",
+        "cell": "E5",
+        "icon": "🗼",
+        "name": "Tower"
+      },
+      {
+        "id": "volcano",
+        "cell": "F5",
+        "icon": "🌋",
+        "name": "Volcano"
+      }
+    ],
+    "clues": [
+      {
+        "t": "dist",
+        "lm": "mushroom",
+        "d": 4
+      },
+      {
+        "t": "quad",
+        "q": "SW",
+        "not": true
+      },
+      {
+        "t": "dir",
+        "lm": "tower",
+        "dir": "W"
+      },
+      {
+        "t": "dir",
+        "lm": "hut",
+        "dir": "E"
+      }
+    ]
+  },
+  {
+    "id": "map-011",
+    "title": "Driftwood Spit",
+    "treasure": "G5",
+    "landmarks": [
+      {
+        "id": "palm",
+        "cell": "D3",
+        "icon": "🌴",
+        "name": "Palm"
+      },
+      {
+        "id": "boulder",
+        "cell": "C4",
+        "icon": "🪨",
+        "name": "Boulder"
+      },
+      {
+        "id": "anchor",
+        "cell": "E4",
+        "icon": "⚓",
+        "name": "Anchor"
+      },
+      {
+        "id": "fountain",
+        "cell": "G2",
+        "icon": "⛲",
+        "name": "Fountain"
+      },
+      {
+        "id": "tower",
+        "cell": "A5",
+        "icon": "🗼",
+        "name": "Tower"
+      },
+      {
+        "id": "croc",
+        "cell": "D7",
+        "icon": "🐊",
+        "name": "Croc"
+      },
+      {
+        "id": "volcano",
+        "cell": "G8",
+        "icon": "🌋",
+        "name": "Volcano"
+      },
+      {
+        "id": "cactus",
+        "cell": "E7",
+        "icon": "🌵",
+        "name": "Cactus"
+      }
+    ],
+    "clues": [
+      {
+        "t": "dist",
+        "lm": "anchor",
+        "d": 3
+      },
+      {
+        "t": "dir",
+        "lm": "boulder",
+        "dir": "E"
+      },
+      {
+        "t": "dir",
+        "lm": "fountain",
+        "dir": "S"
+      },
+      {
+        "t": "dist",
+        "lm": "croc",
+        "d": 5
+      }
+    ]
+  },
+  {
+    "id": "map-012",
+    "title": "Cutlass Point",
+    "treasure": "C1",
+    "landmarks": [
+      {
+        "id": "tower",
+        "cell": "B1",
+        "icon": "🗼",
+        "name": "Tower"
+      },
+      {
+        "id": "mushroom",
+        "cell": "B4",
+        "icon": "🍄",
+        "name": "Mushroom"
+      },
+      {
+        "id": "croc",
+        "cell": "F1",
+        "icon": "🐊",
+        "name": "Croc"
+      },
+      {
+        "id": "campfire",
+        "cell": "H4",
+        "icon": "🔥",
+        "name": "Campfire"
+      },
+      {
+        "id": "hut",
+        "cell": "D6",
+        "icon": "🛖",
+        "name": "Hut"
+      },
+      {
+        "id": "boulder",
+        "cell": "D8",
+        "icon": "🪨",
+        "name": "Boulder"
+      },
+      {
+        "id": "cactus",
+        "cell": "E7",
+        "icon": "🌵",
+        "name": "Cactus"
+      },
+      {
+        "id": "skull",
+        "cell": "F6",
+        "icon": "💀",
+        "name": "Skull"
+      }
+    ],
+    "clues": [
+      {
+        "t": "dir",
+        "lm": "boulder",
+        "dir": "W"
+      },
+      {
+        "t": "dist",
+        "lm": "mushroom",
+        "d": 4
+      },
+      {
+        "t": "dir",
+        "lm": "campfire",
+        "dir": "N"
+      },
+      {
+        "t": "dir",
+        "lm": "mushroom",
+        "dir": "E"
+      }
+    ]
+  }
+]

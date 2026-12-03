@@ -78,7 +78,7 @@ test('race: placement bonus, hint cost, team_progress to everyone, round ends wh
   assert.equal(h.hintsUsed, 1);
   assert.equal(h.hintsAvailable, 2);
 
-  const prog = next(players[0].s, 'team_progress', (p: { solved: boolean }) => p.solved);
+  const prog = next<{ solved: boolean; rank: number | null }>(players[0].s, 'team_progress', (p) => p.solved);
   const ra = next<AnswerResult>(A[1].s, 'answer_result');
   await ask(A[0].s, 'submit_answer', { answer: code });
   const pa = (await ra).points!;

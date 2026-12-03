@@ -1,0 +1,102 @@
+[
+  {
+    "id": "odd-001",
+    "title": "Prime Suspects",
+    "pattern": "All are prime numbers",
+    "hint": "Think about numbers that only divide by 1 and themselves.",
+    "items": ["2", "3", "5", "7", "11", "13", "17", "19", "23", "29", "31"],
+    "odd": "21",
+    "why": "21 = 3 × 7, so it isn't prime."
+  },
+  {
+    "id": "odd-002",
+    "title": "Animal Lineup",
+    "pattern": "All are mammals",
+    "hint": "Think about how these animals feed their young.",
+    "items": ["Dolphin", "Bat", "Whale", "Elephant", "Tiger", "Kangaroo", "Horse", "Otter", "Giraffe", "Rabbit", "Wolf"],
+    "odd": "Shark",
+    "why": "A shark is a fish; the rest are mammals."
+  },
+  {
+    "id": "odd-003",
+    "title": "World Tour",
+    "pattern": "All are national capital cities",
+    "hint": "Think about where governments sit.",
+    "items": ["Paris", "Tokyo", "Cairo", "Ottawa", "Canberra", "Madrid", "Lima", "Nairobi", "Oslo", "Rome", "Berlin"],
+    "odd": "Sydney",
+    "why": "Sydney isn't Australia's capital — Canberra is."
+  },
+  {
+    "id": "odd-004",
+    "title": "The Band",
+    "pattern": "All are string instruments",
+    "hint": "Think about how each instrument makes its sound.",
+    "items": ["Violin", "Guitar", "Harp", "Cello", "Banjo", "Ukulele", "Sitar", "Viola", "Mandolin", "Double bass", "Lute"],
+    "odd": "Trumpet",
+    "why": "A trumpet is brass; the rest have strings."
+  },
+  {
+    "id": "odd-005",
+    "title": "Perfect Squares",
+    "pattern": "All are perfect squares",
+    "hint": "Think about multiplying a number by itself.",
+    "items": ["1", "4", "9", "16", "25", "36", "49", "64", "81", "100", "121"],
+    "odd": "50",
+    "why": "50 isn't a whole number squared."
+  },
+  {
+    "id": "odd-006",
+    "title": "Vault Inventory",
+    "pattern": "All are pure chemical elements (metals)",
+    "hint": "Think about the periodic table.",
+    "items": ["Iron", "Copper", "Gold", "Silver", "Zinc", "Tin", "Nickel", "Lead", "Platinum", "Aluminium", "Cobalt"],
+    "odd": "Bronze",
+    "why": "Bronze is an alloy of copper and tin, not an element.",
+    "aliases": ["bronze"]
+  },
+  {
+    "id": "odd-007",
+    "title": "Mirror Words",
+    "pattern": "All read the same backwards (palindromes)",
+    "hint": "Try reading each word in reverse.",
+    "items": ["Level", "Radar", "Civic", "Kayak", "Rotor", "Refer", "Madam", "Noon", "Stats", "Tenet", "Racecar"],
+    "odd": "Robot",
+    "why": "Robot backwards is 'tobor'."
+  },
+  {
+    "id": "odd-008",
+    "title": "Birdwatch",
+    "pattern": "All are birds",
+    "hint": "Feathers.",
+    "items": ["Eagle", "Owl", "Parrot", "Penguin", "Ostrich", "Sparrow", "Flamingo", "Pelican", "Crow", "Swan", "Hawk"],
+    "odd": "Bat",
+    "why": "A bat flies, but it's a mammal."
+  },
+  {
+    "id": "odd-009",
+    "title": "Grand Tour",
+    "pattern": "All are countries in Europe",
+    "hint": "Think about continents.",
+    "items": ["France", "Spain", "Italy", "Norway", "Poland", "Greece", "Ireland", "Portugal", "Sweden", "Austria", "Belgium"],
+    "odd": "Peru",
+    "why": "Peru is in South America."
+  },
+  {
+    "id": "odd-010",
+    "title": "Lucky Sevens",
+    "pattern": "All are multiples of 7",
+    "hint": "Think about one times table.",
+    "items": ["14", "21", "28", "35", "42", "49", "56", "63", "70", "77", "84"],
+    "odd": "74",
+    "why": "74 ÷ 7 isn't a whole number."
+  },
+  {
+    "id": "odd-011",
+    "title": "Jewel Case",
+    "pattern": "All are gemstones",
+    "hint": "Think about what ends up in a jeweller's window.",
+    "items": ["Ruby", "Emerald", "Sapphire", "Diamond", "Topaz", "Opal", "Amethyst", "Garnet", "Jade", "Turquoise", "Onyx"],
+    "odd": "Granite",
+    "why": "Granite is a common building rock, not a gemstone."
+  }
+]
