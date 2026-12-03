@@ -51,7 +51,7 @@ export function bindSocket() {
     set({ conn: 'offline' });
     if (reason === 'io server disconnect') setTimeout(() => socket.connect(), 300);
   });
-  socket.io.on('reconnect_attempt', () => set({ conn: 'connecting' }));
+  socket.on('reconnect_attempt', () => set({ conn: 'connecting' }));
   socket.on('connect_error', () => set({ conn: 'offline', booting: false }));
 
   socket.on('player_joined', actions.playerJoined);

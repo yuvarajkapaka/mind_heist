@@ -14,12 +14,12 @@ export default defineConfig({
   },
   server: {
     port: 5173,
-    // Proxy sockets to the game server so phones on the LAN only need the Vite URL.
-    proxy: { '/socket.io': { target: SERVER, ws: true, changeOrigin: true } },
+    // Proxy the game websocket (/ws) to the game server so phones on the LAN only need the Vite URL.
+    proxy: { '/ws': { target: SERVER, ws: true, changeOrigin: true } },
   },
   preview: {
     port: 4173,
-    proxy: { '/socket.io': { target: SERVER, ws: true, changeOrigin: true } },
+    proxy: { '/ws': { target: SERVER, ws: true, changeOrigin: true } },
   },
   build: {
     target: 'es2022',

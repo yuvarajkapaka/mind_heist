@@ -1,4 +1,3 @@
-import { randomBytes, randomInt } from 'node:crypto';
 import { ROOM_CODE_ALPHABET, LIMITS } from '@shared';
 
 export type Rng = () => number;
@@ -34,12 +33,39 @@ export function shuffle<T>(rng: Rng, arr: readonly T[]): T[] {
   return a;
 }
 
+// Web Crypto: available in Node >= 20 and in Cloudflare Workers.
+const B64URL = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_';
+
+/** URL-safe random id with `bytes` bytes of entropy. */
 export function secureId(bytes = 9): string {
-  return randomBytes(bytes).toString('base64url');
+  const buf = crypto.getRandomValues(new Uint8Array(bytes));
+  let bits = 0;
+  let acc = 0;
+  let out = '';
+  for (const b of buf) {
+    acc = (acc << 8) | b;
+    bits += 8;
+    while (bits >= 6) {
+      bits -= 6;
+      out += B64URL[(acc >> bits) & 63];
+    }
+    acc &= (1 << bits) - 1;
+  }
+  if (bits) out += B64URL[(acc << (6 - bits)) & 63];
+  return out;
+}
+
+/** Unbiased crypto random int in [0, n). */
+function secureInt(n: number): number {
+  const lim = Math.floor(0x1_0000_0000 / n) * n;
+  const u = new Uint32Array(1);
+  do crypto.getRandomValues(u);
+  while (u[0] >= lim);
+  return u[0] % n;
 }
 
 export function roomCode(): string {
   let s = '';
-  for (let i = 0; i < LIMITS.ROOM_CODE_LEN; i++) s += ROOM_CODE_ALPHABET[randomInt(ROOM_CODE_ALPHABET.length)];
+  for (let i = 0; i < LIMITS.ROOM_CODE_LEN; i++) s += ROOM_CODE_ALPHABET[secureInt(ROOM_CODE_ALPHABET.length)];
   return s;
 }

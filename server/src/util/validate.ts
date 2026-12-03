@@ -8,7 +8,7 @@ export function cleanText(s: string): string {
 }
 
 /** Integration tests run rounds with a few-second timer. Never set MH_TEST in production. */
-const MIN_TIMER = process.env.MH_TEST === '1' ? 2 : LIMITS.MIN_TIMER;
+const MIN_TIMER = globalThis.process?.env?.MH_TEST === '1' ? 2 : LIMITS.MIN_TIMER;
 
 const codeRe = new RegExp(`^[${ROOM_CODE_ALPHABET}]{${LIMITS.ROOM_CODE_LEN}}$`);
 

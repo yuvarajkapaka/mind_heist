@@ -1,17 +1,25 @@
 import { spawn, type ChildProcess } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { io, type Socket } from 'socket.io-client';
-import type { ClientToServerEvents, ServerToClientEvents } from '@shared';
+import { WS_PATH, type ClientToServerEvents, type ServerToClientEvents } from '@shared';
+import { MiniSocket } from '../../shared/src/miniSocket';
 
-export type TestClient = Socket<ServerToClientEvents, ClientToServerEvents> & { log: { ev: string; data: unknown }[] };
+export type TestClient = MiniSocket<ServerToClientEvents, ClientToServerEvents> & { log: { ev: string; data: unknown }[] };
+
+/** Base URL of the server under test (MH_URL lets the suite run against `wrangler dev`). */
+export let BASE = '';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export let PORT = 0;
 let proc: ChildProcess | null = null;
 
 export async function startServer(env: Record<string, string> = {}): Promise<void> {
+  if (process.env.MH_URL) {
+    BASE = process.env.MH_URL.replace(/^http/, 'ws');
+    return;
+  }
   PORT = 4100 + Math.floor(Math.random() * 800);
+  BASE = `ws://localhost:${PORT}`;
   proc = spawn(process.execPath, ['--import', 'tsx', 'src/index.ts'], {
     cwd: root,
     env: { ...process.env, PORT: String(PORT), ...env },
@@ -39,13 +47,13 @@ export function stopServer() {
 const clients: TestClient[] = [];
 
 export async function client(): Promise<TestClient> {
-  const s = io(`http://localhost:${PORT}`, { transports: ['websocket'], forceNew: true, reconnection: false }) as TestClient;
+  const s = new MiniSocket(`${BASE}${WS_PATH}`, { reconnection: false }) as TestClient;
   s.log = [];
   s.onAny((ev, data) => s.log.push({ ev, data }));
   clients.push(s);
   await new Promise<void>((res, rej) => {
     s.once('connect', () => res());
-    s.once('connect_error', rej);
+    s.once('connect_error', rej as never);
   });
   return s;
 }

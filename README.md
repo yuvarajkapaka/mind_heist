@@ -13,14 +13,15 @@ The server is the only authority. Full puzzles and answers never leave it: each 
 
 | | |
 |---|---|
-| Client | React 19 · Vite · TypeScript · Tailwind v4 · Motion (LazyMotion) · Zustand · raw WebGL shader background |
-| Server | Node ≥ 20 · Express · Socket.io · zod validation · token-bucket rate limits |
-| Shared | `shared/` holds the TypeScript types, socket event contracts and constants (imported as `@shared`) |
+| Client | React 19 · Vite · TypeScript · Tailwind v4 · Motion (LazyMotion) · Zustand · raw WebGL shader background · tiny WebSocket client (`shared/src/miniSocket.ts`) |
+| Server | Node ≥ 20 · Express · `ws` · zod validation · token-bucket rate limits — or a Cloudflare Worker + Durable Object running the same game code |
+| Shared | `shared/` holds the TypeScript types, socket event contracts, the wire protocol and constants (imported as `@shared`) |
 | Storage | In-memory rooms behind an async `RoomStore` interface (Redis-swappable); JSON puzzle bank behind a `PuzzleBank` interface (Mongo-ready) |
 
 ```
 client/   React app (screens are lazy chunks; fx/ = shader, particles, effects)
-server/   game server (game/ = rooms + rounds, puzzles/ = one module per type, puzzles/data/ = puzzle bank)
+server/   game server (game/ = rooms + rounds, puzzles/ = one module per type, puzzles/data/ = puzzle bank,
+          net/hub.ts = socket rooms/acks over any WebSocket, cf/ = Cloudflare Worker + Durable Object)
 shared/   types + events + constants used by both
 ```
 
@@ -28,7 +29,7 @@ shared/   types + events + constants used by both
 
 ```bash
 npm install          # installs both workspaces
-npm run dev          # server on :3001 + client on :5173 (Vite proxies /socket.io to the server)
+npm run dev          # server on :3001 + client on :5173 (Vite proxies the /ws websocket to the server)
 ```
 
 Open http://localhost:5173.
@@ -36,7 +37,7 @@ Open http://localhost:5173.
 Other scripts:
 
 ```bash
-npm test                          # server integration tests (spawns a real server, drives socket.io clients)
+npm test                          # server integration tests (spawns a real server, drives websocket clients; Node >= 22)
 npm run typecheck                 # server + client
 npm run build                     # server -> server/dist, client -> client/dist
 npm start                         # production server; also serves client/dist when it exists
@@ -66,11 +67,35 @@ Each tab keeps its own identity (sessionStorage), so ordinary tabs act as separa
 
 Tilt parallax on iOS asks for motion permission the first time you tap **Create** or **Join**.
 
+## Realtime protocol
+
+Clients talk to the server over one plain WebSocket at `/ws`. Frames are small JSON arrays (`shared/src/wire.ts`): events, acks, and a 20 s heartbeat so dead phone connections are noticed. `server/src/net/hub.ts` provides socket.io-style rooms, `to()` and acks on top, so the game code is transport-agnostic. The same protocol is served by Node (`ws`) and by the Cloudflare Durable Object.
+
 ## Deploy
 
-Socket.io needs a long-lived process, so the server can't run on a serverless host.
+The game needs a long-lived process (or a Durable Object) for its websockets and round timers.
 
-### Easiest: one Render service (recommended for playing with friends)
+### Cloudflare: Worker + Durable Object (recommended, free, never sleeps)
+
+`wrangler.jsonc` deploys one Worker that serves `client/dist` as static assets and routes `/ws` to a single Durable Object (`GameHub`) running the game. Rooms are also written to the object's storage, so a game survives the object being evicted (everyone's phone asleep) or a redeploy; players rejoin with their clue.
+
+From the dashboard (auto-deploys on push):
+1. Cloudflare dashboard → **Workers & Pages → Create → Import a repository** → pick this repo.
+2. Build command: `npm run build -w client`. Deploy command: `npx wrangler deploy`. Root directory: `/`.
+3. Deploy, then open `https://mind-heist.<your-subdomain>.workers.dev`.
+
+From your terminal:
+```bash
+npx wrangler login
+npm ci && npm run build -w client
+npx wrangler deploy
+```
+
+Local Cloudflare run: `npm run build -w client && npx wrangler dev`. Run the test suite against it with `MH_URL=http://127.0.0.1:8787 npm test` (start wrangler with `--compatibility-flags nodejs_compat --var MH_TEST:1` for the short test timers).
+
+The free plan is plenty for friends: SQLite-backed Durable Objects are included, and the object is billed only while someone is connected.
+
+### One Render service
 
 `render.yaml` builds the client **and** the server, and the server serves the game pages itself. You get one URL to share and need no environment variables.
 
@@ -84,7 +109,7 @@ The free plan sleeps after ~15 min with no visitors. The next visit takes ~30–
 
 Use this if you want the client on a CDN.
 
-- **Server (Render or Railway).** Build with `npm ci && npm run build -w server` and start with `npm start`. Health check: `/health`. Set `CLIENT_ORIGIN=https://your-app.vercel.app` (comma-separate several origins).
+- **Server (Render or Railway).** Build with `npm ci && npm run build -w server` and start with `npm start`. Health check: `/health`. Set `CLIENT_ORIGIN=https://your-app.vercel.app` (comma-separate several origins); other origins can't open the websocket.
 - **Client (Vercel).** Root directory `client`; `client/vercel.json` sets the build, the SPA rewrite for `/screen/:code` and cache headers. Env: `VITE_SERVER_URL=https://your-server.onrender.com`.
 
 ### Any Node host
@@ -93,12 +118,12 @@ Run `npm ci && npm run build && npm start`. `PORT` is read from the environment.
 
 ### Scaling notes
 
-- Rooms live in memory, so a restart or redeploy ends live games. Free Render instances also sleep when idle.
-- Run **one** server instance, or swap `MemoryRoomStore` for a Redis implementation and add `@socket.io/redis-adapter` before scaling out. Round timers would then need a single owner per room.
+- **Node:** rooms live in memory, so a restart or redeploy ends live games. Free Render instances also sleep when idle. Run **one** instance; scaling out needs a shared `RoomStore` (e.g. Redis), a pub/sub fan-out for `hub.to()`, and a single owner per room for round timers.
+- **Cloudflare:** all rooms share one Durable Object (one single-threaded process, like the Node server), which comfortably handles many concurrent party games. For very large scale, shard rooms across objects by room code.
 
 ## Performance budget
 
-- **Home initial JS:** ~106 KB gzipped (`index` + `Home`; CSS 8 KB). Every other screen, the shader, Motion's layout features and the particle system load lazily.
+- **Home initial JS:** ~95 KB gzipped (`index` + `Home`; CSS 8 KB). Every other screen, the shader, Motion's layout features and the particle system load lazily.
 - **Animation:** transform/opacity only.
   - The timer ring is a pure CSS rotation.
   - Scramble and count-up text write `textContent` from rAF, with no React renders.

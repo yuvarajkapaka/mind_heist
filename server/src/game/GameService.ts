@@ -1,29 +1,22 @@
-import type { Server, Socket } from 'socket.io';
 import {
   AVATAR_COUNT,
   DEFAULT_SETTINGS,
   LIMITS,
   TEAM_PALETTE,
-  type ClientToServerEvents,
   type JoinOk,
   type PublicPlayer,
   type RoomSettings,
   type RoomSnapshot,
-  type ServerToClientEvents,
   type TeamInfo,
 } from '@shared';
 import type { RoomStore } from '../store/RoomStore';
 import type { Room, ServerPlayer } from './model';
 import { roomCode, secureId, shuffle, defaultRng } from '../util/random';
 import type { RoundEngine } from './RoundEngine';
+import type { Hub, HubSocket } from '../net/hub';
 
-export interface SocketData {
-  code?: string;
-  playerId?: string;
-  spectator?: boolean;
-}
-export type IO = Server<ClientToServerEvents, ServerToClientEvents, Record<string, never>, SocketData>;
-export type GameSocket = Socket<ClientToServerEvents, ServerToClientEvents, Record<string, never>, SocketData>;
+export type IO = Hub;
+export type GameSocket = HubSocket;
 
 export class GameError extends Error {}
 
@@ -43,7 +36,7 @@ const EMPTY_ROOM_TTL_MS = 10 * 60_000;
 export class GameService {
   /** playerId -> socket id of the live connection. */
   readonly sockets = new Map<string, string>();
-  private hostTimers = new Map<string, NodeJS.Timeout>();
+  private hostTimers = new Map<string, ReturnType<typeof setTimeout>>();
   rounds!: RoundEngine;
 
   constructor(

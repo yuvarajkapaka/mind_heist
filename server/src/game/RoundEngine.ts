@@ -27,8 +27,8 @@ const ALL_SOLVED_GRACE_MS = 1_600;
  * The full puzzle (with answer) lives only in `room.round.puzzle`, on the server.
  */
 export class RoundEngine {
-  private timers = new Map<string, NodeJS.Timeout>();
-  private shareTimers = new Map<string, NodeJS.Timeout>();
+  private timers = new Map<string, ReturnType<typeof setTimeout>>();
+  private shareTimers = new Map<string, ReturnType<typeof setTimeout>>();
 
   constructor(
     readonly game: GameService,
@@ -199,6 +199,17 @@ export class RoundEngine {
         void fn();
       }, ms),
     );
+  }
+
+  /**
+   * After a cold start (Cloudflare Durable Object evicted / redeployed) rooms are reloaded from
+   * storage but timers are not: re-arm the round clock and the clue hand-over for everyone.
+   */
+  resume(room: Room) {
+    const r = room.round;
+    if (room.phase !== 'round' || !r || r.ended) return;
+    this.setTimer(room.code, Math.max(0, r.endsAt - Date.now()), () => this.endRound(room.code, r.index));
+    for (const t of Object.values(r.teams)) for (const pid of t.members) this.scheduleClueShare(room.code, pid);
   }
 
   clearTimers(code: string) {
