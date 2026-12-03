@@ -1,0 +1,145 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'Unbounded';
+  src: url('/fonts/unbounded-800.woff2') format('woff2');
+  font-weight: 800;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Unbounded';
+  src: url('/fonts/unbounded-500.woff2') format('woff2');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('/fonts/jbmono-400.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('/fonts/jbmono-700.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+
+@theme {
+  --color-ink: #07070c;
+  --color-ink-2: #0e0e18;
+  --color-ink-3: #161627;
+  --color-line: rgba(140, 160, 255, 0.14);
+  --color-fg: #e8ecff;
+  --color-dim: #8a90b4;
+  --color-cyan: #00f0ff;
+  --color-magenta: #ff2bd6;
+  --color-gold: #ffc94a;
+  --color-danger: #ff3b5c;
+  --color-ok: #3dffa8;
+  --font-display: 'Unbounded', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-ink text-fg font-sans antialiased;
+    min-height: 100dvh;
+    overscroll-behavior: none;
+  }
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+    color: inherit;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-cyan);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: rgba(255, 43, 214, 0.45);
+  }
+}
+
+@layer components {
+  /* Glass panel. Static blur only — never animate box-shadow/filter in loops. */
+  .panel {
+    background: linear-gradient(180deg, rgba(22, 22, 39, 0.78), rgba(10, 10, 20, 0.82));
+    border: 1px solid var(--color-line);
+    border-radius: 1.25rem;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+  .label {
+    @apply font-mono text-[0.7rem] uppercase tracking-[0.22em] text-dim;
+  }
+  .field {
+    @apply w-full rounded-xl border border-line bg-ink/70 px-4 py-3.5 text-base outline-none transition-colors;
+  }
+  .field:focus {
+    border-color: var(--color-cyan);
+  }
+  .neon-text {
+    text-shadow:
+      0 0 18px rgba(0, 240, 255, 0.45),
+      0 0 2px rgba(0, 240, 255, 0.9);
+  }
+  .grain {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+}
+
+/* -------- transform/opacity-only keyframes -------- */
+
+/* Countdown ring halves (see TimerRing). Played in reverse = depleting. */
+@keyframes ring-a {
+  0% { transform: rotate(0deg); }
+  50%, 100% { transform: rotate(180deg); }
+}
+@keyframes ring-b {
+  0%, 50% { transform: rotate(0deg); }
+  100% { transform: rotate(180deg); }
+}
+@keyframes pulse-scale {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+}
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes float-y {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+@keyframes typing-dot {
+  0%, 80%, 100% { opacity: 0.25; transform: translateY(0); }
+  40% { opacity: 1; transform: translateY(-3px); }
+}
+
+.animate-pulse-scale { animation: pulse-scale 1s ease-in-out infinite; }
+.animate-blink { animation: blink 1.2s steps(2, jump-none) infinite; }
+.animate-float { animation: float-y 3.2s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse-scale,
+  .animate-float,
+  .animate-blink {
+    animation: none !important;
+  }
+}

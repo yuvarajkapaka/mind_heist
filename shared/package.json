@@ -1,0 +1,7 @@
+{
+  "name": "@mind-heist/shared",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Types and constants shared by client and server (imported via the @shared alias)"
+}

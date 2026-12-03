@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="theme-color" content="#07070c" />
+    <meta name="description" content="MIND HEIST — a team puzzle race you play from your phones. Everyone holds one clue. Nobody can crack it alone." />
+    <title>MIND HEIST</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/unbounded-800.woff2" as="font" type="font/woff2" crossorigin />
+    <style>
+      /* critical paint: dark base + gradient fallback before JS/CSS arrive */
+      html,body{margin:0;background:#07070c;color:#e8ecff}
+      #bg-fallback{position:fixed;inset:0;z-index:0;pointer-events:none;
+        background:radial-gradient(120% 80% at 15% 10%,rgba(0,240,255,.16),transparent 60%),
+        radial-gradient(100% 70% at 90% 90%,rgba(255,43,214,.14),transparent 60%),#07070c}
+    </style>
+  </head>
+  <body>
+    <div id="bg-fallback"></div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
