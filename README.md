@@ -68,34 +68,28 @@ Tilt parallax on iOS asks for motion permission the first time you tap **Create*
 
 ## Deploy
 
-Socket.io needs a long-lived process. Deploy the **server** to Render or Railway and the **client** to Vercel.
+Socket.io needs a long-lived process, so the server can't run on a serverless host.
 
-### Server on Render
+### Easiest: one Render service (recommended for playing with friends)
 
-The repo includes `render.yaml` (Blueprint):
+`render.yaml` builds the client **and** the server, and the server serves the game pages itself. You get one URL to share and need no environment variables.
 
-- Build: `npm ci && npm run build -w server`
-- Start: `npm start`
-- Health check: `/health`
-- Env: `CLIENT_ORIGIN=https://your-app.vercel.app` (comma-separate several origins). `PORT` is provided by Render.
+1. Sign in at [render.com](https://render.com) with GitHub.
+2. **New → Blueprint** → pick this repo → **Apply**.
+3. Wait for the first build (~3–5 min). Open `https://mind-heist-xxxx.onrender.com`, create a room and send friends the link (or the 4-letter code).
 
-### Server on Railway
+The free plan sleeps after ~15 min with no visitors. The next visit takes ~30–60 s to wake it, and sleeping or redeploying ends any game in progress.
 
-New project → deploy from repo, root directory `/`:
+### Split: client on Vercel, server on Render / Railway
 
-- Build: `npm ci && npm run build -w server`
-- Start: `npm start`
-- Variable: `CLIENT_ORIGIN=https://your-app.vercel.app`
+Use this if you want the client on a CDN.
 
-### Client on Vercel
+- **Server (Render or Railway).** Build with `npm ci && npm run build -w server` and start with `npm start`. Health check: `/health`. Set `CLIENT_ORIGIN=https://your-app.vercel.app` (comma-separate several origins).
+- **Client (Vercel).** Root directory `client`; `client/vercel.json` sets the build, the SPA rewrite for `/screen/:code` and cache headers. Env: `VITE_SERVER_URL=https://your-server.onrender.com`.
 
-New project → root directory `client` (`client/vercel.json` sets install/build/output, the SPA rewrite for `/screen/:code`, and long cache headers for hashed assets).
+### Any Node host
 
-- Env: `VITE_SERVER_URL=https://your-server.onrender.com`
-
-### Single-host alternative
-
-Run `npm run build && npm start` on any Node host. The server serves `client/dist` itself, so leave `VITE_SERVER_URL` unset (same origin).
+Run `npm ci && npm run build && npm start`. `PORT` is read from the environment.
 
 ### Scaling notes
 

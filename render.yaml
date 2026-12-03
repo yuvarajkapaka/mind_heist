@@ -1,14 +1,14 @@
-# Render blueprint: the game server (Socket.io needs a long-lived process, so not serverless).
+# Render blueprint: ONE service that runs the game server and also serves the built client.
+# Friends just open the service URL. No Vercel or extra env vars needed.
+# (Socket.io needs a long-lived process, so this is a web service, not serverless.)
 services:
   - type: web
-    name: mind-heist-server
+    name: mind-heist
     runtime: node
     plan: free
-    buildCommand: npm ci && npm run build -w server
+    buildCommand: npm ci && npm run build
     startCommand: npm start
     healthCheckPath: /health
     envVars:
       - key: NODE_VERSION
         value: 22
-      - key: CLIENT_ORIGIN
-        sync: false
