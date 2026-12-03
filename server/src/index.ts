@@ -8,6 +8,7 @@ import { GameService, type IO } from './game/GameService';
 import { RoundEngine } from './game/RoundEngine';
 import { MemoryRoomStore } from './store/RoomStore';
 import { registerHandlers } from './socket/handlers';
+import { JsonPuzzleBank } from './puzzles/JsonPuzzleBank';
 
 const PORT = Number(process.env.PORT) || 3001;
 /** Comma-separated list of allowed browser origins (your Vercel URL in production). */
@@ -45,7 +46,9 @@ const io: IO = new Server(httpServer, {
 });
 
 const game = new GameService(io, new MemoryRoomStore());
-game.rounds = new RoundEngine(game);
+const bank = new JsonPuzzleBank();
+await bank.init();
+game.rounds = new RoundEngine(game, bank);
 
 io.on('connection', (socket) => registerHandlers(socket, game));
 

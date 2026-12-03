@@ -224,8 +224,8 @@ export const actions = {
   hint(h: HintPayload) {
     set((s) => ({ hints: [...s.hints, h.text], round: s.round ? { ...s.round, hintsAvailable: h.hintsAvailable } : s.round }));
   },
-  clueUpdate(clues: RoundStartPayload['clues']) {
-    set((s) => (s.round ? { round: { ...s.round, clues } } : {}));
+  clueUpdate(clues: RoundStartPayload['clues'], input: RoundStartPayload['input']) {
+    set((s) => (s.round ? { round: { ...s.round, clues, input } } : {}));
   },
   roundEnd(r: RoundEndPayload) {
     set({ phase: 'round_result', result: r, teams: r.teams, lockoutUntil: 0 });

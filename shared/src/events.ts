@@ -1,5 +1,6 @@
 import type {
   AnswerResult,
+  AnswerSpec,
   ChatMessage,
   ClueCard,
   GameOverPayload,
@@ -60,7 +61,7 @@ export interface ServerToClientEvents {
   answer_result: (p: AnswerResult) => void;
   team_progress: (p: TeamProgress) => void;
   hint: (p: HintPayload) => void;
-  clue_update: (p: { clues: ClueCard[]; note: string }) => void;
+  clue_update: (p: { clues: ClueCard[]; input: AnswerSpec; note: string }) => void;
   round_end: (p: RoundEndPayload) => void;
   game_over: (p: GameOverPayload) => void;
   room_reset: (p: RoomSnapshot) => void;

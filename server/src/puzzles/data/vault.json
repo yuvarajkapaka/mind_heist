@@ -1,0 +1,608 @@
+[
+  {
+    "id": "vault-001",
+    "title": "The Bank Job",
+    "code": "2391",
+    "clues": [
+      {
+        "text": "The 2nd digit is 3.",
+        "rules": [
+          {
+            "t": "digit",
+            "pos": 1,
+            "val": 3
+          }
+        ]
+      },
+      {
+        "text": "The 1st digit is double the last digit.",
+        "rules": [
+          {
+            "t": "mul",
+            "a": 0,
+            "b": 3,
+            "k": 2
+          }
+        ]
+      },
+      {
+        "text": "The last digit is odd, and the 3rd digit is the biggest in the code.",
+        "rules": [
+          {
+            "t": "parity",
+            "pos": 3,
+            "odd": true
+          },
+          {
+            "t": "max",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "text": "All four digits add up to 15.",
+        "rules": [
+          {
+            "t": "sum",
+            "total": 15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vault-002",
+    "title": "Casino Royale Safe",
+    "code": "1876",
+    "clues": [
+      {
+        "rules": [
+          {
+            "t": "add",
+            "a": 3,
+            "b": 0,
+            "k": 5
+          },
+          {
+            "t": "distinct"
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "gt",
+            "a": 1,
+            "b": 3
+          },
+          {
+            "t": "sumPair",
+            "a": 2,
+            "b": 3,
+            "total": 13
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "range",
+            "pos": 1,
+            "min": 6,
+            "max": 8
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "add",
+            "a": 2,
+            "b": 3,
+            "k": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vault-003",
+    "title": "Museum After Dark",
+    "code": "2213",
+    "clues": [
+      {
+        "rules": [
+          {
+            "t": "sumPair",
+            "a": 0,
+            "b": 2,
+            "total": 3
+          },
+          {
+            "t": "range",
+            "pos": 3,
+            "min": 2,
+            "max": 4
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "sumPair",
+            "a": 1,
+            "b": 2,
+            "total": 3
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "digit",
+            "pos": 2,
+            "val": 1
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "add",
+            "a": 3,
+            "b": 2,
+            "k": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vault-004",
+    "title": "Penthouse Panic Room",
+    "code": "5462",
+    "clues": [
+      {
+        "rules": [
+          {
+            "t": "range",
+            "pos": 0,
+            "min": 4,
+            "max": 7
+          },
+          {
+            "t": "parity",
+            "pos": 1,
+            "odd": false
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "mul",
+            "a": 2,
+            "b": 3,
+            "k": 3
+          },
+          {
+            "t": "distinct"
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "sumPair",
+            "a": 1,
+            "b": 3,
+            "total": 6
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "sumPair",
+            "a": 0,
+            "b": 2,
+            "total": 11
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vault-005",
+    "title": "Diamond District",
+    "code": "6154",
+    "clues": [
+      {
+        "rules": [
+          {
+            "t": "oddCount",
+            "n": 2
+          },
+          {
+            "t": "sumPair",
+            "a": 1,
+            "b": 3,
+            "total": 5
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "range",
+            "pos": 0,
+            "min": 5,
+            "max": 7
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "add",
+            "a": 2,
+            "b": 1,
+            "k": 4
+          },
+          {
+            "t": "parity",
+            "pos": 2,
+            "odd": true
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "product",
+            "a": 1,
+            "b": 2,
+            "total": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vault-006",
+    "title": "Train Car 9",
+    "code": "9434",
+    "clues": [
+      {
+        "rules": [
+          {
+            "t": "product",
+            "a": 1,
+            "b": 2,
+            "total": 12
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "parity",
+            "pos": 3,
+            "odd": false
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "add",
+            "a": 0,
+            "b": 3,
+            "k": 5
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "product",
+            "a": 0,
+            "b": 1,
+            "total": 36
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vault-007",
+    "title": "Lighthouse Lockbox",
+    "code": "1609",
+    "clues": [
+      {
+        "rules": [
+          {
+            "t": "gt",
+            "a": 3,
+            "b": 1
+          },
+          {
+            "t": "distinct"
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "sumPair",
+            "a": 1,
+            "b": 2,
+            "total": 6
+          },
+          {
+            "t": "product",
+            "a": 0,
+            "b": 3,
+            "total": 9
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "gt",
+            "a": 0,
+            "b": 2
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "gt",
+            "a": 1,
+            "b": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vault-008",
+    "title": "Embassy Archive",
+    "code": "8182",
+    "clues": [
+      {
+        "rules": [
+          {
+            "t": "product",
+            "a": 0,
+            "b": 1,
+            "total": 8
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "mul",
+            "a": 3,
+            "b": 1,
+            "k": 2
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "digit",
+            "pos": 1,
+            "val": 1
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "product",
+            "a": 2,
+            "b": 3,
+            "total": 16
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vault-009",
+    "title": "Gold Reserve Sub-level",
+    "code": "3428",
+    "clues": [
+      {
+        "rules": [
+          {
+            "t": "add",
+            "a": 0,
+            "b": 2,
+            "k": 1
+          },
+          {
+            "t": "min",
+            "pos": 2
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "add",
+            "a": 3,
+            "b": 1,
+            "k": 4
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "sumPair",
+            "a": 2,
+            "b": 3,
+            "total": 10
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "parity",
+            "pos": 1,
+            "odd": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vault-010",
+    "title": "Orbital Deposit Box",
+    "code": "7758",
+    "clues": [
+      {
+        "rules": [
+          {
+            "t": "sum",
+            "total": 27
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "product",
+            "a": 0,
+            "b": 2,
+            "total": 35
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "gt",
+            "a": 1,
+            "b": 2
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "add",
+            "a": 3,
+            "b": 1,
+            "k": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vault-011",
+    "title": "Chess Club Strongbox",
+    "code": "3394",
+    "clues": [
+      {
+        "rules": [
+          {
+            "t": "oddCount",
+            "n": 3
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "range",
+            "pos": 2,
+            "min": 8,
+            "max": 9
+          },
+          {
+            "t": "parity",
+            "pos": 3,
+            "odd": false
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "product",
+            "a": 1,
+            "b": 3,
+            "total": 12
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "range",
+            "pos": 0,
+            "min": 2,
+            "max": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vault-012",
+    "title": "Opera House Vault",
+    "code": "1850",
+    "clues": [
+      {
+        "rules": [
+          {
+            "t": "distinct"
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "sumPair",
+            "a": 0,
+            "b": 2,
+            "total": 6
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "min",
+            "pos": 3
+          },
+          {
+            "t": "add",
+            "a": 0,
+            "b": 3,
+            "k": 1
+          }
+        ]
+      },
+      {
+        "rules": [
+          {
+            "t": "product",
+            "a": 0,
+            "b": 1,
+            "total": 8
+          }
+        ]
+      }
+    ]
+  }
+]

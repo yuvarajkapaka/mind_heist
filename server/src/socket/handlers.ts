@@ -54,6 +54,15 @@ export function registerHandlers(socket: GameSocket, game: GameService) {
   on('assign_team', 'host', schemas.assignTeam, (d) => game.assignTeam(socket, d.playerId, d.teamId));
   on('shuffle_teams', 'host', null, () => game.shuffleTeams(socket));
 
+  const R = game.rounds;
+  on('start_game', 'host', null, () => R.startGame(socket));
+  on('next_round', 'host', null, () => R.nextRound(socket));
+  on('play_again', 'host', null, () => R.playAgain(socket));
+  on('team_chat', 'team_chat', schemas.chat, (d) => R.chat(socket, d.text));
+  on('typing', 'typing', null, () => R.typing(socket));
+  on('submit_answer', 'submit_answer', schemas.answer, (d) => R.submit(socket, d.answer));
+  on('hint_request', 'hint_request', null, () => R.hint(socket));
+
   socket.on('disconnect', () => {
     void game.disconnect(socket);
   });

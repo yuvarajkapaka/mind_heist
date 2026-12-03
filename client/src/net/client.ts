@@ -80,8 +80,8 @@ export function bindSocket() {
     actions.hint(h);
     toast(`${h.byName} bought a hint`, 'info');
   });
-  socket.on('clue_update', ({ clues, note }) => {
-    actions.clueUpdate(clues);
+  socket.on('clue_update', ({ clues, input, note }) => {
+    actions.clueUpdate(clues, input);
     toast(note, 'info');
   });
   socket.on('round_end', actions.roundEnd);
