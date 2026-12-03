@@ -20,7 +20,7 @@ The server is the only authority. Full puzzles and answers never leave it: each 
 
 ```
 client/   React app (screens are lazy chunks; fx/ = shader, particles, effects)
-server/   game server (game/ = rooms + rounds, puzzles/ = one module per type, data/ = puzzle bank)
+server/   game server (game/ = rooms + rounds, puzzles/ = one module per type, puzzles/data/ = puzzle bank)
 shared/   types + events + constants used by both
 ```
 
