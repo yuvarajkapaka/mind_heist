@@ -126,7 +126,8 @@ export class RoundEngine {
     while (room.plannedTypes.length < room.settings.rounds) room.plannedTypes.push(...shuffle(defaultRng, pool));
     room.plannedTypes.length = room.settings.rounds;
     room.history = [];
-    room.usedPuzzles = [];
+    // usedPuzzles is kept across games in the same room so "play again" serves fresh puzzles.
+    room.usedPuzzles = (room.usedPuzzles ?? []).slice(-400);
     room.final = null;
 
     this.game.resyncTeamChannels(room);

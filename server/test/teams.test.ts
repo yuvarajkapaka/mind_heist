@@ -18,7 +18,7 @@ import { clueText, type VaultPuzzle } from '../src/puzzles/vault';
 const bank: VaultPuzzle[] = JSON.parse(readFileSync(new URL('../src/puzzles/data/vault.json', import.meta.url), 'utf8'));
 function answerFor(cards: ClueCard[]): string {
   const texts = new Set(cards.flatMap((c) => (c.kind === 'text' ? c.lines : [])));
-  return bank.find((b) => b.clues.some((c) => texts.has(clueText(c))))!.code;
+  return bank.find((b) => b.clues.every((c) => texts.has(clueText(c))))!.code;
 }
 
 interface P {

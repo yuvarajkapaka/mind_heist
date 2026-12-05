@@ -8,7 +8,9 @@
       "I copy every move you make, yet I'm never truly there.",
       "Step into the sun and I'll be right behind you."
     ],
-    "answers": ["shadow"],
+    "answers": [
+      "shadow"
+    ],
     "hint": "You've had one your whole life."
   },
   {
@@ -20,7 +22,9 @@
       "I have no body, but sound brings me to life.",
       "The last word is always mine — I just borrow yours."
     ],
-    "answers": ["echo"],
+    "answers": [
+      "echo"
+    ],
     "hint": "Mountains and empty halls are full of me."
   },
   {
@@ -32,7 +36,10 @@
       "You can enter, but you can never go in.",
       "Every hacker in the movies hammers on me."
     ],
-    "answers": ["keyboard", "computer keyboard"],
+    "answers": [
+      "keyboard",
+      "computer keyboard"
+    ],
     "hint": "You might be touching one right now."
   },
   {
@@ -44,7 +51,10 @@
       "I have water, but no fish.",
       "Fold me up and the whole world fits in your pocket."
     ],
-    "answers": ["map", "atlas"],
+    "answers": [
+      "map",
+      "atlas"
+    ],
     "hint": "Every heist crew pins one to the wall."
   },
   {
@@ -56,7 +66,12 @@
       "Snow and mud keep a record of every one.",
       "Count them on a dark staircase."
     ],
-    "answers": ["footsteps", "footstep", "steps", "footprints"],
+    "answers": [
+      "footsteps",
+      "footstep",
+      "steps",
+      "footprints"
+    ],
     "hint": "You make them walking."
   },
   {
@@ -68,7 +83,9 @@
       "Every hour I weep a little wax.",
       "One breath and my night is over."
     ],
-    "answers": ["candle"],
+    "answers": [
+      "candle"
+    ],
     "hint": "Birthday cakes have a few."
   },
   {
@@ -80,7 +97,10 @@
       "Every heist begins with one.",
       "Whisper me once and I start to spread."
     ],
-    "answers": ["secret", "a secret"],
+    "answers": [
+      "secret",
+      "a secret"
+    ],
     "hint": "Spies trade in them."
   },
   {
@@ -92,7 +112,9 @@
       "Libraries are full of me.",
       "They say I'm golden."
     ],
-    "answers": ["silence"],
+    "answers": [
+      "silence"
+    ],
     "hint": "Shh."
   },
   {
@@ -104,7 +126,9 @@
       "You can waste me, kill me, or save me — but never stop me.",
       "Every clock in this room is trying to measure me."
     ],
-    "answers": ["time"],
+    "answers": [
+      "time"
+    ],
     "hint": "Your round timer is eating it."
   },
   {
@@ -116,7 +140,11 @@
       "I'm empty by definition.",
       "Patch me up and I'm gone."
     ],
-    "answers": ["hole", "a hole", "pit"],
+    "answers": [
+      "hole",
+      "a hole",
+      "pit"
+    ],
     "hint": "Golfers aim for one."
   },
   {
@@ -128,7 +156,12 @@
       "A single match can push me back.",
       "Cat burglars love to work inside me."
     ],
-    "answers": ["darkness", "dark", "the dark", "night"],
+    "answers": [
+      "darkness",
+      "dark",
+      "the dark",
+      "night"
+    ],
     "hint": "Turn off the lights."
   },
   {
@@ -140,7 +173,4547 @@
       "I jingle in pockets and pile up in vaults.",
       "I'm round, metal, and easy to spend."
     ],
-    "answers": ["coin", "a coin"],
+    "answers": [
+      "coin",
+      "a coin"
+    ],
     "hint": "Pirates count them by the chestful."
+  },
+  {
+    "id": "riddle-013",
+    "title": "Lock Without a Door",
+    "lines": [
+      "I have a ring, but no finger to wear it.",
+      "I'm cut with teeth but never bite.",
+      "Lose me and you're standing outside.",
+      "Every lock is waiting for its own one of me."
+    ],
+    "answers": [
+      "key"
+    ],
+    "hint": "Jangles on a ring."
+  },
+  {
+    "id": "riddle-014",
+    "title": "The Patient Glass",
+    "lines": [
+      "I have hands but cannot clap.",
+      "I have a face but cannot smile.",
+      "I tick but I'm not a bug.",
+      "Look at me and you'll know when to run."
+    ],
+    "answers": [
+      "clock",
+      "watch"
+    ],
+    "hint": "It hangs on the wall."
+  },
+  {
+    "id": "riddle-015",
+    "title": "Wet While Drying",
+    "lines": [
+      "The more I dry, the wetter I get.",
+      "I hang in bathrooms waiting for you.",
+      "Beach days are not complete without me.",
+      "Throw me in to admit defeat."
+    ],
+    "answers": [
+      "towel"
+    ],
+    "hint": "You use one after a shower."
+  },
+  {
+    "id": "riddle-016",
+    "title": "Broken Before Use",
+    "lines": [
+      "You have to break me before you can use me.",
+      "I come in a shell but I'm not a nut.",
+      "Chickens make me without trying.",
+      "Scrambled, fried or boiled — you choose."
+    ],
+    "answers": [
+      "egg"
+    ],
+    "hint": "Breakfast staple."
+  },
+  {
+    "id": "riddle-017",
+    "title": "Many Teeth",
+    "lines": [
+      "I have many teeth, but I can't bite.",
+      "I run through your hair every morning.",
+      "Bald men don't need me.",
+      "Pocket-sized, plastic, and full of gaps."
+    ],
+    "answers": [
+      "comb"
+    ],
+    "hint": "Not a brush, but close."
+  },
+  {
+    "id": "riddle-018",
+    "title": "The Upside",
+    "lines": [
+      "What goes up but never comes down?",
+      "Every birthday adds to me.",
+      "You can lie about me, but you can't stop me.",
+      "Cake candles try to count me."
+    ],
+    "answers": [
+      "age",
+      "your age"
+    ],
+    "hint": "Grandparents have lots of it."
+  },
+  {
+    "id": "riddle-019",
+    "title": "Wordless Speaker",
+    "lines": [
+      "I have pages but I'm not a website.",
+      "I have a spine but no bones.",
+      "Open me and I'll tell you a story.",
+      "Libraries keep thousands of me on shelves."
+    ],
+    "answers": [
+      "book"
+    ],
+    "hint": "You read it."
+  },
+  {
+    "id": "riddle-020",
+    "title": "Mirror Mirror",
+    "lines": [
+      "I show you your face but I have none of my own.",
+      "Break me and they say you'll get seven years of bad luck.",
+      "I hang in hallways and hide in compacts.",
+      "I always tell you what's behind you."
+    ],
+    "answers": [
+      "mirror"
+    ],
+    "hint": "Vampires don't show up in one."
+  },
+  {
+    "id": "riddle-021",
+    "title": "Free Fall",
+    "lines": [
+      "I fall from the sky but never get hurt.",
+      "I'm made in clouds and land on rooftops.",
+      "Umbrellas exist because of me.",
+      "Plants drink me; picnics hate me."
+    ],
+    "answers": [
+      "rain",
+      "raindrop"
+    ],
+    "hint": "Bring a coat."
+  },
+  {
+    "id": "riddle-022",
+    "title": "Cold Cut",
+    "lines": [
+      "I'm cold and I melt, but I'm not snow.",
+      "Drop me in a drink to make it chill.",
+      "Skaters dance on me; ships fear my bergs.",
+      "I'm just water that got serious."
+    ],
+    "answers": [
+      "ice"
+    ],
+    "hint": "Freezer cubes."
+  },
+  {
+    "id": "riddle-023",
+    "title": "Lightning's Partner",
+    "lines": [
+      "You hear me but never see me.",
+      "I always arrive after the flash.",
+      "Count the seconds and I'll tell you how far the storm is.",
+      "Dogs hide under beds when I roll in."
+    ],
+    "answers": [
+      "thunder"
+    ],
+    "hint": "Boom."
+  },
+  {
+    "id": "riddle-024",
+    "title": "The Gap",
+    "lines": [
+      "I'm full of holes but I still hold water.",
+      "Kitchens and bathrooms keep me handy.",
+      "Squeeze me and I give it all back.",
+      "Some of me live at the bottom of the sea."
+    ],
+    "answers": [
+      "sponge"
+    ],
+    "hint": "Square ones live in pineapples on TV."
+  },
+  {
+    "id": "riddle-025",
+    "title": "Bright Idea",
+    "lines": [
+      "I have no flame, yet I glow.",
+      "Flip a switch and I wake up.",
+      "Cartoons draw me over heads with ideas.",
+      "I hang from the ceiling and fear the dark."
+    ],
+    "answers": [
+      "light bulb",
+      "bulb",
+      "lightbulb",
+      "lamp"
+    ],
+    "hint": "Edison made it famous."
+  },
+  {
+    "id": "riddle-026",
+    "title": "Two Faces",
+    "lines": [
+      "I have a bed but never sleep.",
+      "I have a mouth but never eat.",
+      "I run but never walk.",
+      "Fish call me home, and bridges cross me."
+    ],
+    "answers": [
+      "river"
+    ],
+    "hint": "It flows to the sea."
+  },
+  {
+    "id": "riddle-027",
+    "title": "Long Neck",
+    "lines": [
+      "I'm the tallest animal you'll ever meet.",
+      "Leaves at the treetop are my snack.",
+      "My spots are like fingerprints — no two match.",
+      "My neck is long but has only seven bones."
+    ],
+    "answers": [
+      "giraffe"
+    ],
+    "hint": "African savanna."
+  },
+  {
+    "id": "riddle-028",
+    "title": "Every Morning",
+    "lines": [
+      "I rise without legs.",
+      "I set without a table.",
+      "Roosters announce me; sleepers curse me.",
+      "Stare at me directly and you'll regret it."
+    ],
+    "answers": [
+      "sun",
+      "sunrise"
+    ],
+    "hint": "The nearest star."
+  },
+  {
+    "id": "riddle-029",
+    "title": "Pocket Ghost",
+    "lines": [
+      "I'm light as a feather, yet the strongest can't hold me for long.",
+      "You do me thousands of times a day without thinking.",
+      "Divers carry me in tanks.",
+      "Hold me too long and you'll turn blue."
+    ],
+    "answers": [
+      "breath",
+      "air"
+    ],
+    "hint": "Inhale."
+  },
+  {
+    "id": "riddle-030",
+    "title": "The Name Game",
+    "lines": [
+      "I belong to you, but others use me more.",
+      "Your parents gave me to you.",
+      "You write me at the top of every test.",
+      "Spies always use a fake one."
+    ],
+    "answers": [
+      "name",
+      "your name"
+    ],
+    "hint": "Hello, my ___ is…"
+  },
+  {
+    "id": "riddle-031",
+    "title": "Hard Shell",
+    "lines": [
+      "I carry my house on my back.",
+      "I'm famous for losing races — except one.",
+      "Some of me live for over a hundred years.",
+      "Pull my head in and I'm a rock."
+    ],
+    "answers": [
+      "tortoise",
+      "turtle"
+    ],
+    "hint": "Slow and steady."
+  },
+  {
+    "id": "riddle-032",
+    "title": "Paper Trail",
+    "lines": [
+      "I can fly without wings if you fold me right.",
+      "I start out white and end up covered in words.",
+      "Rock beats scissors, but I beat rock.",
+      "Trees gave their lives to make me."
+    ],
+    "answers": [
+      "paper"
+    ],
+    "hint": "Rock, ___, scissors."
+  },
+  {
+    "id": "riddle-033",
+    "title": "Needle Point",
+    "lines": [
+      "I have one eye, but I can't see.",
+      "I'm sharp at one end and dragged by a thread.",
+      "Hunt for me in a haystack.",
+      "Tailors stab cloth with me all day."
+    ],
+    "answers": [
+      "needle"
+    ],
+    "hint": "Sewing kit."
+  },
+  {
+    "id": "riddle-034",
+    "title": "Sweet Seal",
+    "lines": [
+      "Bees make me but never eat all of me.",
+      "I never spoil — jars of me were found in pharaohs' tombs.",
+      "Bears steal me; tea loves me.",
+      "I'm golden, sticky and sweet."
+    ],
+    "answers": [
+      "honey"
+    ],
+    "hint": "Hive gold."
+  },
+  {
+    "id": "riddle-035",
+    "title": "The Trail of Light",
+    "lines": [
+      "I'm born in a nest of fire and live for a second.",
+      "Make a wish when you see me fall.",
+      "I'm not a star, though people call me one.",
+      "Streak across the night and vanish."
+    ],
+    "answers": [
+      "shooting star",
+      "meteor",
+      "falling star"
+    ],
+    "hint": "Look up on an August night."
+  },
+  {
+    "id": "riddle-036",
+    "title": "Cold Brew",
+    "lines": [
+      "I'm black when you buy me, red when you use me, grey when you throw me away.",
+      "Barbecues need me.",
+      "I was once a tree.",
+      "Santa leaves a lump of me for naughty kids."
+    ],
+    "answers": [
+      "charcoal",
+      "coal"
+    ],
+    "hint": "Fuel for the grill."
+  },
+  {
+    "id": "riddle-037",
+    "title": "Sealed Lips",
+    "lines": [
+      "I can be cracked, made, told and played.",
+      "Comedians live by me.",
+      "If you don't get me, people explain me — and it's worse.",
+      "Knock knock — who's there?"
+    ],
+    "answers": [
+      "joke"
+    ],
+    "hint": "Ha ha."
+  },
+  {
+    "id": "riddle-038",
+    "title": "The Tower",
+    "lines": [
+      "I'm tall and stand by the sea.",
+      "My single eye spins all night.",
+      "Ships trust me to keep them off the rocks.",
+      "My keeper climbs my spiral stairs."
+    ],
+    "answers": [
+      "lighthouse"
+    ],
+    "hint": "Coastal warning."
+  },
+  {
+    "id": "riddle-039",
+    "title": "Six Faces",
+    "lines": [
+      "I have six faces but no eyes.",
+      "I have twenty-one eyes, but I can't see.",
+      "Throw me and fortunes change.",
+      "Board games roll me every turn."
+    ],
+    "answers": [
+      "die",
+      "dice"
+    ],
+    "hint": "Snake eyes."
+  },
+  {
+    "id": "riddle-040",
+    "title": "The Grip",
+    "lines": [
+      "I have a thumb and four fingers but I'm not alive.",
+      "I keep you warm in winter.",
+      "Boxers wear big padded ones.",
+      "Lose one and you'll only have half a pair."
+    ],
+    "answers": [
+      "glove",
+      "mitten"
+    ],
+    "hint": "Hand warmer."
+  },
+  {
+    "id": "riddle-041",
+    "title": "Under Construction",
+    "lines": [
+      "Spiders build me without a plan.",
+      "I'm sticky, silky and almost invisible.",
+      "Flies wish they had noticed me sooner.",
+      "The internet borrowed my name."
+    ],
+    "answers": [
+      "web",
+      "spider web",
+      "cobweb"
+    ],
+    "hint": "Charlotte wrote in one."
+  },
+  {
+    "id": "riddle-042",
+    "title": "Paper Money",
+    "lines": [
+      "I'm a promise you can fold into your wallet.",
+      "Presidents and queens stare out of me.",
+      "Heist crews count me by the stack.",
+      "I'm not paper, not really — I'm cotton."
+    ],
+    "answers": [
+      "banknote",
+      "money",
+      "cash",
+      "bill",
+      "note"
+    ],
+    "hint": "Fold it, spend it."
+  },
+  {
+    "id": "riddle-043",
+    "title": "The Burrower",
+    "lines": [
+      "I'm cut but never bleed.",
+      "I'm dealt but never sold.",
+      "Fifty-two of my family travel together.",
+      "Kings, queens and jacks are my royals."
+    ],
+    "answers": [
+      "card",
+      "playing card",
+      "cards"
+    ],
+    "hint": "Shuffle and deal."
+  },
+  {
+    "id": "riddle-044",
+    "title": "Bubble Trouble",
+    "lines": [
+      "I'm made of water and air, round as a pearl.",
+      "Children chase me in the garden.",
+      "Touch me and I vanish with a pop.",
+      "Soap gives me a rainbow skin."
+    ],
+    "answers": [
+      "bubble",
+      "soap bubble"
+    ],
+    "hint": "Blow through a wand."
+  },
+  {
+    "id": "riddle-045",
+    "title": "Endless Circle",
+    "lines": [
+      "I have no beginning and no end.",
+      "I'm made of gold or silver and slipped on at weddings.",
+      "Heroes destroy evil ones in volcanoes.",
+      "I sit on a finger and mean forever."
+    ],
+    "answers": [
+      "ring",
+      "wedding ring"
+    ],
+    "hint": "One to rule them all."
+  },
+  {
+    "id": "riddle-046",
+    "title": "Footprints in Air",
+    "lines": [
+      "I'm always in front of you but can never be seen.",
+      "Plans are made for me.",
+      "Fortune tellers claim to read me.",
+      "Today becomes me — wait, no, the other way round."
+    ],
+    "answers": [
+      "future",
+      "tomorrow"
+    ],
+    "hint": "Not past, not present."
+  },
+  {
+    "id": "riddle-047",
+    "title": "Shrinking Word",
+    "lines": [
+      "I'm a word of five letters.",
+      "Add two letters to me and I become shorter.",
+      "I start with S.",
+      "I describe a dwarf, a fuse, and a summer night."
+    ],
+    "answers": [
+      "short"
+    ],
+    "hint": "Add -er."
+  },
+  {
+    "id": "riddle-048",
+    "title": "Tail in the Wind",
+    "lines": [
+      "I have no wings, yet I fly.",
+      "A string keeps me from escaping.",
+      "Children run with me on windy days.",
+      "My long tail keeps me steady in the sky."
+    ],
+    "answers": [
+      "kite"
+    ],
+    "hint": "Benjamin Franklin flew one in a storm."
+  },
+  {
+    "id": "riddle-049",
+    "title": "Snow Day",
+    "lines": [
+      "I'm made in winter with a carrot nose.",
+      "Coal eyes and twig arms finish me off.",
+      "I stand in gardens and never move.",
+      "The sun is my only enemy."
+    ],
+    "answers": [
+      "snowman"
+    ],
+    "hint": "Build one in the yard."
+  },
+  {
+    "id": "riddle-050",
+    "title": "Crown Jewel",
+    "lines": [
+      "I have a crown but I'm not a king.",
+      "Spiky outside, sweet and yellow inside.",
+      "Some put me on pizza and start arguments.",
+      "I grow on the ground, not on a tree."
+    ],
+    "answers": [
+      "pineapple"
+    ],
+    "hint": "Tropical fruit."
+  },
+  {
+    "id": "riddle-051",
+    "title": "The Sphinx's Question",
+    "lines": [
+      "I walk on four legs in the morning.",
+      "At noon I walk on two.",
+      "In the evening I walk on three.",
+      "The third leg is a walking stick."
+    ],
+    "answers": [
+      "man",
+      "human",
+      "person",
+      "human being"
+    ],
+    "hint": "Morning, noon and night are a lifetime."
+  },
+  {
+    "id": "riddle-052",
+    "title": "Endless Stairs",
+    "lines": [
+      "I go up and down, but I never move.",
+      "You climb me to reach the next floor.",
+      "Escalators are my lazy cousins.",
+      "Thieves creak on my wooden steps."
+    ],
+    "answers": [
+      "stairs",
+      "staircase",
+      "steps"
+    ],
+    "hint": "Up to the attic."
+  },
+  {
+    "id": "riddle-053",
+    "title": "The Overcoat",
+    "lines": [
+      "I'm put on at night and taken off in the morning.",
+      "Teddy bears and cartoon characters decorate me.",
+      "Two pieces: a top and bottoms.",
+      "Wear me to a sleepover."
+    ],
+    "answers": [
+      "pajamas",
+      "pyjamas"
+    ],
+    "hint": "Bedtime clothes."
+  },
+  {
+    "id": "riddle-054",
+    "title": "Black and White",
+    "lines": [
+      "I have keys, but no locks.",
+      "Eighty-eight of them, black and white.",
+      "Grand ones stand in concert halls.",
+      "Hammers inside me strike strings when you play."
+    ],
+    "answers": [
+      "piano"
+    ],
+    "hint": "Mozart played one."
+  },
+  {
+    "id": "riddle-055",
+    "title": "Low Flier",
+    "lines": [
+      "I wear a coat all winter and pants in the summer.",
+      "Wag, fetch, sit — I know them all.",
+      "I'm called man's best friend.",
+      "I bark at the mail carrier."
+    ],
+    "answers": [
+      "dog"
+    ],
+    "hint": "Woof."
+  },
+  {
+    "id": "riddle-056",
+    "title": "Big Blue",
+    "lines": [
+      "I cover most of the planet.",
+      "I have waves but never say goodbye.",
+      "Salty, deep and full of fish.",
+      "Pacific, Atlantic, Indian — pick one."
+    ],
+    "answers": [
+      "ocean",
+      "sea"
+    ],
+    "hint": "Ships cross it."
+  },
+  {
+    "id": "riddle-057",
+    "title": "Contagious",
+    "lines": [
+      "I'm catching, but I'm not a disease.",
+      "Tickles start me; jokes earn me.",
+      "Doctors call me the best medicine.",
+      "Ha ha ha."
+    ],
+    "answers": [
+      "laughter",
+      "laugh",
+      "laughing"
+    ],
+    "hint": "Best medicine."
+  },
+  {
+    "id": "riddle-058",
+    "title": "The Collector",
+    "lines": [
+      "I'm taken before you're given me.",
+      "Smile when I'm made.",
+      "Albums and phones keep millions of me.",
+      "Say cheese!"
+    ],
+    "answers": [
+      "photo",
+      "photograph",
+      "picture"
+    ],
+    "hint": "Snap."
+  },
+  {
+    "id": "riddle-059",
+    "title": "Hollow Heart",
+    "lines": [
+      "I have a neck but no head.",
+      "I wear a cap but have no hair.",
+      "Messages sometimes sail inside me.",
+      "Pop my cork and the party starts."
+    ],
+    "answers": [
+      "bottle"
+    ],
+    "hint": "Glass container."
+  },
+  {
+    "id": "riddle-060",
+    "title": "Footless Runner",
+    "lines": [
+      "I have a nose that runs, eyes that water and a head that aches.",
+      "Sneezes announce me.",
+      "Tissues are my enemy.",
+      "I'm common, and I catch you in winter."
+    ],
+    "answers": [
+      "cold",
+      "the cold",
+      "common cold",
+      "flu"
+    ],
+    "hint": "Achoo."
+  },
+  {
+    "id": "riddle-061",
+    "title": "The Sharp One",
+    "lines": [
+      "I have a thousand needles but I don't sew.",
+      "I roll into a ball when I'm scared.",
+      "Sonic is my most famous cousin.",
+      "I snuffle through gardens at night."
+    ],
+    "answers": [
+      "hedgehog",
+      "porcupine"
+    ],
+    "hint": "Spiky little mammal."
+  },
+  {
+    "id": "riddle-062",
+    "title": "Sand Timer",
+    "lines": [
+      "I'm waisted, but I never eat.",
+      "Turn me over and I start again.",
+      "Grains fall through my narrow middle.",
+      "Board games use me to time your turn."
+    ],
+    "answers": [
+      "hourglass",
+      "sand timer",
+      "egg timer"
+    ],
+    "hint": "Two glass bulbs."
+  },
+  {
+    "id": "riddle-gen-0001",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"LOOT\" but not in \"KOALA\".",
+      "My second is in \"PEEP\" but not in \"POPLAR\".",
+      "My third is in \"NOON\" but not in \"HADDOCK\".",
+      "My fourth is in \"BANANA\" but not in \"ALIBI\".",
+      "My fifth is in \"MINIM\" but not in \"DENMARK\".",
+      "My sixth is in \"STATS\" but not in \"TRACTOR\"."
+    ],
+    "answers": [
+      "tennis"
+    ],
+    "hint": "It's a sport or game."
+  },
+  {
+    "id": "riddle-gen-0002",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"WILLOW\" but not in \"GORILLA\".",
+      "My second is in \"GHANA\" but not in \"GARDEN\".",
+      "My third is in \"KARATE\" but not in \"TURKEY\".",
+      "My fourth is in \"SALSA\" but not in \"MARACAS\".",
+      "My fifth is in \"TUNE\" but not in \"TURBAN\"."
+    ],
+    "answers": [
+      "whale"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0003",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"PEAR\" but not in \"EARTH\".",
+      "My second is in \"ULNA\" but not in \"ANGOLA\".",
+      "My third is in \"ZIPPER\" but not in \"PIRATE\".",
+      "My fourth is in \"ZEBRA\" but not in \"BREAD\".",
+      "My fifth is in \"SALSA\" but not in \"CATFISH\".",
+      "My sixth is in \"SHEEP\" but not in \"SPANISH\"."
+    ],
+    "answers": [
+      "puzzle"
+    ],
+    "hint": "It's a sport or game."
+  },
+  {
+    "id": "riddle-gen-0004",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"CORN\" but not in \"KOREAN\".",
+      "My second is in \"SAGE\" but not in \"SINGER\".",
+      "My third is in \"ERASER\" but not in \"KRAKEN\".",
+      "My fourth is in \"POTATO\" but not in \"POLAND\".",
+      "My fifth is in \"CANDLE\" but not in \"DANCER\".",
+      "My sixth is in \"LEGO\" but not in \"GOLD\"."
+    ],
+    "answers": [
+      "castle"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0005",
+    "title": "Scrambled Signal",
+    "lines": [
+      "My first is in \"NIGERIA\" but not in \"GLACIER\".",
+      "My second is in \"GORGON\" but not in \"GARDEN\".",
+      "My third is in \"LONDON\" but not in \"CANDLE\".",
+      "My fourth is in \"DEER\" but not in \"BARBER\".",
+      "My fifth is in \"LEEK\" but not in \"KIDNEY\".",
+      "My sixth is in \"RACECAR\" but not in \"CARROT\"."
+    ],
+    "answers": [
+      "noodle"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0006",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"LONDON\" but not in \"HONDA\".",
+      "My second is in \"NEPTUNE\" but not in \"TURNIP\".",
+      "My third is in \"METRE\" but not in \"WAITER\".",
+      "My fourth is in \"GONG\" but not in \"IGUANA\".",
+      "My fifth is in \"TENET\" but not in \"FOREST\"."
+    ],
+    "answers": [
+      "lemon"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0007",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"STONE\" but not in \"TONNE\".",
+      "My second is in \"RACECAR\" but not in \"CAIRO\".",
+      "My third is in \"HEART\" but not in \"HORNET\".",
+      "My fourth is in \"SNAIL\" but not in \"PERSIAN\"."
+    ],
+    "answers": [
+      "seal"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0008",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"MAZDA\" but not in \"MADAM\".",
+      "My second is in \"LADLE\" but not in \"DAHLIA\".",
+      "My third is in \"ROBOT\" but not in \"TROUT\".",
+      "My fourth is in \"RIVER\" but not in \"JIVE\".",
+      "My fifth is in \"HAIL\" but not in \"CHISEL\"."
+    ],
+    "answers": [
+      "zebra"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0009",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"DEER\" but not in \"HUMERUS\".",
+      "My second is in \"PLUTO\" but not in \"SPATULA\".",
+      "My third is in \"ANNA\" but not in \"ECUADOR\".",
+      "My fourth is in \"OUNCE\" but not in \"OCEAN\".",
+      "My fifth is in \"PASTA\" but not in \"SPANISH\"."
+    ],
+    "answers": [
+      "donut"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0010",
+    "title": "Cipher Wheel",
+    "lines": [
+      "My first is in \"OTTO\" but not in \"HORSE\".",
+      "My second is in \"OTTAWA\" but not in \"WALTZ\".",
+      "My third is in \"LIMA\" but not in \"LIME\".",
+      "My fourth is in \"SYDNEY\" but not in \"KIDNEY\".",
+      "My fifth is in \"TACO\" but not in \"ANCHOVY\"."
+    ],
+    "answers": [
+      "toast"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0011",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"ROTOR\" but not in \"CITRINE\".",
+      "My second is in \"TORONTO\" but not in \"DRONE\".",
+      "My third is in \"TIARA\" but not in \"BRAZIL\".",
+      "My fourth is in \"GINGER\" but not in \"ROWING\".",
+      "My fifth is in \"PEPPER\" but not in \"PEACH\"."
+    ],
+    "answers": [
+      "otter"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0012",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"OATS\" but not in \"PARROT\".",
+      "My second is in \"ANNA\" but not in \"ENGLISH\".",
+      "My third is in \"FIAT\" but not in \"APRICOT\".",
+      "My fourth is in \"REFER\" but not in \"FLOUR\"."
+    ],
+    "answers": [
+      "safe"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0013",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"TIGER\" but not in \"TERMITE\".",
+      "My second is in \"BURGER\" but not in \"GERBIL\".",
+      "My third is in \"CATAN\" but not in \"CORNET\".",
+      "My fourth is in \"METRE\" but not in \"MINUTE\".",
+      "My fifth is in \"DINAR\" but not in \"NIGERIA\"."
+    ],
+    "answers": [
+      "guard"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0014",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"BRASS\" but not in \"STAR\".",
+      "My second is in \"SOLOS\" but not in \"SENEGAL\".",
+      "My third is in \"ONYX\" but not in \"PEONY\".",
+      "My fourth is in \"ALIBI\" but not in \"BLADDER\".",
+      "My fifth is in \"RAIN\" but not in \"DIRHAM\".",
+      "My sixth is in \"GRANITE\" but not in \"TRAINER\"."
+    ],
+    "answers": [
+      "boxing"
+    ],
+    "hint": "It's a sport or game."
+  },
+  {
+    "id": "riddle-gen-0015",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"MARS\" but not in \"SPARROW\".",
+      "My second is in \"ROSE\" but not in \"SWORD\".",
+      "My third is in \"PALM\" but not in \"SWAMP\".",
+      "My fourth is in \"OTTER\" but not in \"PEWTER\".",
+      "My fifth is in \"SAND\" but not in \"ADIDAS\"."
+    ],
+    "answers": [
+      "melon"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0016",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"CAIRO\" but not in \"ROMANIA\".",
+      "My second is in \"BEANIE\" but not in \"BEIJING\".",
+      "My third is in \"ANNA\" but not in \"MARIMBA\".",
+      "My fourth is in \"FERRY\" but not in \"FERN\".",
+      "My fifth is in \"LAOS\" but not in \"CASTLE\".",
+      "My sixth is in \"BANANA\" but not in \"BAKER\"."
+    ],
+    "answers": [
+      "canyon"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0017",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"CHAIR\" but not in \"ARABIC\".",
+      "My second is in \"LILY\" but not in \"BLIMP\".",
+      "My third is in \"SEAL\" but not in \"SPATULA\".",
+      "My fourth is in \"ANNA\" but not in \"FEDORA\".",
+      "My fifth is in \"CARROT\" but not in \"OSTRICH\"."
+    ],
+    "answers": [
+      "hyena"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0018",
+    "title": "Missing Letters",
+    "lines": [
+      "My first is in \"SHEEP\" but not in \"PERSIAN\".",
+      "My second is in \"CORN\" but not in \"CURLING\".",
+      "My third is in \"DEER\" but not in \"SYDNEY\".",
+      "My fourth is in \"SALAD\" but not in \"FINLAND\".",
+      "My fifth is in \"METRE\" but not in \"STORM\"."
+    ],
+    "answers": [
+      "horse"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0019",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"MILE\" but not in \"IRELAND\".",
+      "My second is in \"HOUR\" but not in \"BRUSH\".",
+      "My third is in \"DOOR\" but not in \"DEER\".",
+      "My fourth is in \"ADIDAS\" but not in \"DIRHAM\".",
+      "My fifth is in \"TENET\" but not in \"BUTTON\"."
+    ],
+    "answers": [
+      "moose"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0020",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"BARBER\" but not in \"LOAFER\".",
+      "My second is in \"OBOE\" but not in \"ROBOT\".",
+      "My third is in \"ANNA\" but not in \"MONTH\".",
+      "My fourth is in \"TRAIN\" but not in \"GUITAR\"."
+    ],
+    "answers": [
+      "bean"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0021",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"TUNNEL\" but not in \"NUTMEG\".",
+      "My second is in \"BEAR\" but not in \"BRONZE\".",
+      "My third is in \"SAGE\" but not in \"HAMSTER\".",
+      "My fourth is in \"GOAT\" but not in \"GRANITE\".",
+      "My fifth is in \"OBOE\" but not in \"MARBLE\".",
+      "My sixth is in \"ANNA\" but not in \"CAVE\"."
+    ],
+    "answers": [
+      "lagoon"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0022",
+    "title": "Missing Letters",
+    "lines": [
+      "My first is in \"PEEP\" but not in \"MEADOW\".",
+      "My second is in \"ONION\" but not in \"PEONY\".",
+      "My third is in \"OPAL\" but not in \"TEAPOT\".",
+      "My fourth is in \"SOLOS\" but not in \"BASSOON\".",
+      "My fifth is in \"OBOE\" but not in \"BIPLANE\".",
+      "My sixth is in \"SWAN\" but not in \"TSUNAMI\"."
+    ],
+    "answers": [
+      "pillow"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0023",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"BRASS\" but not in \"LASER\".",
+      "My second is in \"REAL\" but not in \"ROUBLE\".",
+      "My third is in \"DEED\" but not in \"GECKO\".",
+      "My fourth is in \"FROG\" but not in \"LOAFER\".",
+      "My fifth is in \"TENET\" but not in \"TUNA\".",
+      "My sixth is in \"DINAR\" but not in \"ISLAND\"."
+    ],
+    "answers": [
+      "badger"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0024",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"LETTER\" but not in \"LASER\".",
+      "My second is in \"TUNE\" but not in \"SONNET\".",
+      "My third is in \"NOON\" but not in \"TOWEL\".",
+      "My fourth is in \"ANNA\" but not in \"SAFE\".",
+      "My fifth is in \"HORSE\" but not in \"OSTRICH\".",
+      "My sixth is in \"ITALIAN\" but not in \"TUNISIA\"."
+    ],
+    "answers": [
+      "tunnel"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0025",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"TREE\" but not in \"TROUT\".",
+      "My second is in \"BANANA\" but not in \"BERLIN\".",
+      "My third is in \"GARDEN\" but not in \"SARDINE\".",
+      "My fourth is in \"ALIBI\" but not in \"TIBIA\".",
+      "My fifth is in \"DEED\" but not in \"DIRHAM\"."
+    ],
+    "answers": [
+      "eagle"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0026",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"MOOSE\" but not in \"SOCCER\".",
+      "My second is in \"CELLO\" but not in \"PELICAN\".",
+      "My third is in \"ROUBLE\" but not in \"LOBSTER\".",
+      "My fourth is in \"OATS\" but not in \"LAPTOP\".",
+      "My fifth is in \"DEED\" but not in \"HYDRA\"."
+    ],
+    "answers": [
+      "mouse"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0027",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"PEEP\" but not in \"DESERT\".",
+      "My second is in \"TUNA\" but not in \"THUNDER\".",
+      "My third is in \"PESO\" but not in \"PHONE\".",
+      "My fourth is in \"BOOT\" but not in \"BASSOON\".",
+      "My fifth is in \"ZEBRA\" but not in \"BRONZE\"."
+    ],
+    "answers": [
+      "pasta"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0028",
+    "title": "Scrambled Signal",
+    "lines": [
+      "My first is in \"KAYAKS\" but not in \"HUSKY\".",
+      "My second is in \"ANNA\" but not in \"MALLET\".",
+      "My third is in \"CROOK\" but not in \"KOREAN\".",
+      "My fourth is in \"HAIL\" but not in \"SOMALIA\".",
+      "My fifth is in \"OSLO\" but not in \"SENEGAL\".",
+      "My sixth is in \"RACECAR\" but not in \"BEACH\"."
+    ],
+    "answers": [
+      "anchor"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0029",
+    "title": "Cipher Wheel",
+    "lines": [
+      "My first is in \"CHOIR\" but not in \"UNICORN\".",
+      "My second is in \"OBOE\" but not in \"BOXING\".",
+      "My third is in \"WILLOW\" but not in \"WINDOW\".",
+      "My fourth is in \"MOROCCO\" but not in \"CORNET\".",
+      "My fifth is in \"PESO\" but not in \"CYCLOPS\".",
+      "My sixth is in \"LOTUS\" but not in \"SEOUL\"."
+    ],
+    "answers": [
+      "helmet"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0030",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"REFER\" but not in \"RACECAR\".",
+      "My second is in \"REAL\" but not in \"VULTURE\".",
+      "My third is in \"RAND\" but not in \"CANADA\".",
+      "My fourth is in \"METRE\" but not in \"THUNDER\".",
+      "My fifth is in \"DEER\" but not in \"DRAGON\".",
+      "My sixth is in \"IRIS\" but not in \"SPHINX\"."
+    ],
+    "answers": [
+      "farmer"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0031",
+    "title": "Missing Letters",
+    "lines": [
+      "My first is in \"PARIS\" but not in \"PRISON\".",
+      "My second is in \"ROSE\" but not in \"STETSON\".",
+      "My third is in \"PATELLA\" but not in \"BIPLANE\".",
+      "My fourth is in \"MINER\" but not in \"GERMANY\".",
+      "My fifth is in \"SPAIN\" but not in \"PIRANHA\".",
+      "My sixth is in \"TENET\" but not in \"PENCIL\"."
+    ],
+    "answers": [
+      "artist"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0032",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"CLAMP\" but not in \"MAPLE\".",
+      "My second is in \"BAHT\" but not in \"BALLET\".",
+      "My third is in \"ACRE\" but not in \"SCARF\".",
+      "My fourth is in \"FLEA\" but not in \"LADDER\"."
+    ],
+    "answers": [
+      "chef"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0033",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"KRAKEN\" but not in \"OREGANO\".",
+      "My second is in \"ALIBI\" but not in \"BLIMP\".",
+      "My third is in \"BRASS\" but not in \"BASKET\".",
+      "My fourth is in \"GHANA\" but not in \"ENGLISH\".",
+      "My fifth is in \"STAR\" but not in \"WALRUS\".",
+      "My sixth is in \"ERASER\" but not in \"MARS\"."
+    ],
+    "answers": [
+      "karate"
+    ],
+    "hint": "It's a sport or game."
+  },
+  {
+    "id": "riddle-gen-0034",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"LAOS\" but not in \"BOLIVIA\".",
+      "My second is in \"PLUM\" but not in \"MAPLE\".",
+      "My third is in \"SAGAS\" but not in \"SAILOR\".",
+      "My fourth is in \"ACRE\" but not in \"SOCCER\".",
+      "My fifth is in \"NURSE\" but not in \"VENUS\"."
+    ],
+    "answers": [
+      "sugar"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0035",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"PEEP\" but not in \"BEETLE\".",
+      "My second is in \"GHANA\" but not in \"OREGANO\".",
+      "My third is in \"CORN\" but not in \"CENTURY\".",
+      "My fourth is in \"NOON\" but not in \"GOOSE\".",
+      "My fifth is in \"UKULELE\" but not in \"SKULL\"."
+    ],
+    "answers": [
+      "phone"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0036",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"BEAR\" but not in \"HAMSTER\".",
+      "My second is in \"ERASER\" but not in \"SPARROW\".",
+      "My third is in \"LLAMA\" but not in \"LIME\".",
+      "My fourth is in \"RICE\" but not in \"BERLIN\".",
+      "My fifth is in \"SPANISH\" but not in \"PERSIAN\"."
+    ],
+    "answers": [
+      "beach"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0037",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"ARTIST\" but not in \"RADIUS\".",
+      "My second is in \"UGANDA\" but not in \"GONDOLA\".",
+      "My third is in \"BAOBAB\" but not in \"EUROPA\".",
+      "My fourth is in \"HYENA\" but not in \"HONEY\"."
+    ],
+    "answers": [
+      "tuba"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0038",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"ACRE\" but not in \"BEAR\".",
+      "My second is in \"TERMITE\" but not in \"VIETNAM\".",
+      "My third is in \"SOLOS\" but not in \"SALAD\".",
+      "My fourth is in \"KIWI\" but not in \"HAIKU\".",
+      "My fifth is in \"TORONTO\" but not in \"TOASTER\"."
+    ],
+    "answers": [
+      "crown"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0039",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"MALI\" but not in \"SWAHILI\".",
+      "My second is in \"RISK\" but not in \"SHARK\".",
+      "My third is in \"ANNA\" but not in \"ARCHERY\".",
+      "My fourth is in \"DESERT\" but not in \"DARTS\".",
+      "My fifth is in \"IRIS\" but not in \"SIAMESE\"."
+    ],
+    "answers": [
+      "miner"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0040",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"HAIL\" but not in \"IRELAND\".",
+      "My second is in \"SOLOS\" but not in \"SHIELD\".",
+      "My third is in \"CARP\" but not in \"POPLAR\".",
+      "My fourth is in \"KRONA\" but not in \"OREGANO\".",
+      "My fifth is in \"MITTEN\" but not in \"TSUNAMI\".",
+      "My sixth is in \"KAYAK\" but not in \"SHARK\"."
+    ],
+    "answers": [
+      "hockey"
+    ],
+    "hint": "It's a sport or game."
+  },
+  {
+    "id": "riddle-gen-0041",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"SEAL\" but not in \"PLANET\".",
+      "My second is in \"WASP\" but not in \"SPANISH\".",
+      "My third is in \"SALSA\" but not in \"LOBSTER\".",
+      "My fourth is in \"TENET\" but not in \"TESLA\"."
+    ],
+    "answers": [
+      "swan"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0042",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"LAOS\" but not in \"SOLOS\".",
+      "My second is in \"PINE\" but not in \"MINUTE\".",
+      "My third is in \"PANDA\" but not in \"TORNADO\".",
+      "My fourth is in \"HAIL\" but not in \"HYUNDAI\".",
+      "My fifth is in \"STEEL\" but not in \"SPATULA\"."
+    ],
+    "answers": [
+      "apple"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0043",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"PESO\" but not in \"STONE\".",
+      "My second is in \"DILL\" but not in \"CLOUD\".",
+      "My third is in \"LOOT\" but not in \"BUTTON\".",
+      "My fourth is in \"RADIO\" but not in \"RADISH\".",
+      "My fifth is in \"TOWEL\" but not in \"YELLOW\"."
+    ],
+    "answers": [
+      "pilot"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0044",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"SAGAS\" but not in \"HAMSTER\".",
+      "My second is in \"ERASER\" but not in \"SOCCER\".",
+      "My third is in \"TIARA\" but not in \"HAITI\".",
+      "My fourth is in \"DEED\" but not in \"LEAGUE\".",
+      "My fifth is in \"RIDER\" but not in \"MADRID\".",
+      "My sixth is in \"INDIA\" but not in \"DAHLIA\"."
+    ],
+    "answers": [
+      "garden"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0045",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"CODE\" but not in \"CLOVES\".",
+      "My second is in \"LADDER\" but not in \"DOLLAR\".",
+      "My third is in \"DECADE\" but not in \"IRELAND\".",
+      "My fourth is in \"NOON\" but not in \"VANILLA\".",
+      "My fifth is in \"POPPY\" but not in \"POKER\"."
+    ],
+    "answers": [
+      "decoy"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0046",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"RICE\" but not in \"NIGERIA\".",
+      "My second is in \"POET\" but not in \"NEPTUNE\".",
+      "My third is in \"MOON\" but not in \"POLAND\".",
+      "My fourth is in \"CANOE\" but not in \"TOUCAN\".",
+      "My fifth is in \"BOOTS\" but not in \"PHOBOS\"."
+    ],
+    "answers": [
+      "comet"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0047",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"SLEET\" but not in \"PLATE\".",
+      "My second is in \"TITAN\" but not in \"SPINACH\".",
+      "My third is in \"ROME\" but not in \"TRUMPET\".",
+      "My fourth is in \"RAND\" but not in \"SUDAN\".",
+      "My fifth is in \"LAMP\" but not in \"SPANIEL\"."
+    ],
+    "answers": [
+      "storm"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0048",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"POPLAR\" but not in \"POLAND\".",
+      "My second is in \"RAIN\" but not in \"SURFING\".",
+      "My third is in \"CIVIC\" but not in \"CHAIR\".",
+      "My fourth is in \"TONNE\" but not in \"TORONTO\".",
+      "My fifth is in \"BERN\" but not in \"BRIDGE\"."
+    ],
+    "answers": [
+      "raven"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0049",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"DECADE\" but not in \"EMERALD\".",
+      "My second is in \"EARTH\" but not in \"WAITER\".",
+      "My third is in \"NISSAN\" but not in \"SKIING\".",
+      "My fourth is in \"CROATIA\" but not in \"TRACTOR\".",
+      "My fifth is in \"ROTOR\" but not in \"POET\"."
+    ],
+    "answers": [
+      "chair"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0050",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"ERASER\" but not in \"RAVEN\".",
+      "My second is in \"RACECAR\" but not in \"BEAR\".",
+      "My third is in \"ANNA\" but not in \"MINT\".",
+      "My fourth is in \"CROOK\" but not in \"SOCK\".",
+      "My fifth is in \"FOREST\" but not in \"SCOOTER\"."
+    ],
+    "answers": [
+      "scarf"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0051",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"MADAM\" but not in \"SANDER\".",
+      "My second is in \"LIRA\" but not in \"LYRIC\".",
+      "My third is in \"PEEP\" but not in \"RENAULT\".",
+      "My fourth is in \"NOODLE\" but not in \"DRONE\".",
+      "My fifth is in \"EAGLE\" but not in \"GALLON\"."
+    ],
+    "answers": [
+      "maple"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0052",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"JAPAN\" but not in \"SPAIN\".",
+      "My second is in \"CELLO\" but not in \"FALCON\".",
+      "My third is in \"WILLOW\" but not in \"SAILOR\".",
+      "My fourth is in \"RACECAR\" but not in \"CROWBAR\".",
+      "My fifth is in \"LIME\" but not in \"MINUTE\"."
+    ],
+    "answers": [
+      "jewel"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0053",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"ESCAPE\" but not in \"SPRUCE\".",
+      "My second is in \"SANDAL\" but not in \"SARDINE\".",
+      "My third is in \"TERRIER\" but not in \"BUTTER\".",
+      "My fourth is in \"BERN\" but not in \"FRANCE\".",
+      "My fifth is in \"HAITI\" but not in \"ATHENS\"."
+    ],
+    "answers": [
+      "alibi"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0054",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"PESO\" but not in \"COPPER\".",
+      "My second is in \"BEETLE\" but not in \"BLENDER\".",
+      "My third is in \"TEMPO\" but not in \"TRUMPET\".",
+      "My fourth is in \"BANANA\" but not in \"SUBARU\".",
+      "My fifth is in \"DEED\" but not in \"BAND\"."
+    ],
+    "answers": [
+      "stone"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0055",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"BOWLER\" but not in \"FLOWER\".",
+      "My second is in \"BAOBAB\" but not in \"BEAVER\".",
+      "My third is in \"LOOT\" but not in \"PLATE\".",
+      "My fourth is in \"RAFT\" but not in \"GIRAFFE\".",
+      "My fifth is in \"SEAL\" but not in \"PELICAN\"."
+    ],
+    "answers": [
+      "boots"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0056",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"DEED\" but not in \"RICE\".",
+      "My second is in \"KENYA\" but not in \"MONKEY\".",
+      "My third is in \"BARBER\" but not in \"BEANIE\".",
+      "My fourth is in \"STATS\" but not in \"SPAIN\".",
+      "My fifth is in \"HEIST\" but not in \"THIEF\"."
+    ],
+    "answers": [
+      "darts"
+    ],
+    "hint": "It's a sport or game."
+  },
+  {
+    "id": "riddle-gen-0057",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"MARS\" but not in \"DARTS\".",
+      "My second is in \"MAMBO\" but not in \"COMB\".",
+      "My third is in \"CORN\" but not in \"APRICOT\".",
+      "My fourth is in \"EAGLE\" but not in \"APPLE\".",
+      "My fifth is in \"OBOE\" but not in \"BARGE\"."
+    ],
+    "answers": [
+      "mango"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0058",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"MALI\" but not in \"MILE\".",
+      "My second is in \"LLAMA\" but not in \"SAMBA\".",
+      "My third is in \"CARAT\" but not in \"CRICKET\".",
+      "My fourth is in \"PERSIAN\" but not in \"SPANIEL\".",
+      "My fifth is in \"MOON\" but not in \"UNICORN\"."
+    ],
+    "answers": [
+      "alarm"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0059",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"OPAL\" but not in \"PEACOCK\".",
+      "My second is in \"MIST\" but not in \"HAMSTER\".",
+      "My third is in \"OATS\" but not in \"SPATULA\".",
+      "My fourth is in \"NOON\" but not in \"MAMBO\"."
+    ],
+    "answers": [
+      "lion"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0060",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"BERN\" but not in \"THUNDER\".",
+      "My second is in \"BURGER\" but not in \"BADGER\".",
+      "My third is in \"CHEESE\" but not in \"HAMSTER\".",
+      "My fourth is in \"OKAPI\" but not in \"APRICOT\".",
+      "My fifth is in \"PERU\" but not in \"TURNIP\".",
+      "My sixth is in \"PASTA\" but not in \"PARSLEY\"."
+    ],
+    "answers": [
+      "bucket"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0061",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"MANGO\" but not in \"DIAMOND\".",
+      "My second is in \"RUSSIAN\" but not in \"PARSNIP\".",
+      "My third is in \"LIRA\" but not in \"CEREAL\".",
+      "My fourth is in \"TOWER\" but not in \"FLOWER\".",
+      "My fifth is in \"BANANA\" but not in \"DUBLIN\".",
+      "My sixth is in \"MARS\" but not in \"SAMBA\"."
+    ],
+    "answers": [
+      "guitar"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0062",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"FOOT\" but not in \"SONNET\".",
+      "My second is in \"ULNA\" but not in \"CENTAUR\".",
+      "My third is in \"TROUT\" but not in \"VULTURE\".",
+      "My fourth is in \"WASP\" but not in \"PEGASUS\".",
+      "My fifth is in \"ERASER\" but not in \"STAIRS\".",
+      "My sixth is in \"TREE\" but not in \"MITTEN\"."
+    ],
+    "answers": [
+      "flower"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0063",
+    "title": "Scrambled Signal",
+    "lines": [
+      "My first is in \"CARP\" but not in \"PEARL\".",
+      "My second is in \"CAKE\" but not in \"PICKLE\".",
+      "My third is in \"MOON\" but not in \"PHONE\".",
+      "My fourth is in \"CODE\" but not in \"DOCTOR\".",
+      "My fifth is in \"ROME\" but not in \"COMET\".",
+      "My sixth is in \"TRAIN\" but not in \"CITRINE\"."
+    ],
+    "answers": [
+      "camera"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0064",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"TORONTO\" but not in \"TONNE\".",
+      "My second is in \"TOWER\" but not in \"WAITER\".",
+      "My third is in \"BONGO\" but not in \"TONGS\".",
+      "My fourth is in \"TERRIER\" but not in \"LOBSTER\".",
+      "My fifth is in \"NOON\" but not in \"OCTOPUS\"."
+    ],
+    "answers": [
+      "robin"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0065",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"TACO\" but not in \"TOPAZ\".",
+      "My second is in \"HANNAH\" but not in \"BANANA\".",
+      "My third is in \"BARBER\" but not in \"BRAIN\".",
+      "My fourth is in \"DESERT\" but not in \"THUNDER\".",
+      "My fifth is in \"MOOSE\" but not in \"COMET\"."
+    ],
+    "answers": [
+      "chess"
+    ],
+    "hint": "It's a sport or game."
+  },
+  {
+    "id": "riddle-gen-0066",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"RACECAR\" but not in \"KOREAN\".",
+      "My second is in \"OBOE\" but not in \"BADGER\".",
+      "My third is in \"NOON\" but not in \"ANKARA\".",
+      "My fourth is in \"KRONA\" but not in \"ROMANIA\".",
+      "My fifth is in \"TERRIER\" but not in \"THUNDER\".",
+      "My sixth is in \"CANOE\" but not in \"CANYON\"."
+    ],
+    "answers": [
+      "cookie"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0067",
+    "title": "Scrambled Signal",
+    "lines": [
+      "My first is in \"ZIPPER\" but not in \"ZITHER\".",
+      "My second is in \"DEED\" but not in \"MADRID\".",
+      "My third is in \"ERASER\" but not in \"SPRUCE\".",
+      "My fourth is in \"ROBOT\" but not in \"COBALT\"."
+    ],
+    "answers": [
+      "pear"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0068",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"PEAR\" but not in \"PEELER\".",
+      "My second is in \"RADAR\" but not in \"HONDA\".",
+      "My third is in \"DOOR\" but not in \"SUDOKU\".",
+      "My fourth is in \"ROTOR\" but not in \"SATURN\".",
+      "My fifth is in \"WALLET\" but not in \"BALLET\"."
+    ],
+    "answers": [
+      "arrow"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0069",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"UGANDA\" but not in \"HUNGARY\".",
+      "My second is in \"CORNET\" but not in \"CENTURY\".",
+      "My third is in \"CORN\" but not in \"TORONTO\".",
+      "My fourth is in \"TREE\" but not in \"FARMER\".",
+      "My fifth is in \"SOLOS\" but not in \"SPATULA\".",
+      "My sixth is in \"KARATE\" but not in \"STEAK\"."
+    ],
+    "answers": [
+      "doctor"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0070",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"BANANA\" but not in \"KOREAN\".",
+      "My second is in \"OTTER\" but not in \"TONNE\".",
+      "My third is in \"TUNA\" but not in \"NETBALL\".",
+      "My fourth is in \"SEAL\" but not in \"BLADDER\".",
+      "My fifth is in \"PIRANHA\" but not in \"PERSIAN\"."
+    ],
+    "answers": [
+      "brush"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0071",
+    "title": "Scrambled Signal",
+    "lines": [
+      "My first is in \"BANANA\" but not in \"FRANC\".",
+      "My second is in \"ANNA\" but not in \"VIOLIN\".",
+      "My third is in \"NOON\" but not in \"LOOT\".",
+      "My fourth is in \"DINAR\" but not in \"NIGERIA\"."
+    ],
+    "answers": [
+      "band"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0072",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"LION\" but not in \"IRON\".",
+      "My second is in \"RIDER\" but not in \"THUNDER\".",
+      "My third is in \"ZINC\" but not in \"CUMIN\".",
+      "My fourth is in \"TUBA\" but not in \"BUTTON\".",
+      "My fifth is in \"CORN\" but not in \"FALCON\".",
+      "My sixth is in \"RADAR\" but not in \"FARMER\"."
+    ],
+    "answers": [
+      "lizard"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0073",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"TUBA\" but not in \"AUSTRIA\".",
+      "My second is in \"TERRIER\" but not in \"THYROID\".",
+      "My third is in \"ANNA\" but not in \"BONGO\".",
+      "My fourth is in \"ERASER\" but not in \"SEAL\"."
+    ],
+    "answers": [
+      "bear"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0074",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"ARROW\" but not in \"GORILLA\".",
+      "My second is in \"LEAD\" but not in \"SLED\".",
+      "My third is in \"ARTIST\" but not in \"SATURN\".",
+      "My fourth is in \"LETTER\" but not in \"FIREFLY\".",
+      "My fifth is in \"DEED\" but not in \"SQUID\".",
+      "My sixth is in \"DEER\" but not in \"CANDLE\"."
+    ],
+    "answers": [
+      "waiter"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0075",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"BANANA\" but not in \"RAVEN\".",
+      "My second is in \"BUBBLE\" but not in \"BOLERO\".",
+      "My third is in \"IRIS\" but not in \"SKIING\".",
+      "My fourth is in \"GOLD\" but not in \"POODLE\".",
+      "My fifth is in \"LEAD\" but not in \"FINLAND\".",
+      "My sixth is in \"LIRA\" but not in \"DAHLIA\"."
+    ],
+    "answers": [
+      "burger"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0076",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"CODE\" but not in \"COPPER\".",
+      "My second is in \"NEPTUNE\" but not in \"TURNIP\".",
+      "My third is in \"SNOW\" but not in \"CROWN\".",
+      "My fourth is in \"OBOE\" but not in \"BINGO\".",
+      "My fifth is in \"PAPRIKA\" but not in \"OKAPI\".",
+      "My sixth is in \"MINT\" but not in \"MINIM\"."
+    ],
+    "answers": [
+      "desert"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0077",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"NOON\" but not in \"TSUNAMI\".",
+      "My second is in \"ANGOLA\" but not in \"OREGANO\".",
+      "My third is in \"TERRIER\" but not in \"HORNET\".",
+      "My fourth is in \"LEVEL\" but not in \"FLUTE\".",
+      "My fifth is in \"ACRE\" but not in \"GARLIC\"."
+    ],
+    "answers": [
+      "olive"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0078",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"HANNAH\" but not in \"TUNA\".",
+      "My second is in \"CARROT\" but not in \"DOCTOR\".",
+      "My third is in \"MALI\" but not in \"LIRA\".",
+      "My fourth is in \"MOON\" but not in \"BISON\".",
+      "My fifth is in \"TENET\" but not in \"MONTH\".",
+      "My sixth is in \"OTTER\" but not in \"STETSON\"."
+    ],
+    "answers": [
+      "hammer"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0079",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"SAGE\" but not in \"BARGE\".",
+      "My second is in \"STATS\" but not in \"SAFE\".",
+      "My third is in \"PEAR\" but not in \"TRUMPET\".",
+      "My fourth is in \"LASER\" but not in \"TESLA\"."
+    ],
+    "answers": [
+      "star"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0080",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"LEEK\" but not in \"SENEGAL\".",
+      "My second is in \"TOAST\" but not in \"BASKET\".",
+      "My third is in \"ANNA\" but not in \"FENCING\".",
+      "My fourth is in \"SLED\" but not in \"SYDNEY\".",
+      "My fifth is in \"CANOE\" but not in \"SECOND\"."
+    ],
+    "answers": [
+      "koala"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0081",
+    "title": "Scrambled Signal",
+    "lines": [
+      "My first is in \"GONG\" but not in \"JUNGLE\".",
+      "My second is in \"SPOON\" but not in \"BISON\".",
+      "My third is in \"DEED\" but not in \"INDIA\".",
+      "My fourth is in \"DEER\" but not in \"KIDNEY\".",
+      "My fifth is in \"BEANIE\" but not in \"BEIJING\"."
+    ],
+    "answers": [
+      "opera"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0082",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"TERRIER\" but not in \"GIRAFFE\".",
+      "My second is in \"SALSA\" but not in \"SKULL\".",
+      "My third is in \"BRASS\" but not in \"PERSIAN\".",
+      "My fourth is in \"LION\" but not in \"ROMANIA\".",
+      "My fifth is in \"APPLE\" but not in \"SCAPULA\"."
+    ],
+    "answers": [
+      "table"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0083",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"OTTAWA\" but not in \"TOAST\".",
+      "My second is in \"LITRE\" but not in \"RENAULT\".",
+      "My third is in \"ANNA\" but not in \"TAILOR\".",
+      "My fourth is in \"DEED\" but not in \"NEWT\".",
+      "My fifth is in \"COLLIE\" but not in \"BICYCLE\".",
+      "My sixth is in \"WRENCH\" but not in \"FRENCH\"."
+    ],
+    "answers": [
+      "window"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0084",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"ROTOR\" but not in \"GOAT\".",
+      "My second is in \"URANUS\" but not in \"SURFING\".",
+      "My third is in \"DRILL\" but not in \"SAILOR\".",
+      "My fourth is in \"MINIM\" but not in \"MANCALA\".",
+      "My fifth is in \"BINGO\" but not in \"BEIJING\"."
+    ],
+    "answers": [
+      "radio"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0085",
+    "title": "Scrambled Signal",
+    "lines": [
+      "My first is in \"GONG\" but not in \"BISON\".",
+      "My second is in \"GINGER\" but not in \"ROWING\".",
+      "My third is in \"CANADA\" but not in \"GARDEN\".",
+      "My fourth is in \"KETTLE\" but not in \"LOBSTER\".",
+      "My fifth is in \"OBOE\" but not in \"BADGER\"."
+    ],
+    "answers": [
+      "gecko"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0086",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"PAPAYA\" but not in \"YACHT\".",
+      "My second is in \"OTTAWA\" but not in \"WALTZ\".",
+      "My third is in \"OTTO\" but not in \"BRONZE\".",
+      "My fourth is in \"PARIS\" but not in \"PRISON\".",
+      "My fifth is in \"LETTER\" but not in \"LADDER\".",
+      "My sixth is in \"OTTER\" but not in \"SECRET\"."
+    ],
+    "answers": [
+      "potato"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0087",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"HIPPO\" but not in \"THYROID\".",
+      "My second is in \"ROSE\" but not in \"SONNET\".",
+      "My third is in \"HAITI\" but not in \"HEART\".",
+      "My fourth is in \"STATS\" but not in \"TITAN\".",
+      "My fifth is in \"BALLOON\" but not in \"BENGALI\".",
+      "My sixth is in \"MOON\" but not in \"ORIGAMI\"."
+    ],
+    "answers": [
+      "prison"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0088",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"TREE\" but not in \"POKER\".",
+      "My second is in \"LLAMA\" but not in \"HTML\".",
+      "My third is in \"HAITI\" but not in \"BHUTAN\".",
+      "My fourth is in \"LETTER\" but not in \"BUTTER\".",
+      "My fifth is in \"ROTOR\" but not in \"SECRET\".",
+      "My sixth is in \"DEER\" but not in \"DICE\"."
+    ],
+    "answers": [
+      "tailor"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0089",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"PEEP\" but not in \"BEAGLE\".",
+      "My second is in \"BANANA\" but not in \"BRONZE\".",
+      "My third is in \"CARP\" but not in \"PEACOCK\".",
+      "My fourth is in \"IRON\" but not in \"DOLPHIN\".",
+      "My fifth is in \"ONION\" but not in \"VANILLA\".",
+      "My sixth is in \"TIARA\" but not in \"CHAIR\"."
+    ],
+    "answers": [
+      "parrot"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0090",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"HAIL\" but not in \"SHIELD\".",
+      "My second is in \"SALSA\" but not in \"NISSAN\".",
+      "My third is in \"BANANA\" but not in \"KOREAN\".",
+      "My fourth is in \"LUTE\" but not in \"BEETLE\".",
+      "My fifth is in \"MANGO\" but not in \"LAGOON\"."
+    ],
+    "answers": [
+      "album"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0091",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"ROBOT\" but not in \"ROBIN\".",
+      "My second is in \"ONION\" but not in \"BASSOON\".",
+      "My third is in \"GOAT\" but not in \"TORNADO\".",
+      "My fourth is in \"ERASER\" but not in \"RUSSIAN\".",
+      "My fifth is in \"IRON\" but not in \"PIANO\"."
+    ],
+    "answers": [
+      "tiger"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0092",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"SUMMER\" but not in \"MERCURY\".",
+      "My second is in \"OBOE\" but not in \"CABBAGE\".",
+      "My third is in \"TACO\" but not in \"OATS\".",
+      "My fourth is in \"GREECE\" but not in \"OREGANO\".",
+      "My fifth is in \"TENET\" but not in \"BUTTON\".",
+      "My sixth is in \"BERN\" but not in \"BIPLANE\"."
+    ],
+    "answers": [
+      "soccer"
+    ],
+    "hint": "It's a sport or game."
+  },
+  {
+    "id": "riddle-gen-0093",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"PEELER\" but not in \"EUROPA\".",
+      "My second is in \"KETTLE\" but not in \"KARATE\".",
+      "My third is in \"KAYAK\" but not in \"TURKEY\".",
+      "My fourth is in \"MAPLE\" but not in \"NEPAL\".",
+      "My fifth is in \"LADLE\" but not in \"GLIDER\"."
+    ],
+    "answers": [
+      "llama"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0094",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"PALM\" but not in \"SOMALIA\".",
+      "My second is in \"LADDER\" but not in \"FEDORA\".",
+      "My third is in \"CAIRO\" but not in \"ORCHID\".",
+      "My fourth is in \"NOON\" but not in \"PICCOLO\".",
+      "My fifth is in \"GINGER\" but not in \"GRIFFIN\".",
+      "My sixth is in \"OTTO\" but not in \"LION\"."
+    ],
+    "answers": [
+      "planet"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0095",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"LEGO\" but not in \"POLICE\".",
+      "My second is in \"HAITI\" but not in \"LITHIUM\".",
+      "My third is in \"TRAM\" but not in \"TIMPANI\".",
+      "My fourth is in \"LEEK\" but not in \"MONKEY\".",
+      "My fifth is in \"RAIN\" but not in \"RWANDA\".",
+      "My sixth is in \"CIVIC\" but not in \"VIOLET\"."
+    ],
+    "answers": [
+      "garlic"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0096",
+    "title": "Scrambled Signal",
+    "lines": [
+      "My first is in \"RICE\" but not in \"SINGER\".",
+      "My second is in \"TOYOTA\" but not in \"THYROID\".",
+      "My third is in \"VOLVO\" but not in \"PILOT\".",
+      "My fourth is in \"ROSE\" but not in \"OSTRICH\"."
+    ],
+    "answers": [
+      "cave"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0097",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"PEEP\" but not in \"SAFE\".",
+      "My second is in \"RAIN\" but not in \"DRAGON\".",
+      "My third is in \"GRAPE\" but not in \"PEGASUS\".",
+      "My fourth is in \"RADAR\" but not in \"THYROID\".",
+      "My fifth is in \"ROTOR\" but not in \"PRISON\".",
+      "My sixth is in \"TREE\" but not in \"TURKISH\"."
+    ],
+    "answers": [
+      "pirate"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0098",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"CERES\" but not in \"BICEPS\".",
+      "My second is in \"WHALE\" but not in \"WAFFLE\".",
+      "My third is in \"PEONY\" but not in \"PIGEON\".",
+      "My fourth is in \"LUTE\" but not in \"SEOUL\".",
+      "My fifth is in \"HARP\" but not in \"PARSNIP\".",
+      "My sixth is in \"MILE\" but not in \"BIPLANE\"."
+    ],
+    "answers": [
+      "rhythm"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0099",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"CHESS\" but not in \"HUMERUS\".",
+      "My second is in \"SAGAS\" but not in \"GOOSE\".",
+      "My third is in \"TRAM\" but not in \"TAILOR\".",
+      "My fourth is in \"NURSE\" but not in \"SATURN\".",
+      "My fifth is in \"VOLVO\" but not in \"ANCHOVY\"."
+    ],
+    "answers": [
+      "camel"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0100",
+    "title": "Cipher Wheel",
+    "lines": [
+      "My first is in \"PEEP\" but not in \"TENET\".",
+      "My second is in \"SEAL\" but not in \"SALAD\".",
+      "My third is in \"PLUM\" but not in \"ALBUM\".",
+      "My fourth is in \"PEELER\" but not in \"REAL\".",
+      "My fifth is in \"ACRE\" but not in \"CARAT\".",
+      "My sixth is in \"TREE\" but not in \"MALLET\"."
+    ],
+    "answers": [
+      "pepper"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0101",
+    "title": "Cipher Wheel",
+    "lines": [
+      "My first is in \"BERET\" but not in \"PIRATE\".",
+      "My second is in \"MAGNET\" but not in \"NUTMEG\".",
+      "My third is in \"RACECAR\" but not in \"BREAD\".",
+      "My fourth is in \"OTTER\" but not in \"TURTLE\".",
+      "My fifth is in \"TITAN\" but not in \"WAITER\"."
+    ],
+    "answers": [
+      "bacon"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0102",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"FERRET\" but not in \"HAMSTER\".",
+      "My second is in \"REAL\" but not in \"LEAD\".",
+      "My third is in \"OTTO\" but not in \"VIETNAM\".",
+      "My fourth is in \"SOLOS\" but not in \"COLLIE\".",
+      "My fifth is in \"CARAT\" but not in \"CAIRO\"."
+    ],
+    "answers": [
+      "frost"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0103",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"CAKE\" but not in \"SNAKE\".",
+      "My second is in \"LETTER\" but not in \"HORNET\".",
+      "My third is in \"OTTO\" but not in \"BERET\".",
+      "My fourth is in \"CUBA\" but not in \"BEACH\".",
+      "My fifth is in \"RAND\" but not in \"MYANMAR\"."
+    ],
+    "answers": [
+      "cloud"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0104",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"SAND\" but not in \"INDIA\".",
+      "My second is in \"PANAMA\" but not in \"GERMAN\".",
+      "My third is in \"ONION\" but not in \"NOON\".",
+      "My fourth is in \"DEER\" but not in \"CRICKET\".",
+      "My fifth is in \"SEAL\" but not in \"SALAD\".",
+      "My sixth is in \"AUSTRIA\" but not in \"TSUNAMI\"."
+    ],
+    "answers": [
+      "spider"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0105",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"FLEA\" but not in \"GIRAFFE\".",
+      "My second is in \"IRIS\" but not in \"CERES\".",
+      "My third is in \"ALGERIA\" but not in \"NIGERIA\".",
+      "My fourth is in \"URUGUAY\" but not in \"GUITAR\"."
+    ],
+    "answers": [
+      "lily"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0106",
+    "title": "Scrambled Signal",
+    "lines": [
+      "My first is in \"PANDA\" but not in \"CANDY\".",
+      "My second is in \"CACTUS\" but not in \"STOMACH\".",
+      "My third is in \"CAMERA\" but not in \"ARCHERY\".",
+      "My fourth is in \"ULNA\" but not in \"JUNGLE\"."
+    ],
+    "answers": [
+      "puma"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0107",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"SAFFRON\" but not in \"RANSOM\".",
+      "My second is in \"OTTER\" but not in \"TURKEY\".",
+      "My third is in \"LIRA\" but not in \"LIMA\".",
+      "My fourth is in \"KAYAK\" but not in \"ARCHERY\"."
+    ],
+    "answers": [
+      "fork"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0108",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"PHOBOS\" but not in \"POLISH\".",
+      "My second is in \"DINAR\" but not in \"ISLAND\".",
+      "My third is in \"OBOE\" but not in \"COBALT\".",
+      "My fourth is in \"LEAGUE\" but not in \"BELGIUM\".",
+      "My fifth is in \"DRILL\" but not in \"SAILOR\"."
+    ],
+    "answers": [
+      "bread"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0109",
+    "title": "Scrambled Signal",
+    "lines": [
+      "My first is in \"RWANDA\" but not in \"TORNADO\".",
+      "My second is in \"LLAMA\" but not in \"HELMET\".",
+      "My third is in \"OATS\" but not in \"TOAD\".",
+      "My fourth is in \"RUPEE\" but not in \"NURSE\"."
+    ],
+    "answers": [
+      "wasp"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0110",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"JAGUAR\" but not in \"HUNGARY\".",
+      "My second is in \"SEAGULL\" but not in \"SENEGAL\".",
+      "My third is in \"RADIUS\" but not in \"RUSSIAN\".",
+      "My fourth is in \"BAOBAB\" but not in \"BEAGLE\"."
+    ],
+    "answers": [
+      "judo"
+    ],
+    "hint": "It's a sport or game."
+  },
+  {
+    "id": "riddle-gen-0111",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"POTATO\" but not in \"AXOLOTL\".",
+      "My second is in \"SOUP\" but not in \"SPARROW\".",
+      "My third is in \"CARP\" but not in \"CEDAR\".",
+      "My fourth is in \"POLAND\" but not in \"GONDOLA\".",
+      "My fifth is in \"POPPY\" but not in \"COPPER\"."
+    ],
+    "answers": [
+      "puppy"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0112",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"SLEET\" but not in \"VIOLET\".",
+      "My second is in \"ONION\" but not in \"RADIO\".",
+      "My third is in \"CORNET\" but not in \"CITRINE\".",
+      "My fourth is in \"WILLOW\" but not in \"COLLIE\"."
+    ],
+    "answers": [
+      "snow"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0113",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"LLAMA\" but not in \"ICELAND\".",
+      "My second is in \"ROSE\" but not in \"PERSIAN\".",
+      "My third is in \"ROTOR\" but not in \"OPERA\".",
+      "My fourth is in \"SHEEP\" but not in \"PARSLEY\"."
+    ],
+    "answers": [
+      "moth"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0114",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"SONG\" but not in \"SALMON\".",
+      "My second is in \"POPPY\" but not in \"EGYPT\".",
+      "My third is in \"LADDER\" but not in \"SANDER\".",
+      "My fourth is in \"FERN\" but not in \"HERRING\"."
+    ],
+    "answers": [
+      "golf"
+    ],
+    "hint": "It's a sport or game."
+  },
+  {
+    "id": "riddle-gen-0115",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"HANNAH\" but not in \"SNEAKER\".",
+      "My second is in \"TOAD\" but not in \"PERIDOT\".",
+      "My third is in \"LETTER\" but not in \"LUTE\".",
+      "My fourth is in \"POPPY\" but not in \"YOGURT\"."
+    ],
+    "answers": [
+      "harp"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0116",
+    "title": "Cipher Wheel",
+    "lines": [
+      "My first is in \"CROW\" but not in \"ROWING\".",
+      "My second is in \"HAIL\" but not in \"ALGERIA\".",
+      "My third is in \"TENET\" but not in \"TOUCAN\".",
+      "My fourth is in \"RIVER\" but not in \"VICE\".",
+      "My fifth is in \"FRANC\" but not in \"FALCON\".",
+      "My sixth is in \"KAYAK\" but not in \"KOALA\"."
+    ],
+    "answers": [
+      "cherry"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0117",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"SANDAL\" but not in \"IRELAND\".",
+      "My second is in \"BAKER\" but not in \"BREAD\".",
+      "My third is in \"ADIDAS\" but not in \"CARDS\".",
+      "My fourth is in \"PIKE\" but not in \"POKER\".",
+      "My fifth is in \"DINNER\" but not in \"BRIDGE\".",
+      "My sixth is in \"BENGALI\" but not in \"BIPLANE\"."
+    ],
+    "answers": [
+      "skiing"
+    ],
+    "hint": "It's a sport or game."
+  },
+  {
+    "id": "riddle-gen-0118",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"PICCOLO\" but not in \"COLLIE\".",
+      "My second is in \"ONION\" but not in \"MELON\".",
+      "My third is in \"SAGE\" but not in \"ESCAPE\".",
+      "My fourth is in \"DEED\" but not in \"RADIUS\".",
+      "My fifth is in \"OTTO\" but not in \"CACTUS\".",
+      "My sixth is in \"ANNA\" but not in \"AIRSHIP\"."
+    ],
+    "answers": [
+      "pigeon"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0119",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"MADAM\" but not in \"RADIO\".",
+      "My second is in \"SUDAN\" but not in \"SANDAL\".",
+      "My third is in \"COFFEE\" but not in \"DECOY\".",
+      "My fourth is in \"FLEA\" but not in \"RENAULT\".",
+      "My fifth is in \"TERRIER\" but not in \"CENTAUR\".",
+      "My sixth is in \"TENET\" but not in \"STEEL\"."
+    ],
+    "answers": [
+      "muffin"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0120",
+    "title": "Scrambled Signal",
+    "lines": [
+      "My first is in \"KETTLE\" but not in \"LEEK\".",
+      "My second is in \"STETSON\" but not in \"STERNUM\".",
+      "My third is in \"LLAMA\" but not in \"VIOLA\".",
+      "My fourth is in \"LAGOON\" but not in \"FURLONG\".",
+      "My fifth is in \"OTTO\" but not in \"HONDA\".",
+      "My sixth is in \"LEGO\" but not in \"EAGLE\"."
+    ],
+    "answers": [
+      "tomato"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0121",
+    "title": "Missing Letters",
+    "lines": [
+      "My first is in \"ARROW\" but not in \"NARWHAL\".",
+      "My second is in \"SPANNER\" but not in \"PARSLEY\".",
+      "My third is in \"MIST\" but not in \"HAMSTER\".",
+      "My fourth is in \"GALLEON\" but not in \"SENEGAL\".",
+      "My fifth is in \"SALMON\" but not in \"SOMALIA\"."
+    ],
+    "answers": [
+      "onion"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0122",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"DICE\" but not in \"VICE\".",
+      "My second is in \"PERU\" but not in \"PEAR\".",
+      "My third is in \"CEDAR\" but not in \"SANDER\".",
+      "My fourth is in \"RISK\" but not in \"SAILOR\"."
+    ],
+    "answers": [
+      "duck"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0123",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"PATELLA\" but not in \"APPLE\".",
+      "My second is in \"EARTH\" but not in \"PIRATE\".",
+      "My third is in \"HAITI\" but not in \"BHUTAN\".",
+      "My fourth is in \"TENET\" but not in \"TIMPANI\".",
+      "My fifth is in \"FINLAND\" but not in \"ICELAND\"."
+    ],
+    "answers": [
+      "thief"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0124",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"CROOK\" but not in \"POKER\".",
+      "My second is in \"PIANO\" but not in \"PIRANHA\".",
+      "My third is in \"DINAR\" but not in \"GRANITE\".",
+      "My fourth is in \"ACRE\" but not in \"ANCHOR\"."
+    ],
+    "answers": [
+      "code"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0125",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"APPLE\" but not in \"LAPTOP\".",
+      "My second is in \"ADIDAS\" but not in \"DIRHAM\".",
+      "My third is in \"GREECE\" but not in \"GERBIL\".",
+      "My fourth is in \"MALI\" but not in \"MILE\".",
+      "My fifth is in \"PEEP\" but not in \"LADDER\".",
+      "My sixth is in \"ERIS\" but not in \"PARIS\"."
+    ],
+    "answers": [
+      "escape"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0126",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"SLED\" but not in \"SILVER\".",
+      "My second is in \"PEEP\" but not in \"PALM\".",
+      "My third is in \"RACECAR\" but not in \"CARP\".",
+      "My fourth is in \"RAND\" but not in \"CANDLE\"."
+    ],
+    "answers": [
+      "deer"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0127",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"SALSA\" but not in \"STOMACH\".",
+      "My second is in \"ANNA\" but not in \"FRENCH\".",
+      "My third is in \"DEER\" but not in \"ROUBLE\".",
+      "My fourth is in \"BLADDER\" but not in \"MARBLE\".",
+      "My fifth is in \"PHONE\" but not in \"DOLPHIN\".",
+      "My sixth is in \"RAND\" but not in \"BAND\"."
+    ],
+    "answers": [
+      "ladder"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0128",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"HEIST\" but not in \"THIEF\".",
+      "My second is in \"SNOW\" but not in \"BASSOON\".",
+      "My third is in \"CATAN\" but not in \"CENTURY\".",
+      "My fourth is in \"TOMATO\" but not in \"TEAPOT\".",
+      "My fifth is in \"PEPPER\" but not in \"RIVER\"."
+    ],
+    "answers": [
+      "swamp"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0129",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"GONG\" but not in \"TORONTO\".",
+      "My second is in \"NOON\" but not in \"ATHENS\".",
+      "My third is in \"SOLOS\" but not in \"ENGLISH\".",
+      "My fourth is in \"IRIS\" but not in \"RADIO\".",
+      "My fifth is in \"DEER\" but not in \"RADIUS\"."
+    ],
+    "answers": [
+      "goose"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0130",
+    "title": "Scrambled Signal",
+    "lines": [
+      "My first is in \"ERASER\" but not in \"PEAR\".",
+      "My second is in \"NOON\" but not in \"CAIRO\".",
+      "My third is in \"SEAL\" but not in \"SHEKEL\".",
+      "My fourth is in \"KAYAK\" but not in \"TOYOTA\".",
+      "My fifth is in \"APPLE\" but not in \"LAPTOP\"."
+    ],
+    "answers": [
+      "snake"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0131",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"SOLOS\" but not in \"SONNET\".",
+      "My second is in \"YUAN\" but not in \"SUDAN\".",
+      "My third is in \"TREE\" but not in \"CASTLE\".",
+      "My fourth is in \"SKIN\" but not in \"SNAKE\".",
+      "My fifth is in \"CANADA\" but not in \"HONDA\"."
+    ],
+    "answers": [
+      "lyric"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0132",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"RICE\" but not in \"WAITER\".",
+      "My second is in \"RADAR\" but not in \"AUDI\".",
+      "My third is in \"STATS\" but not in \"TENNIS\".",
+      "My fourth is in \"SAMBA\" but not in \"SALMON\"."
+    ],
+    "answers": [
+      "crab"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0133",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"CARDS\" but not in \"SANDER\".",
+      "My second is in \"RICE\" but not in \"BICEPS\".",
+      "My third is in \"MOROCCO\" but not in \"CAMERA\".",
+      "My fourth is in \"TORONTO\" but not in \"GARNET\".",
+      "My fifth is in \"LEEK\" but not in \"ICELAND\"."
+    ],
+    "answers": [
+      "crook"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0134",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"CAKE\" but not in \"CEDAR\".",
+      "My second is in \"TENDON\" but not in \"PERIDOT\".",
+      "My third is in \"TERRIER\" but not in \"TURTLE\".",
+      "My fourth is in \"FERN\" but not in \"GRANITE\".",
+      "My fifth is in \"OBOE\" but not in \"NAIROBI\"."
+    ],
+    "answers": [
+      "knife"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0135",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"MOSS\" but not in \"SWORD\".",
+      "My second is in \"ROTOR\" but not in \"PIRATE\".",
+      "My third is in \"NOON\" but not in \"PHOBOS\".",
+      "My fourth is in \"KIWI\" but not in \"ROWING\".",
+      "My fifth is in \"VICE\" but not in \"CIVIC\".",
+      "My sixth is in \"YEAR\" but not in \"LADDER\"."
+    ],
+    "answers": [
+      "monkey"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0136",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"FATHOM\" but not in \"STOMACH\".",
+      "My second is in \"BEAN\" but not in \"BANANA\".",
+      "My third is in \"DOOR\" but not in \"NOODLE\".",
+      "My fourth is in \"RICE\" but not in \"FENCING\".",
+      "My fifth is in \"LUTE\" but not in \"LITHIUM\".",
+      "My sixth is in \"TORONTO\" but not in \"UNICORN\"."
+    ],
+    "answers": [
+      "ferret"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0137",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"BERN\" but not in \"RAVEN\".",
+      "My second is in \"IRIS\" but not in \"BRASS\".",
+      "My third is in \"PARIS\" but not in \"APRICOT\".",
+      "My fourth is in \"OBOE\" but not in \"BELGIUM\".",
+      "My fifth is in \"TENET\" but not in \"WALLET\"."
+    ],
+    "answers": [
+      "bison"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0138",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"MADRID\" but not in \"IRELAND\".",
+      "My second is in \"PEAR\" but not in \"ROPE\".",
+      "My third is in \"BEAGLE\" but not in \"BLADDER\".",
+      "My fourth is in \"TUNE\" but not in \"LETTUCE\".",
+      "My fifth is in \"LEVEL\" but not in \"VIOLIN\".",
+      "My sixth is in \"TIBIA\" but not in \"ZAMBIA\"."
+    ],
+    "answers": [
+      "magnet"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0139",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"MARS\" but not in \"STAR\".",
+      "My second is in \"TITAN\" but not in \"TURNIP\".",
+      "My third is in \"SAND\" but not in \"BAND\".",
+      "My fourth is in \"KALE\" but not in \"BALLET\"."
+    ],
+    "answers": [
+      "mask"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0140",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"ERASER\" but not in \"RACECAR\".",
+      "My second is in \"INDIA\" but not in \"SANDAL\".",
+      "My third is in \"ANNA\" but not in \"CAVE\".",
+      "My fourth is in \"GRAM\" but not in \"EMERALD\".",
+      "My fifth is in \"PEEP\" but not in \"PIRANHA\".",
+      "My sixth is in \"SITAR\" but not in \"CATFISH\"."
+    ],
+    "answers": [
+      "singer"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0141",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"POTATO\" but not in \"OATS\".",
+      "My second is in \"STAR\" but not in \"SECRET\".",
+      "My third is in \"NOON\" but not in \"ROLEX\".",
+      "My fourth is in \"DRUM\" but not in \"MERCURY\".",
+      "My fifth is in \"BRASS\" but not in \"LOBSTER\"."
+    ],
+    "answers": [
+      "panda"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0142",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"ARTIST\" but not in \"SARDINE\".",
+      "My second is in \"LETTER\" but not in \"OTHELLO\".",
+      "My third is in \"OTTER\" but not in \"ACTOR\".",
+      "My fourth is in \"FERN\" but not in \"SURFING\"."
+    ],
+    "answers": [
+      "tree"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0143",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"OPAL\" but not in \"PEACOCK\".",
+      "My second is in \"FERRARI\" but not in \"FRANCE\".",
+      "My third is in \"MADAM\" but not in \"DAHLIA\".",
+      "My fourth is in \"BEAN\" but not in \"BANANA\"."
+    ],
+    "answers": [
+      "lime"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0144",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"TIGER\" but not in \"JUPITER\".",
+      "My second is in \"KRAKEN\" but not in \"ANKARA\".",
+      "My third is in \"ALARM\" but not in \"MANCALA\".",
+      "My fourth is in \"BOOT\" but not in \"SCOOTER\".",
+      "My fifth is in \"SPHINX\" but not in \"SPHYNX\".",
+      "My sixth is in \"REAL\" but not in \"HAMMER\"."
+    ],
+    "answers": [
+      "gerbil"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0145",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"HANNAH\" but not in \"BAND\".",
+      "My second is in \"OBOE\" but not in \"BAOBAB\".",
+      "My third is in \"RICE\" but not in \"MERCURY\".",
+      "My fourth is in \"PARIS\" but not in \"PIRATE\".",
+      "My fifth is in \"LOOT\" but not in \"BOWLING\"."
+    ],
+    "answers": [
+      "heist"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0146",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"LIVER\" but not in \"ALGERIA\".",
+      "My second is in \"KALE\" but not in \"KETTLE\".",
+      "My third is in \"LEAD\" but not in \"BREAD\".",
+      "My fourth is in \"OSLO\" but not in \"MOOSE\".",
+      "My fifth is in \"HYENA\" but not in \"HUNGARY\".",
+      "My sixth is in \"TOYOTA\" but not in \"STOMACH\"."
+    ],
+    "answers": [
+      "valley"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0147",
+    "title": "Missing Letters",
+    "lines": [
+      "My first is in \"DEED\" but not in \"PORSCHE\".",
+      "My second is in \"ROTOR\" but not in \"OTTAWA\".",
+      "My third is in \"LION\" but not in \"LAGOON\".",
+      "My fourth is in \"SOLOS\" but not in \"ROSE\".",
+      "My fifth is in \"PLATE\" but not in \"TEAPOT\"."
+    ],
+    "answers": [
+      "drill"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0148",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"STAR\" but not in \"TIARA\".",
+      "My second is in \"ONION\" but not in \"COCONUT\".",
+      "My third is in \"OPAL\" but not in \"POTATO\".",
+      "My fourth is in \"LEVEL\" but not in \"BENGALI\".",
+      "My fifth is in \"DEED\" but not in \"DAHLIA\".",
+      "My sixth is in \"ROBOT\" but not in \"BONNET\"."
+    ],
+    "answers": [
+      "silver"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0149",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"JADE\" but not in \"LADDER\".",
+      "My second is in \"APPLE\" but not in \"PLIERS\".",
+      "My third is in \"BACON\" but not in \"JAWBONE\".",
+      "My fourth is in \"SKIN\" but not in \"SINGER\".",
+      "My fifth is in \"SONNET\" but not in \"TONGS\".",
+      "My sixth is in \"STATS\" but not in \"SEAGULL\"."
+    ],
+    "answers": [
+      "jacket"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0150",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"SEOUL\" but not in \"ROUBLE\".",
+      "My second is in \"DOOR\" but not in \"MERMAID\".",
+      "My third is in \"PANAMA\" but not in \"PALM\".",
+      "My fourth is in \"FROG\" but not in \"FROST\"."
+    ],
+    "answers": [
+      "song"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0151",
+    "title": "Cipher Wheel",
+    "lines": [
+      "My first is in \"TIBIA\" but not in \"TITAN\".",
+      "My second is in \"DINAR\" but not in \"SANDER\".",
+      "My third is in \"TENET\" but not in \"KETTLE\".",
+      "My fourth is in \"TIGER\" but not in \"JUPITER\".",
+      "My fifth is in \"LION\" but not in \"SPANIEL\"."
+    ],
+    "answers": [
+      "bingo"
+    ],
+    "hint": "It's a sport or game."
+  },
+  {
+    "id": "riddle-gen-0152",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"RACECAR\" but not in \"SANDER\".",
+      "My second is in \"OLIVE\" but not in \"VIOLIN\".",
+      "My third is in \"TORONTO\" but not in \"TONNE\".",
+      "My fourth is in \"LIME\" but not in \"LITHIUM\".",
+      "My fifth is in \"POTATO\" but not in \"PEUGEOT\".",
+      "My sixth is in \"OSLO\" but not in \"OCTOPUS\"."
+    ],
+    "answers": [
+      "cereal"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0153",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"YEAST\" but not in \"SLATE\".",
+      "My second is in \"TOAST\" but not in \"ARTIST\".",
+      "My third is in \"GINGER\" but not in \"IRELAND\".",
+      "My fourth is in \"ULNA\" but not in \"VANILLA\".",
+      "My fifth is in \"BARBER\" but not in \"BIPLANE\".",
+      "My sixth is in \"KITTEN\" but not in \"KIDNEY\"."
+    ],
+    "answers": [
+      "yogurt"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0154",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"INDIA\" but not in \"TITAN\".",
+      "My second is in \"ANNA\" but not in \"SPHYNX\".",
+      "My third is in \"TERRIER\" but not in \"CENTURY\".",
+      "My fourth is in \"SLED\" but not in \"NOODLE\".",
+      "My fifth is in \"PAPAYA\" but not in \"PEACH\"."
+    ],
+    "answers": [
+      "daisy"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0155",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"PEPPER\" but not in \"SPANIEL\".",
+      "My second is in \"TURTLE\" but not in \"LITRE\".",
+      "My third is in \"GONG\" but not in \"POUND\".",
+      "My fourth is in \"BEAN\" but not in \"PLANET\".",
+      "My fifth is in \"FERRY\" but not in \"FRENCH\"."
+    ],
+    "answers": [
+      "rugby"
+    ],
+    "hint": "It's a sport or game."
+  },
+  {
+    "id": "riddle-gen-0156",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"RAND\" but not in \"ISLAND\".",
+      "My second is in \"RADAR\" but not in \"SWORD\".",
+      "My third is in \"TENET\" but not in \"OTTER\".",
+      "My fourth is in \"PESO\" but not in \"POET\".",
+      "My fifth is in \"OTTO\" but not in \"CRICKET\".",
+      "My sixth is in \"MOSS\" but not in \"SONG\"."
+    ],
+    "answers": [
+      "ransom"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0157",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"RAIN\" but not in \"DIAMOND\".",
+      "My second is in \"GONG\" but not in \"DIVING\".",
+      "My third is in \"NEWT\" but not in \"BLANKET\".",
+      "My fourth is in \"OKAPI\" but not in \"PEACOCK\".",
+      "My fifth is in \"MINIM\" but not in \"LIME\".",
+      "My sixth is in \"GOAT\" but not in \"TAILOR\"."
+    ],
+    "answers": [
+      "rowing"
+    ],
+    "hint": "It's a sport or game."
+  },
+  {
+    "id": "riddle-gen-0158",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"SOLOS\" but not in \"GOOSE\".",
+      "My second is in \"CARP\" but not in \"SPRUCE\".",
+      "My third is in \"SPAIN\" but not in \"PELICAN\".",
+      "My fourth is in \"YEAR\" but not in \"YARD\".",
+      "My fifth is in \"RIDER\" but not in \"KIDNEY\"."
+    ],
+    "answers": [
+      "laser"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0159",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"STATS\" but not in \"FATHOM\".",
+      "My second is in \"ERASER\" but not in \"SINGER\".",
+      "My third is in \"MALI\" but not in \"URANIUM\".",
+      "My fourth is in \"MIST\" but not in \"TENNIS\".",
+      "My fifth is in \"MIRROR\" but not in \"MINER\".",
+      "My sixth is in \"ANNA\" but not in \"CHAIR\"."
+    ],
+    "answers": [
+      "salmon"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0160",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"BANANA\" but not in \"HYUNDAI\".",
+      "My second is in \"PESO\" but not in \"SOUP\".",
+      "My third is in \"MOOSE\" but not in \"MONSOON\".",
+      "My fourth is in \"TITAN\" but not in \"ISLAND\".",
+      "My fifth is in \"SALAD\" but not in \"DAISY\".",
+      "My sixth is in \"BARBER\" but not in \"RUMBA\"."
+    ],
+    "answers": [
+      "beetle"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0161",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"ONION\" but not in \"VIOLET\".",
+      "My second is in \"PUMA\" but not in \"CLAMP\".",
+      "My third is in \"BEAR\" but not in \"BALLET\".",
+      "My fourth is in \"GOOSE\" but not in \"GECKO\".",
+      "My fifth is in \"SAFE\" but not in \"SCARF\"."
+    ],
+    "answers": [
+      "nurse"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0162",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"BERET\" but not in \"JUPITER\".",
+      "My second is in \"BARBER\" but not in \"BOXER\".",
+      "My third is in \"NOON\" but not in \"EUROPA\".",
+      "My fourth is in \"JEEP\" but not in \"SPANNER\".",
+      "My fifth is in \"OATS\" but not in \"HAMSTER\"."
+    ],
+    "answers": [
+      "banjo"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0163",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"RABBIT\" but not in \"GUITAR\".",
+      "My second is in \"POUND\" but not in \"DOLPHIN\".",
+      "My third is in \"FOOT\" but not in \"FLOWER\".",
+      "My fourth is in \"OTTAWA\" but not in \"SPARROW\".",
+      "My fifth is in \"DOOR\" but not in \"RADIUS\".",
+      "My sixth is in \"GONG\" but not in \"ORIGAMI\"."
+    ],
+    "answers": [
+      "button"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0164",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"APPLE\" but not in \"BLANKET\".",
+      "My second is in \"KALE\" but not in \"SNAKE\".",
+      "My third is in \"PEACH\" but not in \"PORSCHE\".",
+      "My fourth is in \"TOAD\" but not in \"DIAMOND\".",
+      "My fifth is in \"LEGO\" but not in \"FURLONG\"."
+    ],
+    "answers": [
+      "plate"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0165",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"POPPY\" but not in \"DECOY\".",
+      "My second is in \"RIVER\" but not in \"RAVEN\".",
+      "My third is in \"CEDAR\" but not in \"DENMARK\".",
+      "My fourth is in \"FORK\" but not in \"FLOWER\".",
+      "My fifth is in \"STEEL\" but not in \"DESERT\".",
+      "My sixth is in \"PEEP\" but not in \"PILOT\"."
+    ],
+    "answers": [
+      "pickle"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0166",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"COFFEE\" but not in \"PORSCHE\".",
+      "My second is in \"CELLO\" but not in \"MEXICO\".",
+      "My third is in \"PERU\" but not in \"POKER\".",
+      "My fourth is in \"TICK\" but not in \"PICKLE\".",
+      "My fifth is in \"TERRIER\" but not in \"GUITAR\"."
+    ],
+    "answers": [
+      "flute"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0167",
+    "title": "Cipher Wheel",
+    "lines": [
+      "My first is in \"PEARL\" but not in \"MAPLE\".",
+      "My second is in \"MINUTE\" but not in \"VIETNAM\".",
+      "My third is in \"BANANA\" but not in \"GRANITE\".",
+      "My fourth is in \"POPPY\" but not in \"PRISON\"."
+    ],
+    "answers": [
+      "ruby"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0168",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"BASIL\" but not in \"SOMALIA\".",
+      "My second is in \"RAFT\" but not in \"FERRET\".",
+      "My third is in \"KALE\" but not in \"CASTLE\".",
+      "My fourth is in \"GOOSE\" but not in \"SONG\".",
+      "My fifth is in \"FERN\" but not in \"KNIFE\"."
+    ],
+    "answers": [
+      "baker"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0169",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"PEEP\" but not in \"NEWT\".",
+      "My second is in \"GINGER\" but not in \"GRIFFIN\".",
+      "My third is in \"TOMATO\" but not in \"TEMPO\".",
+      "My fourth is in \"DRONE\" but not in \"NOODLE\".",
+      "My fifth is in \"MILE\" but not in \"SIAMESE\"."
+    ],
+    "answers": [
+      "pearl"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0170",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"CHILE\" but not in \"PICKLE\".",
+      "My second is in \"NOON\" but not in \"SPLEEN\".",
+      "My third is in \"ROPE\" but not in \"PEACOCK\".",
+      "My fourth is in \"DRONE\" but not in \"ECUADOR\".",
+      "My fifth is in \"LASER\" but not in \"SAILOR\".",
+      "My sixth is in \"BERET\" but not in \"BRONZE\"."
+    ],
+    "answers": [
+      "hornet"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0171",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"LEVEL\" but not in \"BENGAL\".",
+      "My second is in \"IRIS\" but not in \"ROSE\".",
+      "My third is in \"TROUT\" but not in \"TURBAN\".",
+      "My fourth is in \"SALSA\" but not in \"SUBARU\".",
+      "My fifth is in \"RAIN\" but not in \"URANUS\".",
+      "My sixth is in \"ONION\" but not in \"ORCHID\"."
+    ],
+    "answers": [
+      "violin"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0172",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"BEAR\" but not in \"REAL\".",
+      "My second is in \"STEEL\" but not in \"LOTUS\".",
+      "My third is in \"BAOBAB\" but not in \"COWBELL\".",
+      "My fourth is in \"CIVIL\" but not in \"ICELAND\".",
+      "My fifth is in \"GRATER\" but not in \"GUITAR\".",
+      "My sixth is in \"TREE\" but not in \"PEUGEOT\"."
+    ],
+    "answers": [
+      "beaver"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0173",
+    "title": "Cipher Wheel",
+    "lines": [
+      "My first is in \"BERET\" but not in \"TURBAN\".",
+      "My second is in \"ACRE\" but not in \"OCEAN\".",
+      "My third is in \"TRAM\" but not in \"RHYTHM\".",
+      "My fourth is in \"SOLOS\" but not in \"YELLOW\".",
+      "My fifth is in \"DEER\" but not in \"SWORD\".",
+      "My sixth is in \"CROOK\" but not in \"HADDOCK\"."
+    ],
+    "answers": [
+      "eraser"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0174",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"DECADE\" but not in \"IRELAND\".",
+      "My second is in \"TEAPOT\" but not in \"POET\".",
+      "My third is in \"DINAR\" but not in \"MADRID\".",
+      "My fourth is in \"RAND\" but not in \"RUSSIAN\".",
+      "My fifth is in \"LILY\" but not in \"FINLAND\"."
+    ],
+    "answers": [
+      "candy"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0175",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"BACON\" but not in \"BANJO\".",
+      "My second is in \"ACRE\" but not in \"GARLIC\".",
+      "My third is in \"ITALIAN\" but not in \"TUNISIA\".",
+      "My fourth is in \"ALARM\" but not in \"MARS\".",
+      "My fifth is in \"GONG\" but not in \"BEIJING\"."
+    ],
+    "answers": [
+      "cello"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0176",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"STAR\" but not in \"EARTH\".",
+      "My second is in \"COLLIE\" but not in \"CHISEL\".",
+      "My third is in \"SUSHI\" but not in \"RADISH\".",
+      "My fourth is in \"PANDA\" but not in \"SUDAN\"."
+    ],
+    "answers": [
+      "soup"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0177",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"STATS\" but not in \"SNAKE\".",
+      "My second is in \"OCEAN\" but not in \"FALCON\".",
+      "My third is in \"MOON\" but not in \"ONION\".",
+      "My fourth is in \"PASTA\" but not in \"SATURN\".",
+      "My fifth is in \"STONE\" but not in \"ATHENS\"."
+    ],
+    "answers": [
+      "tempo"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0178",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"STATS\" but not in \"TOUCAN\".",
+      "My second is in \"TREE\" but not in \"BARBER\".",
+      "My third is in \"LIME\" but not in \"LIMA\".",
+      "My fourth is in \"SPAIN\" but not in \"PRISON\".",
+      "My fifth is in \"GREEK\" but not in \"GARDEN\"."
+    ],
+    "answers": [
+      "steak"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0179",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"LIRA\" but not in \"SOMALIA\".",
+      "My second is in \"RADAR\" but not in \"RIDER\".",
+      "My third is in \"BEAR\" but not in \"FRANCE\".",
+      "My fourth is in \"BAOBAB\" but not in \"TOYOTA\".",
+      "My fifth is in \"LIMA\" but not in \"MAPLE\".",
+      "My sixth is in \"ROTOR\" but not in \"KOREAN\"."
+    ],
+    "answers": [
+      "rabbit"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0180",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"OSLO\" but not in \"GLOVE\".",
+      "My second is in \"POPLAR\" but not in \"SAILOR\".",
+      "My third is in \"NOON\" but not in \"CURLING\".",
+      "My fourth is in \"LOOT\" but not in \"PLATE\".",
+      "My fifth is in \"ONION\" but not in \"POLISH\"."
+    ],
+    "answers": [
+      "spoon"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0181",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"JEEP\" but not in \"BICEPS\".",
+      "My second is in \"ANNA\" but not in \"BUTTON\".",
+      "My third is in \"GOAT\" but not in \"TACO\".",
+      "My fourth is in \"PUPPY\" but not in \"PAPAYA\".",
+      "My fifth is in \"GHANA\" but not in \"ENGLISH\".",
+      "My sixth is in \"LETTER\" but not in \"LETTUCE\"."
+    ],
+    "answers": [
+      "jaguar"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0182",
+    "title": "Cipher Wheel",
+    "lines": [
+      "My first is in \"PEEP\" but not in \"COOKIE\".",
+      "My second is in \"CORN\" but not in \"FRANC\".",
+      "My third is in \"LIME\" but not in \"MITTEN\".",
+      "My fourth is in \"DILL\" but not in \"NOODLE\".",
+      "My fifth is in \"CAMERA\" but not in \"DENMARK\".",
+      "My sixth is in \"APPLE\" but not in \"PALM\"."
+    ],
+    "answers": [
+      "police"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0183",
+    "title": "Missing Letters",
+    "lines": [
+      "My first is in \"LETTER\" but not in \"PATELLA\".",
+      "My second is in \"HOUR\" but not in \"HUMERUS\".",
+      "My third is in \"COPPER\" but not in \"ECUADOR\".",
+      "My fourth is in \"REAL\" but not in \"TAILOR\"."
+    ],
+    "answers": [
+      "rope"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0184",
+    "title": "Missing Letters",
+    "lines": [
+      "My first is in \"PEPPER\" but not in \"FEMUR\".",
+      "My second is in \"ROPE\" but not in \"APRICOT\".",
+      "My third is in \"ANNA\" but not in \"HORNET\".",
+      "My fourth is in \"CARAT\" but not in \"PARROT\".",
+      "My fifth is in \"DAHLIA\" but not in \"LIZARD\"."
+    ],
+    "answers": [
+      "peach"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0185",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"CODE\" but not in \"MEADOW\".",
+      "My second is in \"LOOT\" but not in \"APRICOT\".",
+      "My third is in \"MOON\" but not in \"MUFFIN\".",
+      "My fourth is in \"CROW\" but not in \"PORSCHE\".",
+      "My fifth is in \"ANNA\" but not in \"HAIKU\"."
+    ],
+    "answers": [
+      "clown"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0186",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"PAPAYA\" but not in \"EGYPT\".",
+      "My second is in \"CORN\" but not in \"PRISON\".",
+      "My third is in \"TITAN\" but not in \"RUSSIAN\".",
+      "My fourth is in \"NOON\" but not in \"PERSIAN\".",
+      "My fifth is in \"DRILL\" but not in \"DAHLIA\"."
+    ],
+    "answers": [
+      "actor"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0187",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"DOOR\" but not in \"NAIROBI\".",
+      "My second is in \"URANUS\" but not in \"SUDAN\".",
+      "My third is in \"PUMA\" but not in \"CLAMP\".",
+      "My fourth is in \"MITTEN\" but not in \"KITTEN\"."
+    ],
+    "answers": [
+      "drum"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0188",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"FENCE\" but not in \"CANDLE\".",
+      "My second is in \"BLADDER\" but not in \"BLENDER\".",
+      "My third is in \"LUDO\" but not in \"ECUADOR\".",
+      "My fourth is in \"CEREAL\" but not in \"ALGERIA\".",
+      "My fifth is in \"ROPE\" but not in \"PEPPER\".",
+      "My sixth is in \"SPAIN\" but not in \"AIRSHIP\"."
+    ],
+    "answers": [
+      "falcon"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0189",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"CROW\" but not in \"MOROCCO\".",
+      "My second is in \"BEAR\" but not in \"BLENDER\".",
+      "My third is in \"WILLOW\" but not in \"ROWING\".",
+      "My fourth is in \"DEER\" but not in \"CODE\".",
+      "My fifth is in \"COCONUT\" but not in \"CORNET\".",
+      "My sixth is in \"OSLO\" but not in \"GONDOLA\"."
+    ],
+    "answers": [
+      "walrus"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0190",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"BEETLE\" but not in \"STEEL\".",
+      "My second is in \"ERASER\" but not in \"YEAST\".",
+      "My third is in \"PINE\" but not in \"PEONY\".",
+      "My fourth is in \"DEER\" but not in \"LOAFER\".",
+      "My fifth is in \"TONGS\" but not in \"STETSON\".",
+      "My sixth is in \"ROSE\" but not in \"RANSOM\"."
+    ],
+    "answers": [
+      "bridge"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0191",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"LIRA\" but not in \"RABBIT\".",
+      "My second is in \"MAMBO\" but not in \"COMB\".",
+      "My third is in \"POET\" but not in \"HORNET\".",
+      "My fourth is in \"TORONTO\" but not in \"RHINO\".",
+      "My fifth is in \"ONION\" but not in \"TENNIS\".",
+      "My sixth is in \"PEPPER\" but not in \"CAMERA\"."
+    ],
+    "answers": [
+      "laptop"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0192",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"BERN\" but not in \"CITRINE\".",
+      "My second is in \"PUPPY\" but not in \"CYPRESS\".",
+      "My third is in \"ROTOR\" but not in \"PRISON\".",
+      "My fourth is in \"TREE\" but not in \"DEER\".",
+      "My fifth is in \"PEEP\" but not in \"OPAL\".",
+      "My sixth is in \"IRIS\" but not in \"SUSHI\"."
+    ],
+    "answers": [
+      "butter"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0193",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"IRIS\" but not in \"UNICORN\".",
+      "My second is in \"GHANA\" but not in \"IGUANA\".",
+      "My third is in \"ROME\" but not in \"STORM\".",
+      "My fourth is in \"GRATER\" but not in \"GUITAR\".",
+      "My fifth is in \"POTATO\" but not in \"TOAST\"."
+    ],
+    "answers": [
+      "sheep"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0194",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"ERASER\" but not in \"ALGERIA\".",
+      "My second is in \"OTTAWA\" but not in \"TACO\".",
+      "My third is in \"OPERA\" but not in \"PEAR\".",
+      "My fourth is in \"TREE\" but not in \"MALLET\".",
+      "My fifth is in \"GARDEN\" but not in \"NIGERIA\"."
+    ],
+    "answers": [
+      "sword"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0195",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"ERASER\" but not in \"DENMARK\".",
+      "My second is in \"ANNA\" but not in \"ONYX\".",
+      "My third is in \"TIBIA\" but not in \"BAHT\".",
+      "My fourth is in \"POODLE\" but not in \"PERIDOT\".",
+      "My fifth is in \"SOLOS\" but not in \"SPLEEN\".",
+      "My sixth is in \"BARBER\" but not in \"BENGAL\"."
+    ],
+    "answers": [
+      "sailor"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0196",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"ACRE\" but not in \"PEAR\".",
+      "My second is in \"KENYA\" but not in \"MONKEY\".",
+      "My third is in \"CLUE\" but not in \"LEAGUE\".",
+      "My fourth is in \"NETBALL\" but not in \"BENGAL\".",
+      "My fifth is in \"TROUT\" but not in \"SCOOTER\".",
+      "My sixth is in \"SONG\" but not in \"DRAGON\"."
+    ],
+    "answers": [
+      "cactus"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0197",
+    "title": "Scrambled Signal",
+    "lines": [
+      "My first is in \"BAKER\" but not in \"ZEBRA\".",
+      "My second is in \"YEAR\" but not in \"NORWAY\".",
+      "My third is in \"SLATE\" but not in \"SPANIEL\".",
+      "My fourth is in \"TERRIER\" but not in \"GINGER\".",
+      "My fifth is in \"SALSA\" but not in \"SPARROW\".",
+      "My sixth is in \"ACRE\" but not in \"APRICOT\"."
+    ],
+    "answers": [
+      "kettle"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0198",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"RADAR\" but not in \"TRAIN\".",
+      "My second is in \"TOAD\" but not in \"DARTS\".",
+      "My third is in \"BEAN\" but not in \"MARBLE\".",
+      "My fourth is in \"ANKARA\" but not in \"PARSNIP\".",
+      "My fifth is in \"CELLO\" but not in \"PICCOLO\".",
+      "My sixth is in \"POPPY\" but not in \"PORSCHE\"."
+    ],
+    "answers": [
+      "donkey"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0199",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"KILO\" but not in \"OLIVE\".",
+      "My second is in \"TIARA\" but not in \"TRAM\".",
+      "My third is in \"OTTO\" but not in \"GOLD\".",
+      "My fourth is in \"PLATE\" but not in \"SPANIEL\".",
+      "My fifth is in \"TREE\" but not in \"CROATIA\".",
+      "My sixth is in \"NOON\" but not in \"APRICOT\"."
+    ],
+    "answers": [
+      "kitten"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0200",
+    "title": "Missing Letters",
+    "lines": [
+      "My first is in \"PEEP\" but not in \"MILE\".",
+      "My second is in \"LIRA\" but not in \"BRAIN\".",
+      "My third is in \"ULNA\" but not in \"BENGAL\".",
+      "My fourth is in \"LIMA\" but not in \"HAIL\"."
+    ],
+    "answers": [
+      "plum"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0201",
+    "title": "Missing Letters",
+    "lines": [
+      "My first is in \"LLAMA\" but not in \"GERMAN\".",
+      "My second is in \"MYANMAR\" but not in \"ROMANIA\".",
+      "My third is in \"ANNA\" but not in \"ZAMBIA\".",
+      "My fourth is in \"TAXI\" but not in \"TITAN\"."
+    ],
+    "answers": [
+      "lynx"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0202",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"ARROW\" but not in \"DOLLAR\".",
+      "My second is in \"IRON\" but not in \"CITRINE\".",
+      "My third is in \"CLOCK\" but not in \"CROOK\".",
+      "My fourth is in \"SAFE\" but not in \"SIAMESE\"."
+    ],
+    "answers": [
+      "wolf"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0203",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"JAPAN\" but not in \"PERSIAN\".",
+      "My second is in \"LUNG\" but not in \"GALLON\".",
+      "My third is in \"DEED\" but not in \"HERRING\".",
+      "My fourth is in \"GRATER\" but not in \"TRAINER\".",
+      "My fifth is in \"TERRIER\" but not in \"TAILOR\"."
+    ],
+    "answers": [
+      "judge"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0204",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"RICE\" but not in \"SINGER\".",
+      "My second is in \"ACTOR\" but not in \"CORNET\".",
+      "My third is in \"CLOCK\" but not in \"FALCON\".",
+      "My fourth is in \"RACECAR\" but not in \"CROWBAR\"."
+    ],
+    "answers": [
+      "cake"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0205",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"OTTO\" but not in \"ORIGAMI\".",
+      "My second is in \"RAIN\" but not in \"CHINA\".",
+      "My third is in \"NOON\" but not in \"TITAN\".",
+      "My fourth is in \"TUNA\" but not in \"TANGO\".",
+      "My fifth is in \"BOOT\" but not in \"BOWLING\"."
+    ],
+    "answers": [
+      "trout"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0206",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"CLOG\" but not in \"LAGOON\".",
+      "My second is in \"MILE\" but not in \"MARBLE\".",
+      "My third is in \"PAPAYA\" but not in \"TOYOTA\".",
+      "My fourth is in \"EARTH\" but not in \"TRAINER\".",
+      "My fifth is in \"OCEAN\" but not in \"VOLCANO\".",
+      "My sixth is in \"BARBER\" but not in \"TABLE\"."
+    ],
+    "answers": [
+      "cipher"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0207",
+    "title": "Scrambled Signal",
+    "lines": [
+      "My first is in \"PEAR\" but not in \"FEDORA\".",
+      "My second is in \"OTTO\" but not in \"CRICKET\".",
+      "My third is in \"KOALA\" but not in \"POPLAR\".",
+      "My fourth is in \"BERN\" but not in \"NAIROBI\".",
+      "My fifth is in \"TORONTO\" but not in \"BONNET\"."
+    ],
+    "answers": [
+      "poker"
+    ],
+    "hint": "It's a sport or game."
+  },
+  {
+    "id": "riddle-gen-0208",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"PASTA\" but not in \"PARIS\".",
+      "My second is in \"NISSAN\" but not in \"PRISON\".",
+      "My third is in \"CANADA\" but not in \"POLAND\".",
+      "My fourth is in \"BAOBAB\" but not in \"BLANKET\"."
+    ],
+    "answers": [
+      "taco"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0209",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"DEED\" but not in \"RENAULT\".",
+      "My second is in \"PIANO\" but not in \"POLAND\".",
+      "My third is in \"LEVEL\" but not in \"CASTLE\".",
+      "My fourth is in \"SNAIL\" but not in \"SALMON\".",
+      "My fifth is in \"IRON\" but not in \"OSTRICH\".",
+      "My sixth is in \"GRATER\" but not in \"TOASTER\"."
+    ],
+    "answers": [
+      "diving"
+    ],
+    "hint": "It's a sport or game."
+  },
+  {
+    "id": "riddle-gen-0210",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"HAWK\" but not in \"SHARK\".",
+      "My second is in \"PILOT\" but not in \"PLUTO\".",
+      "My third is in \"HANNAH\" but not in \"PEACH\".",
+      "My fourth is in \"LADLE\" but not in \"SPANIEL\"."
+    ],
+    "answers": [
+      "wind"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0211",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"OATS\" but not in \"TUGBOAT\".",
+      "My second is in \"BEECH\" but not in \"CABBAGE\".",
+      "My third is in \"NISSAN\" but not in \"SKIING\".",
+      "My fourth is in \"CROW\" but not in \"MOSCOW\".",
+      "My fifth is in \"KRAKEN\" but not in \"GARNET\"."
+    ],
+    "answers": [
+      "shark"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0212",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"LLAMA\" but not in \"POLKA\".",
+      "My second is in \"NOON\" but not in \"SANDER\".",
+      "My third is in \"POPPY\" but not in \"CYPRESS\".",
+      "My fourth is in \"GONG\" but not in \"GOLD\"."
+    ],
+    "answers": [
+      "moon"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0213",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"OTTO\" but not in \"GECKO\".",
+      "My second is in \"PUPPY\" but not in \"POPPY\".",
+      "My third is in \"TRAIN\" but not in \"WAITER\".",
+      "My fourth is in \"PATELLA\" but not in \"SPATULA\"."
+    ],
+    "answers": [
+      "tune"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0214",
+    "title": "Scrambled Signal",
+    "lines": [
+      "My first is in \"WOLF\" but not in \"COWBELL\".",
+      "My second is in \"PEARL\" but not in \"PLANET\".",
+      "My third is in \"TORONTO\" but not in \"CITRINE\".",
+      "My fourth is in \"TIGER\" but not in \"LITRE\"."
+    ],
+    "answers": [
+      "frog"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0215",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"BANANA\" but not in \"GONDOLA\".",
+      "My second is in \"CAKE\" but not in \"BUCKET\".",
+      "My third is in \"SEAL\" but not in \"TABLE\".",
+      "My fourth is in \"RISK\" but not in \"SPIDER\".",
+      "My fifth is in \"ERASER\" but not in \"RADISH\".",
+      "My sixth is in \"CARROT\" but not in \"CROWBAR\"."
+    ],
+    "answers": [
+      "basket"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0216",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"CUMIN\" but not in \"UNICORN\".",
+      "My second is in \"POET\" but not in \"TOPAZ\".",
+      "My third is in \"REAL\" but not in \"PEELER\".",
+      "My fourth is in \"ADIDAS\" but not in \"SPANISH\".",
+      "My fifth is in \"ROSE\" but not in \"HUMERUS\".",
+      "My sixth is in \"WAFFLE\" but not in \"FLEA\"."
+    ],
+    "answers": [
+      "meadow"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0217",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"KAYAK\" but not in \"CYMBAL\".",
+      "My second is in \"MILE\" but not in \"HELMET\".",
+      "My third is in \"WASP\" but not in \"PARSLEY\".",
+      "My fourth is in \"RICE\" but not in \"COPPER\"."
+    ],
+    "answers": [
+      "kiwi"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0218",
+    "title": "Missing Letters",
+    "lines": [
+      "My first is in \"OCEAN\" but not in \"GALLEON\".",
+      "My second is in \"HANNAH\" but not in \"RAND\".",
+      "My third is in \"LION\" but not in \"PELICAN\".",
+      "My fourth is in \"STAIRS\" but not in \"DARTS\".",
+      "My fifth is in \"IRIS\" but not in \"WHISK\"."
+    ],
+    "answers": [
+      "choir"
+    ],
+    "hint": "It's to do with music."
+  },
+  {
+    "id": "riddle-gen-0219",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"DEER\" but not in \"LADLE\".",
+      "My second is in \"CELLO\" but not in \"CEREAL\".",
+      "My third is in \"SAFE\" but not in \"FRANCE\".",
+      "My fourth is in \"PEEP\" but not in \"PAPAYA\"."
+    ],
+    "answers": [
+      "rose"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0220",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"CATAN\" but not in \"CANYON\".",
+      "My second is in \"LOOT\" but not in \"SLATE\".",
+      "My third is in \"TOWEL\" but not in \"LOBSTER\".",
+      "My fourth is in \"FERN\" but not in \"GRIFFIN\".",
+      "My fifth is in \"IRON\" but not in \"BOXING\"."
+    ],
+    "answers": [
+      "tower"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0221",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"JIVE\" but not in \"VIOLET\".",
+      "My second is in \"ULNA\" but not in \"BLANKET\".",
+      "My third is in \"NOON\" but not in \"CODE\".",
+      "My fourth is in \"EAGLE\" but not in \"PEARL\".",
+      "My fifth is in \"REAL\" but not in \"WAITER\".",
+      "My sixth is in \"TERRIER\" but not in \"TIARA\"."
+    ],
+    "answers": [
+      "jungle"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0222",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"PEEP\" but not in \"MERCURY\".",
+      "My second is in \"PEARL\" but not in \"POPLAR\".",
+      "My third is in \"ANNA\" but not in \"PEGASUS\".",
+      "My fourth is in \"CELLO\" but not in \"NOODLE\".",
+      "My fifth is in \"LION\" but not in \"VOLCANO\".",
+      "My sixth is in \"REAL\" but not in \"ECUADOR\"."
+    ],
+    "answers": [
+      "pencil"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0223",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"RACECAR\" but not in \"KRAKEN\".",
+      "My second is in \"LIZARD\" but not in \"DRIZZLE\".",
+      "My third is in \"BARBER\" but not in \"BEAGLE\".",
+      "My fourth is in \"CARP\" but not in \"CLAMP\".",
+      "My fifth is in \"SOLOS\" but not in \"SALSA\".",
+      "My sixth is in \"CATAN\" but not in \"ANCHOR\"."
+    ],
+    "answers": [
+      "carrot"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0224",
+    "title": "Missing Letters",
+    "lines": [
+      "My first is in \"MAZDA\" but not in \"MADRID\".",
+      "My second is in \"IRIS\" but not in \"NURSE\".",
+      "My third is in \"PIKE\" but not in \"KITTEN\".",
+      "My fourth is in \"CARP\" but not in \"ARABIC\".",
+      "My fifth is in \"GREECE\" but not in \"CURLING\".",
+      "My sixth is in \"TORONTO\" but not in \"TONNE\"."
+    ],
+    "answers": [
+      "zipper"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0225",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"OSLO\" but not in \"FLOWER\".",
+      "My second is in \"HAIL\" but not in \"FIBULA\".",
+      "My third is in \"RAIN\" but not in \"RANSOM\".",
+      "My fourth is in \"CAMEL\" but not in \"MANCALA\".",
+      "My fifth is in \"LEEK\" but not in \"BUCKET\".",
+      "My sixth is in \"MADAM\" but not in \"MARIMBA\"."
+    ],
+    "answers": [
+      "shield"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0226",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"REFER\" but not in \"SARDINE\".",
+      "My second is in \"WALLET\" but not in \"WALTZ\".",
+      "My third is in \"ANNA\" but not in \"LASER\".",
+      "My fourth is in \"CRAB\" but not in \"ZEBRA\".",
+      "My fifth is in \"DEED\" but not in \"CANDY\"."
+    ],
+    "answers": [
+      "fence"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0227",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"COPPER\" but not in \"POKER\".",
+      "My second is in \"HANNAH\" but not in \"GONDOLA\".",
+      "My third is in \"TREE\" but not in \"DARTS\".",
+      "My fourth is in \"DEED\" but not in \"DOOR\".",
+      "My fifth is in \"SAMBA\" but not in \"ZAMBIA\".",
+      "My sixth is in \"BUTTER\" but not in \"TURBAN\"."
+    ],
+    "answers": [
+      "cheese"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0228",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"BEAGLE\" but not in \"NETBALL\".",
+      "My second is in \"VOLVO\" but not in \"VANILLA\".",
+      "My third is in \"KETTLE\" but not in \"TURKEY\".",
+      "My fourth is in \"DEED\" but not in \"OUNCE\"."
+    ],
+    "answers": [
+      "gold"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0229",
+    "title": "Cipher Wheel",
+    "lines": [
+      "My first is in \"REFER\" but not in \"LIVER\".",
+      "My second is in \"OTTAWA\" but not in \"WALLET\".",
+      "My third is in \"ACRE\" but not in \"PELICAN\".",
+      "My fourth is in \"ROPE\" but not in \"PARROT\".",
+      "My fifth is in \"STAIRS\" but not in \"TRAIN\".",
+      "My sixth is in \"OTTO\" but not in \"PESO\"."
+    ],
+    "answers": [
+      "forest"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0230",
+    "title": "Ransom Note",
+    "lines": [
+      "My first is in \"LEGO\" but not in \"ROUBLE\".",
+      "My second is in \"IRON\" but not in \"DINNER\".",
+      "My third is in \"ANNA\" but not in \"NUTMEG\".",
+      "My fourth is in \"BOOT\" but not in \"BINGO\"."
+    ],
+    "answers": [
+      "goat"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0231",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"OTTO\" but not in \"ROWING\".",
+      "My second is in \"TUNE\" but not in \"GARNET\".",
+      "My third is in \"APPLE\" but not in \"PEACOCK\".",
+      "My fourth is in \"ONION\" but not in \"NOON\".",
+      "My fifth is in \"HIPPO\" but not in \"CHOIR\"."
+    ],
+    "answers": [
+      "tulip"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0232",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"TREE\" but not in \"ZIPPER\".",
+      "My second is in \"TROUT\" but not in \"OTTER\".",
+      "My third is in \"AIRSHIP\" but not in \"SPINACH\".",
+      "My fourth is in \"BAKER\" but not in \"MARBLE\".",
+      "My fifth is in \"TERRIER\" but not in \"TURNIP\".",
+      "My sixth is in \"ITALY\" but not in \"TAILOR\"."
+    ],
+    "answers": [
+      "turkey"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0233",
+    "title": "Coded Message",
+    "lines": [
+      "My first is in \"NURSE\" but not in \"RENAULT\".",
+      "My second is in \"LUTE\" but not in \"TESLA\".",
+      "My third is in \"CERES\" but not in \"ECUADOR\".",
+      "My fourth is in \"HANNAH\" but not in \"TORNADO\".",
+      "My fifth is in \"TERRIER\" but not in \"CENTAUR\"."
+    ],
+    "answers": [
+      "sushi"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0234",
+    "title": "Scrambled Signal",
+    "lines": [
+      "My first is in \"PARIS\" but not in \"AUSTRIA\".",
+      "My second is in \"SARDINE\" but not in \"SANDER\".",
+      "My third is in \"ZEBRA\" but not in \"BARBER\".",
+      "My fourth is in \"ZINC\" but not in \"SPINACH\".",
+      "My fifth is in \"APPLE\" but not in \"SPLEEN\"."
+    ],
+    "answers": [
+      "pizza"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0235",
+    "title": "Dead Drop",
+    "lines": [
+      "My first is in \"LAOS\" but not in \"RANSOM\".",
+      "My second is in \"ROTOR\" but not in \"DESERT\".",
+      "My third is in \"BINGO\" but not in \"BENGALI\".",
+      "My fourth is in \"TOAD\" but not in \"ECUADOR\"."
+    ],
+    "answers": [
+      "loot"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0236",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"DINNER\" but not in \"GINGER\".",
+      "My second is in \"OTTO\" but not in \"FERRET\".",
+      "My third is in \"BOLERO\" but not in \"BLENDER\".",
+      "My fourth is in \"ANKARA\" but not in \"BANGKOK\"."
+    ],
+    "answers": [
+      "door"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0237",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"IRIS\" but not in \"TIARA\".",
+      "My second is in \"BAOBAB\" but not in \"PHOBOS\".",
+      "My third is in \"TORONTO\" but not in \"ROTOR\".",
+      "My fourth is in \"DEER\" but not in \"PERSIAN\"."
+    ],
+    "answers": [
+      "sand"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0238",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"UGANDA\" but not in \"IGUANA\".",
+      "My second is in \"ANNA\" but not in \"SWEDEN\".",
+      "My third is in \"NOON\" but not in \"HORSE\".",
+      "My fourth is in \"TACO\" but not in \"OTTAWA\".",
+      "My fifth is in \"PESO\" but not in \"CYCLOPS\".",
+      "My sixth is in \"DRAGON\" but not in \"GONDOLA\"."
+    ],
+    "answers": [
+      "dancer"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0239",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"WOLF\" but not in \"GOLF\".",
+      "My second is in \"ANNA\" but not in \"HORNET\".",
+      "My third is in \"REAL\" but not in \"GARNET\".",
+      "My fourth is in \"SOLOS\" but not in \"MOSS\".",
+      "My fifth is in \"ROSE\" but not in \"STORM\".",
+      "My sixth is in \"MAGNET\" but not in \"GERMAN\"."
+    ],
+    "answers": [
+      "wallet"
+    ],
+    "hint": "It's an everyday object."
+  },
+  {
+    "id": "riddle-gen-0240",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"WEEK\" but not in \"KARATE\".",
+      "My second is in \"SITAR\" but not in \"TURKISH\".",
+      "My third is in \"REFER\" but not in \"DESERT\".",
+      "My fourth is in \"FIAT\" but not in \"STAIRS\".",
+      "My fifth is in \"LLAMA\" but not in \"STOMACH\".",
+      "My sixth is in \"TUNE\" but not in \"TUNA\"."
+    ],
+    "answers": [
+      "waffle"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0241",
+    "title": "Letter by Letter",
+    "lines": [
+      "My first is in \"CRAB\" but not in \"MARIMBA\".",
+      "My second is in \"ONION\" but not in \"FINLAND\".",
+      "My third is in \"PAPRIKA\" but not in \"OKAPI\".",
+      "My fourth is in \"TUNNEL\" but not in \"LUTE\"."
+    ],
+    "answers": [
+      "corn"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0242",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"SAGAS\" but not in \"SITAR\".",
+      "My second is in \"ROTOR\" but not in \"DONUT\".",
+      "My third is in \"OPAL\" but not in \"PICCOLO\".",
+      "My fourth is in \"PEEP\" but not in \"DEER\".",
+      "My fifth is in \"CANOE\" but not in \"BACON\"."
+    ],
+    "answers": [
+      "grape"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0243",
+    "title": "The Codebook",
+    "lines": [
+      "My first is in \"CASH\" but not in \"HADDOCK\".",
+      "My second is in \"ANNA\" but not in \"SURFING\".",
+      "My third is in \"LION\" but not in \"ROBIN\".",
+      "My fourth is in \"REAL\" but not in \"GERBIL\".",
+      "My fifth is in \"DILL\" but not in \"LIVER\"."
+    ],
+    "answers": [
+      "salad"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0244",
+    "title": "Cut-out Letters",
+    "lines": [
+      "My first is in \"TENET\" but not in \"GERMANY\".",
+      "My second is in \"OPAL\" but not in \"CLAMP\".",
+      "My third is in \"PEAR\" but not in \"SLIPPER\".",
+      "My fourth is in \"DEED\" but not in \"HEART\"."
+    ],
+    "answers": [
+      "toad"
+    ],
+    "hint": "It's an animal."
+  },
+  {
+    "id": "riddle-gen-0245",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"GRAPE\" but not in \"GERMAN\".",
+      "My second is in \"ROSE\" but not in \"SNEAKER\".",
+      "My third is in \"TREE\" but not in \"TRAM\".",
+      "My fourth is in \"OTTO\" but not in \"DRAGON\"."
+    ],
+    "answers": [
+      "poet"
+    ],
+    "hint": "It's a job."
+  },
+  {
+    "id": "riddle-gen-0246",
+    "title": "Cipher Wheel",
+    "lines": [
+      "My first is in \"IRIS\" but not in \"SCARF\".",
+      "My second is in \"SOLOS\" but not in \"VOLCANO\".",
+      "My third is in \"LLAMA\" but not in \"MARIMBA\".",
+      "My fourth is in \"TOAST\" but not in \"TONGS\".",
+      "My fifth is in \"NOON\" but not in \"PORSCHE\".",
+      "My sixth is in \"DEER\" but not in \"TURKEY\"."
+    ],
+    "answers": [
+      "island"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0247",
+    "title": "Missing Letters",
+    "lines": [
+      "My first is in \"DOOR\" but not in \"NOODLE\".",
+      "My second is in \"MALI\" but not in \"CLAMP\".",
+      "My third is in \"PICCOLO\" but not in \"POLISH\".",
+      "My fourth is in \"DECADE\" but not in \"CARDS\"."
+    ],
+    "answers": [
+      "rice"
+    ],
+    "hint": "It's something you can eat."
+  },
+  {
+    "id": "riddle-gen-0248",
+    "title": "Word Lock",
+    "lines": [
+      "My first is in \"GREECE\" but not in \"SINGER\".",
+      "My second is in \"WEEK\" but not in \"WHISK\".",
+      "My third is in \"AUDI\" but not in \"URANIUM\".",
+      "My fourth is in \"CARAT\" but not in \"OSTRICH\".",
+      "My fifth is in \"IRIS\" but not in \"SPHINX\"."
+    ],
+    "answers": [
+      "cedar"
+    ],
+    "hint": "It's a place or part of nature."
+  },
+  {
+    "id": "riddle-gen-0249",
+    "title": "Secret Spelling",
+    "lines": [
+      "My first is in \"RAVEN\" but not in \"OREGANO\".",
+      "My second is in \"TANGO\" but not in \"TONGS\".",
+      "My third is in \"TUNA\" but not in \"TORNADO\".",
+      "My fourth is in \"TULIP\" but not in \"TURNIP\".",
+      "My fifth is in \"TONNE\" but not in \"OUNCE\"."
+    ],
+    "answers": [
+      "vault"
+    ],
+    "hint": "It's something from a heist."
+  },
+  {
+    "id": "riddle-gen-0250",
+    "title": "Spelled Out",
+    "lines": [
+      "My first is in \"COBRA\" but not in \"ECUADOR\".",
+      "My second is in \"ANNA\" but not in \"SWEDEN\".",
+      "My third is in \"STAR\" but not in \"TUNISIA\".",
+      "My fourth is in \"BAOBAB\" but not in \"POTATO\".",
+      "My fifth is in \"UKULELE\" but not in \"SKULL\".",
+      "My sixth is in \"RICE\" but not in \"PELICAN\"."
+    ],
+    "answers": [
+      "barber"
+    ],
+    "hint": "It's a job."
   }
 ]

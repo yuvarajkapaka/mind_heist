@@ -76,7 +76,12 @@ export function normalizeAnswer(s: string): string {
 }
 
 export function pickUnused<T extends { id: string }>(list: readonly T[], exclude: ReadonlySet<string>, rng: Rng): T | undefined {
+  if (!list.length) return undefined;
   const fresh = list.filter((p) => !exclude.has(p.id));
-  const pool = fresh.length ? fresh : list;
-  return pool.length ? pool[Math.floor(rng() * pool.length)] : undefined;
+  if (fresh.length) return fresh[Math.floor(rng() * fresh.length)];
+  // All seen: pick from the half played longest ago (a Set keeps insertion order = play order).
+  const order = [...exclude];
+  const age = (p: T) => order.indexOf(p.id);
+  const oldest = [...list].sort((a, b) => age(a) - age(b)).slice(0, Math.max(1, Math.ceil(list.length / 2)));
+  return oldest[Math.floor(rng() * oldest.length)];
 }

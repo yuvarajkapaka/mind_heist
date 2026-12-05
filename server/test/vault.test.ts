@@ -10,7 +10,7 @@ const bank: VaultPuzzle[] = JSON.parse(readFileSync(new URL('../src/puzzles/data
 /** Test-side only: recover the answer by matching the clue texts players received against the bank file. */
 function answerFor(cards: ClueCard[]): string {
   const texts = new Set(cards.flatMap((c) => (c.kind === 'text' ? c.lines : [])));
-  const p = bank.find((b) => b.clues.some((c) => texts.has(clueText(c))));
+  const p = bank.find((b) => b.clues.every((c) => texts.has(clueText(c))));
   assert.ok(p, 'puzzle found in bank');
   return p.code;
 }
