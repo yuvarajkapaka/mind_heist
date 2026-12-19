@@ -56,7 +56,7 @@ export function registerHandlers(socket: GameSocket, game: GameService) {
 
   const R = game.rounds;
   on('start_game', 'host', null, () => R.startGame(socket));
-  on('next_round', 'host', null, () => R.nextRound(socket));
+  on('next_round', 'host', schemas.nextRound, (d) => R.nextRound(socket, d));
   on('play_again', 'host', null, () => R.playAgain(socket));
   on('team_chat', 'team_chat', schemas.chat, (d) => R.chat(socket, d.text));
   on('typing', 'typing', null, () => R.typing(socket));

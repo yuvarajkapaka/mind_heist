@@ -16,13 +16,13 @@ const STALE_MS = 6 * 60 * 60_000;
 /**
  * Write-behind room store for the Cloudflare Durable Object.
  * Reads come from memory (live objects, like MemoryRoomStore, so game code needs no changes).
- * Writes are batched: `save()` and any socket activity mark the store dirty; `flush()` persists
- * every live room. The game mutates rooms in place, so snapshotting all of them is the safe choice
- * (rooms are a few KB each).
+ * Writes are batched: `save()` marks that room dirty and `flush()` persists only the dirty ones, so
+ * game code must `save()` after every mutation. Each room written costs one row of the free plan's
+ * daily quota, which is why heartbeats and other rooms' activity must not cause writes.
  */
 export class DurableRoomStore implements RoomStore {
   private rooms = new Map<string, Room>();
-  private dirty = false;
+  private dirty = new Set<string>();
   private soon: ReturnType<typeof setTimeout> | undefined;
   private flushing: Promise<void> | null = null;
 
@@ -64,43 +64,41 @@ export class DurableRoomStore implements RoomStore {
 
   async save(room: Room) {
     this.rooms.set(room.code, room);
-    this.touch();
+    this.dirty.add(room.code);
     clearTimeout(this.soon);
     this.soon = setTimeout(() => void this.flush(), 300);
   }
 
   async delete(code: string) {
     this.rooms.delete(code);
+    this.dirty.delete(code);
     await this.storage.delete(KEY(code));
   }
 
-  /** Something may have changed (a socket message, a disconnect). */
-  touch() {
-    this.dirty = true;
+  /** Persist dirty rooms, including any saved while a write is in flight. Failed writes stay dirty. */
+  async flush(): Promise<void> {
+    this.flushing ??= this.writeDirty().finally(() => {
+      this.flushing = null;
+    });
+    return this.flushing;
   }
 
-  async flush(): Promise<void> {
-    if (this.flushing) return this.flushing;
-    if (!this.dirty) return;
-    this.dirty = false;
-    const entries: Record<string, unknown> = {};
-    for (const room of this.rooms.values()) entries[KEY(room.code)] = room;
-    const keys = Object.keys(entries);
-    this.flushing = (async () => {
-      try {
-        // put() takes at most 128 keys per call.
-        for (let i = 0; i < keys.length; i += 128) {
-          const chunk: Record<string, unknown> = {};
-          for (const k of keys.slice(i, i + 128)) chunk[k] = entries[k];
-          await this.storage.put(chunk);
-        }
-      } catch (e) {
-        this.dirty = true;
-        console.error('[store] flush failed', e);
-      } finally {
-        this.flushing = null;
+  private async writeDirty() {
+    while (this.dirty.size) {
+      // put() takes at most 128 keys per call.
+      const codes = [...this.dirty].slice(0, 128);
+      const chunk: Record<string, unknown> = {};
+      for (const code of codes) {
+        this.dirty.delete(code);
+        chunk[KEY(code)] = this.rooms.get(code);
       }
-    })();
-    return this.flushing;
+      try {
+        await this.storage.put(chunk);
+      } catch (e) {
+        for (const code of codes) if (this.rooms.has(code)) this.dirty.add(code);
+        console.error('[store] flush failed', e);
+        return; // the worker's periodic flush retries
+      }
+    }
   }
 }

@@ -7,6 +7,7 @@ import {
   type FinalStanding,
   type GameOverPayload,
   type GameStat,
+  type NextRoundFrom,
   type PublicRoundInfo,
   type PuzzleType,
   type RoundEndPayload,
@@ -18,8 +19,9 @@ import type { Room, RoundState, TeamRoundState } from './model';
 import type { BasePuzzle, PuzzleBank } from '../puzzles/types';
 import { availableTypes, getModule } from '../puzzles/registry';
 import { defaultRng, secureId, shuffle } from '../util/random';
+import { IS_TEST } from '../util/env';
 
-const CLUE_SHARE_MS = 20_000;
+const CLUE_SHARE_MS = IS_TEST ? 1_500 : 20_000;
 const ALL_SOLVED_GRACE_MS = 1_600;
 
 /**
@@ -256,9 +258,11 @@ export class RoundEngine {
     this.io.to(ch.room(code)).emit('round_end', payload);
   }
 
-  async nextRound(socket: GameSocket) {
+  async nextRound(socket: GameSocket, at?: NextRoundFrom) {
     const { room, player } = await this.game.ctx(socket);
     this.game.requireHost(room, player);
+    // A double tap, or "End round" just as the clock ran out: the game has already moved on.
+    if (at && (room.phase !== at.from || room.round?.index !== at.index)) return;
     if (room.phase === 'round') {
       // host may cut a round short
       await this.endRound(room.code, room.round!.index);
@@ -406,10 +410,22 @@ export class RoundEngine {
       points: correct ? team.points : undefined,
     });
     this.io.to(ch.room(room.code)).emit('team_progress', this.progress(team));
-    if (correct && Object.values(round.teams).every((t) => t.solved)) {
-      this.setTimer(room.code, ALL_SOLVED_GRACE_MS, () => this.endRound(room.code, round.index));
-    }
+    if (correct) this.endIfAllDone(room);
     return { correct };
+  }
+
+  /** End early once somebody has solved it and no team is left that still could. */
+  endIfAllDone(room: Room) {
+    const round = room.round;
+    if (room.phase !== 'round' || !round || round.ended) return;
+    const teams = Object.values(round.teams);
+    if (!teams.some((t) => t.solved) || !teams.every((t) => t.solved || this.isGone(room, t))) return;
+    this.setTimer(room.code, ALL_SOLVED_GRACE_MS, () => this.endRound(room.code, round.index));
+  }
+
+  /** Every member left, or has been offline past the clue-share grace period (its timer has fired). */
+  private isGone(room: Room, team: TeamRoundState) {
+    return team.members.every((id) => !room.players[id]?.connected && !this.shareTimers.has(`${room.code}:${id}`));
   }
 
   /** Faster = more. Placement bonus only matters when teams race each other. */
@@ -473,6 +489,7 @@ export class RoundEngine {
         const room = await this.game.store.get(code);
         if (!room || room.phase !== 'round' || room.players[playerId]?.connected) return;
         this.sharePlayerClues(room, playerId, 'they dropped out');
+        this.endIfAllDone(room);
         await this.game.store.save(room);
       }, CLUE_SHARE_MS),
     );

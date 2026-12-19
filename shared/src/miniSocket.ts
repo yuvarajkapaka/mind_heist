@@ -34,7 +34,9 @@ export class MiniSocket<L extends { [K in keyof L]: Fn }, E extends { [K in keyo
   private any = new Set<(ev: string, ...args: unknown[]) => void>();
   private acks = new Map<number, Fn>();
   private nextAck = 1;
-  private buffer: string[] = [];
+  private buffer: { frame: string; id?: number }[] = [];
+  /** True while the 'connect' handlers (session restore) are still running: other frames wait. */
+  private restoring = false;
   private attempt = 0;
   private retryTimer: ReturnType<typeof setTimeout> | undefined;
   private pingTimer: ReturnType<typeof setInterval> | undefined;
@@ -82,15 +84,16 @@ export class MiniSocket<L extends { [K in keyof L]: Fn }, E extends { [K in keyo
     return this;
   }
 
-  private fire(ev: string, ...args: unknown[]) {
+  /** Runs the handlers and returns what they returned (promises from async ones). */
+  private fire(ev: string, ...args: unknown[]): unknown[] {
     if (!RESERVED.has(ev)) for (const f of this.any) f(ev, ...args);
-    for (const f of [...(this.listeners.get(ev) ?? [])]) {
+    return [...(this.listeners.get(ev) ?? [])].map((f) => {
       try {
-        f(...args);
+        return f(...args) as unknown;
       } catch (e) {
         console.error(`[socket] ${ev} handler failed`, e);
       }
-    }
+    });
   }
 
   /* ---------------- sending ---------------- */
@@ -103,7 +106,7 @@ export class MiniSocket<L extends { [K in keyof L]: Fn }, E extends { [K in keyo
       id = this.nextAck++;
       this.acks.set(id, list.pop() as Fn);
     }
-    this.send(JSON.stringify(id === undefined ? [ev, list] : [ev, list, id]));
+    this.send(JSON.stringify(id === undefined ? [ev, list] : [ev, list, id]), id);
     return this;
   }
 
@@ -115,20 +118,36 @@ export class MiniSocket<L extends { [K in keyof L]: Fn }, E extends { [K in keyo
           const id = this.nextAck++;
           const t = setTimeout(() => {
             this.acks.delete(id);
+            // The caller has given up, so a frame still waiting here must not go out later.
+            this.buffer = this.buffer.filter((b) => b.id !== id);
             reject(new Error('operation has timed out'));
           }, ms);
           this.acks.set(id, (res: unknown) => {
             clearTimeout(t);
             resolve(res);
           });
-          this.send(JSON.stringify([ev, args, id]));
+          this.send(JSON.stringify([ev, args, id]), id);
         }),
     };
   }
 
-  private send(frame: string) {
-    if (this.ws && this.connected) this.ws.send(frame);
-    else if (this.buffer.length < MAX_BUFFER) this.buffer.push(frame);
+  private send(frame: string, id?: number) {
+    if (this.ws && this.connected && !this.restoring) this.ws.send(frame);
+    else if (this.buffer.length < MAX_BUFFER) this.buffer.push({ frame, id });
+  }
+
+  /**
+   * Announce the connection, then send what was queued while offline. The server only knows who we are
+   * once the 'connect' handler has restored the session, so queued frames wait for the promise it
+   * returns. Whatever the handler sends synchronously (the restore request itself) goes straight out.
+   */
+  private async opened(ws: WebSocket) {
+    const handlers = this.fire('connect');
+    this.restoring = true;
+    await Promise.allSettled(handlers);
+    if (this.ws !== ws) return; // dropped meanwhile: the next connection takes over
+    this.restoring = false;
+    for (const b of this.buffer.splice(0)) ws.send(b.frame);
   }
 
   /* ---------------- connection ---------------- */
@@ -152,10 +171,8 @@ export class MiniSocket<L extends { [K in keyof L]: Fn }, E extends { [K in keyo
       this.connected = true;
       this.attempt = 0;
       this.lastFrame = Date.now();
-      const queued = this.buffer.splice(0);
-      for (const f of queued) ws.send(f);
       this.startHeartbeat();
-      this.fire('connect');
+      void this.opened(ws);
     };
     ws.onmessage = (e) => {
       this.lastFrame = Date.now();
@@ -221,6 +238,7 @@ export class MiniSocket<L extends { [K in keyof L]: Fn }, E extends { [K in keyo
     }
     const was = this.connected;
     this.connected = false;
+    this.restoring = false;
     if (was) this.fire('disconnect', reason);
     if (this.wanted) this.scheduleRetry();
   }

@@ -1,5 +1,6 @@
 import { z } from 'zod';
 import { LIMITS, PUZZLE_TYPES, ROOM_CODE_ALPHABET, type PuzzleType } from '@shared';
+import { IS_TEST } from './env';
 
 // Strip control chars, zero-width & bidi overrides; collapse whitespace.
 const CONTROL = /[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u202a-\u202e\u2060-\u2064\ufeff]/g;
@@ -7,8 +8,8 @@ export function cleanText(s: string): string {
   return s.replace(CONTROL, '').replace(/\s+/g, ' ').trim();
 }
 
-/** Integration tests run rounds with a few-second timer. Never set MH_TEST in production. */
-const MIN_TIMER = globalThis.process?.env?.MH_TEST === '1' ? 2 : LIMITS.MIN_TIMER;
+/** Integration tests run rounds with a few-second timer. */
+const MIN_TIMER = IS_TEST ? 2 : LIMITS.MIN_TIMER;
 
 const codeRe = new RegExp(`^[${ROOM_CODE_ALPHABET}]{${LIMITS.ROOM_CODE_LEN}}$`);
 
@@ -48,6 +49,8 @@ export const schemas = {
     answer: z.string().max(LIMITS.ANSWER_MAX * 2).transform(cleanText).pipe(z.string().min(1).max(LIMITS.ANSWER_MAX)),
   }),
   watch: z.object({ code: codeSchema }),
+  // Optional: pages opened before this field existed still send a bare next_round.
+  nextRound: z.object({ from: z.enum(['round', 'round_result']), index: z.number().int().min(0).max(LIMITS.MAX_ROUNDS) }).optional(),
 };
 
 export function firstError(err: z.ZodError): string {

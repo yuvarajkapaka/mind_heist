@@ -1,13 +1,12 @@
-import type { JoinOk, RoomSettings, Session } from '@shared';
+import type { JoinOk, NextRoundFrom, RoomSettings, Session } from '@shared';
 import { socket, call } from './socket';
 import { clearSession, loadSession, rememberName, saveSession } from './session';
 import { actions, toast, useGame } from '../state/game';
 import { useFx } from '../state/fx';
+import { screenCode } from '../lib/route';
 
 /** The identity this tab is currently playing as (null on Home). */
 let current: Session | null = null;
-/** Room code this tab is spectating (Big Screen). */
-let watching: string | null = null;
 
 const set = useGame.setState;
 
@@ -17,9 +16,12 @@ function adopt(ok: JoinOk) {
   actions.applyJoin(ok);
 }
 
+let resumes = 0;
 async function resume() {
-  if (watching) {
-    const res = await call('watch_room', { code: watching });
+  const attempt = ++resumes;
+  // Big Screen tabs only ever watch; they must never pick up a player's stored session.
+  if (screenCode) {
+    const res = await call('watch_room', { code: screenCode });
     if (res.ok) actions.applySpectate(res.snapshot);
     else toast(res.error, 'bad');
     return;
@@ -27,6 +29,8 @@ async function resume() {
   const stored = current ? { session: current, fromTab: true } : loadSession();
   if (!stored) return;
   const res = await call('player_reconnect', { ...stored.session, takeover: stored.fromTab });
+  // The connection dropped before the answer came: the next connect tries again, so keep the session.
+  if (!res.ok && (attempt !== resumes || !socket.connected)) return;
   if (res.ok) {
     adopt(res);
   } else {
@@ -121,11 +125,6 @@ export function leaveRoom() {
   actions.reset();
 }
 
-export async function watchRoom(code: string) {
-  watching = code;
-  if (socket.connected) await resume();
-}
-
 export async function updateSettings(patch: Partial<RoomSettings>) {
   const res = await call('update_settings', patch);
   if (!res.ok) toast(res.error, 'bad');
@@ -139,7 +138,8 @@ export async function startGame() {
   if (!res.ok) toast(res.error, 'bad');
   return res;
 }
-export const nextRound = () => socket.emit('next_round');
+/** Says which screen was tapped, so a double tap can't also skip the round that follows. */
+export const nextRound = (from: NextRoundFrom['from'], index: number) => socket.emit('next_round', { from, index });
 export const playAgain = () => socket.emit('play_again');
 
 export const sendChat = (text: string) => socket.emit('team_chat', { text });
@@ -148,7 +148,7 @@ let lastTyping = 0;
 /** Throttled: at most one typing ping every 2s. */
 export function sendTyping() {
   const now = Date.now();
-  if (now - lastTyping < 2000) return;
+  if (!socket.connected || now - lastTyping < 2000) return;
   lastTyping = now;
   socket.emit('typing');
 }

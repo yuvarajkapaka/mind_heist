@@ -106,11 +106,9 @@ export class GameHub {
     server.addEventListener('message', (e) => {
       if (typeof e.data !== 'string' || e.data.length > MAX_FRAME) return socket.kill(1009, 'bad frame');
       socket.receive(e.data);
-      this.store.touch();
     });
     server.addEventListener('close', () => {
       socket.closed('transport close');
-      this.store.touch();
       // Last one out: write everything now, the object may be evicted soon.
       if (this.hub.size === 0) void this.store.flush();
     });

@@ -50,6 +50,7 @@ export default function Round() {
   return (
     <Screen className="gap-3">
       <RoundHeader accent={accent} teamName={team?.name} />
+      <p className="text-sm leading-snug text-dim">{round.brief}</p>
       <div ref={shakeRef} className="flex min-h-0 flex-1 flex-col gap-3">
         <section aria-label="Your clues" className="flex flex-col gap-2.5">
           {round.clues.map((c, i) => (
@@ -208,11 +209,7 @@ function CrackPanel({ accent }: { accent: string }) {
       )}
       <div className="flex items-center justify-between gap-2">
         <HintButton />
-        {isHost && (
-          <Button tone="ghost" size="sm" onClick={nextRound}>
-            End round ⏭
-          </Button>
-        )}
+        {isHost && <EndRoundButton />}
       </div>
     </div>
   );
@@ -255,15 +252,38 @@ function Solved({ accent }: { accent: string }) {
   );
 }
 
-function HintButton() {
-  const left = useGame((s) => s.round!.hintsAvailable);
-  const cost = useGame((s) => s.round!.hintCost);
+/** First tap arms a button, a second one within 3 s confirms. */
+function useArmed() {
   const [armed, setArmed] = useState(false);
   useEffect(() => {
     if (!armed) return;
     const t = setTimeout(() => setArmed(false), 3000);
     return () => clearTimeout(t);
   }, [armed]);
+  return [armed, setArmed] as const;
+}
+
+function EndRoundButton() {
+  const index = useGame((s) => s.round!.index);
+  const [armed, setArmed] = useArmed();
+  return (
+    <Button
+      tone={armed ? 'danger' : 'ghost'}
+      size="sm"
+      onClick={() => {
+        if (armed) nextRound('round', index);
+        setArmed(!armed);
+      }}
+    >
+      {armed ? 'End for everyone?' : 'End round ⏭'}
+    </Button>
+  );
+}
+
+function HintButton() {
+  const left = useGame((s) => s.round!.hintsAvailable);
+  const cost = useGame((s) => s.round!.hintCost);
+  const [armed, setArmed] = useArmed();
   if (left <= 0) return <span className="font-mono text-xs text-dim">No hints left</span>;
   return (
     <Button

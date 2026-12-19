@@ -10,7 +10,7 @@ import { Podium } from '../components/Podium';
 import { COPY } from '../lib/copy';
 import { toLocal, useGame } from '../state/game';
 import { useFx } from '../state/fx';
-import { watchRoom } from '../net/client';
+import { screenCode } from '../lib/route';
 
 /**
  * /screen/:roomCode: a read-only spectator view for a TV or projector.
@@ -18,13 +18,12 @@ import { watchRoom } from '../net/client';
  * no clues, no answers before the round ends.
  */
 export default function BigScreen() {
-  const code = useMemo(() => location.pathname.split('/')[2]?.toUpperCase() ?? '', []);
+  const code = screenCode ?? '';
   const phase = useGame((s) => s.phase);
   const joined = useGame((s) => s.code === code);
 
   useEffect(() => {
     document.title = `MIND HEIST · ${code} · Big screen`;
-    void watchRoom(code);
   }, [code]);
 
   // Background mood follows the phase (RoundView drives the timer-based mood itself).

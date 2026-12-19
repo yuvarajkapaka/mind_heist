@@ -125,6 +125,47 @@ test('full game: next_round (host only) -> game_over with standings + stats -> p
   assert.equal(snap.players.length, 3);
 });
 
+test('next_round: a double tap advances one round, a late "End round" does not skip the results', async () => {
+  const { host, players } = await game(3, { rounds: 3 });
+  const log = (ev: string) => players[1].s.log.filter((e) => e.ev === ev).map((e) => (e.data as { index: number }).index);
+  host.emit('next_round', { from: 'round', index: 0 });
+  host.emit('next_round', { from: 'round', index: 0 });
+  await sleep(150);
+  assert.deepEqual([log('round_start'), log('round_end')], [[0], [0]]);
+  host.emit('next_round', { from: 'round_result', index: 0 });
+  host.emit('next_round', { from: 'round_result', index: 0 });
+  await sleep(150);
+  assert.deepEqual([log('round_start'), log('round_end')], [[0, 1], [0]]);
+});
+
+test('a team that leaves does not hold up the round for the others', async () => {
+  const { teams } = await game(6, { timerSec: 60 });
+  const [A, B] = [...teams.values()];
+  for (const p of B) await ask(p.s, 'leave_room');
+  const end = next<RoundEndPayload>(A[0].s, 'round_end');
+  assert.equal((await ask(A[0].s, 'submit_answer', { answer: answerFor(A.flatMap((p) => p.round!.clues)) })).correct, true);
+  await end;
+});
+
+test('a team that goes offline only counts as gone after the grace period, and never before a solve', async () => {
+  const { teams } = await game(6, { timerSec: 60 });
+  const [A, B] = [...teams.values()];
+  const ended = () => A[0].s.log.some((e) => e.ev === 'round_end');
+  for (const p of B) p.s.disconnect();
+  await sleep(100);
+  await ask(A[0].s, 'submit_answer', { answer: '0000' });
+  await sleep(2500);
+  assert.equal(ended(), false, 'nobody has solved it yet');
+
+  const second = await game(6, { timerSec: 60 });
+  const [C, D] = [...second.teams.values()];
+  await ask(C[0].s, 'submit_answer', { answer: answerFor(C.flatMap((p) => p.round!.clues)) });
+  for (const p of D) p.s.disconnect();
+  const t0 = Date.now();
+  await next(C[0].s, 'round_end', () => true, 6000);
+  assert.ok(Date.now() - t0 > 2500, 'waited for the grace period');
+});
+
 test('manual teams: host-assigned split is respected', async () => {
   const host = await client();
   const rh = await ask<{ ok: true } & JoinOk>(host, 'create_room', { name: 'Host' });

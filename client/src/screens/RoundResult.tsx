@@ -77,7 +77,7 @@ export default function RoundResult() {
 
       <div className="sticky bottom-[max(env(safe-area-inset-bottom),1rem)] mt-auto">
         {isHost ? (
-          <Button tone="gold" size="lg" className="w-full" onClick={nextRound}>
+          <Button tone="gold" size="lg" className="w-full" onClick={() => nextRound('round_result', r.index)}>
             {r.isLast ? 'Final results 🏆' : 'Next round →'}
           </Button>
         ) : (

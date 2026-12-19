@@ -83,6 +83,26 @@ test('host leaves -> host passes to next player; leaver removed', async () => {
   await left;
 });
 
+test('host hand-over still happens when the whole crew was offline for a while', async () => {
+  const { a, b, c, ra, rb } = await room3();
+  for (const s of [a, b, c]) s.disconnect();
+  await sleep(2000); // the hand-over fires with nobody there to take over
+  const b2 = await client();
+  const changed = next<{ hostId: string }>(b2, 'host_changed');
+  assert.equal((await ask<JoinOk>(b2, 'player_reconnect', rb.session)).snapshot.hostId, ra.session.playerId);
+  assert.equal((await changed).hostId, rb.session.playerId);
+});
+
+test('host keeps the role when they return within the grace period', async () => {
+  const { a, b, ra } = await room3();
+  a.disconnect();
+  await sleep(300);
+  const a2 = await client();
+  await ask(a2, 'player_reconnect', ra.session);
+  await sleep(1800);
+  assert.equal(b.log.some((e) => e.ev === 'host_changed'), false);
+});
+
 test('settings: host only, validated, broadcast', async () => {
   const { a, b } = await room3();
   assert.equal((await ask(b, 'update_settings', { rounds: 5 })).error, 'Only the host can do that');

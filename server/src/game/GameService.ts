@@ -12,6 +12,7 @@ import {
 import type { RoomStore } from '../store/RoomStore';
 import type { Room, ServerPlayer } from './model';
 import { roomCode, secureId, shuffle, defaultRng } from '../util/random';
+import { IS_TEST } from '../util/env';
 import type { RoundEngine } from './RoundEngine';
 import type { Hub, HubSocket } from '../net/hub';
 
@@ -25,7 +26,7 @@ export const ch = {
   team: (code: string, teamId: string) => `t:${code}:${teamId}`,
 };
 
-const HOST_HANDOVER_MS = 20_000;
+const HOST_HANDOVER_MS = IS_TEST ? 1_500 : 20_000;
 const LOBBY_DROP_MS = 120_000;
 const EMPTY_ROOM_TTL_MS = 10 * 60_000;
 
@@ -237,6 +238,7 @@ export class GameService {
     }
     this.attach(socket, room, player);
     if (room.phase === 'round') this.rounds.addLateJoiner(room, player.id);
+    this.watchHost(room);
     await this.store.save(room);
 
     socket.to(ch.room(room.code)).emit('player_joined', this.publicPlayer(player));
@@ -253,11 +255,7 @@ export class GameService {
     }
     if (socket.data.playerId !== playerId) await this.detach(socket, false);
     this.attach(socket, room, player);
-    const ht = this.hostTimers.get(room.code);
-    if (ht && room.hostId === playerId) {
-      clearTimeout(ht);
-      this.hostTimers.delete(room.code);
-    }
+    this.watchHost(room);
     await this.store.save(room);
     socket.to(ch.room(room.code)).emit('player_updated', this.publicPlayer(player));
     return this.joinOk(room, player);
@@ -346,15 +344,7 @@ export class GameService {
     await this.store.save(room);
     this.io.to(ch.room(room.code)).emit('player_updated', this.publicPlayer(player));
 
-    if (room.hostId === playerId && !this.hostTimers.has(room.code)) {
-      this.hostTimers.set(
-        room.code,
-        setTimeout(() => {
-          this.hostTimers.delete(room.code);
-          void this.handOverHost(room.code, playerId);
-        }, HOST_HANDOVER_MS),
-      );
-    }
+    this.watchHost(room);
     if (room.phase === 'round') this.rounds.scheduleClueShare(room.code, playerId);
   }
 
@@ -382,7 +372,28 @@ export class GameService {
       return;
     }
     if (room.hostId === playerId) this.assignNewHost(room);
+    this.rounds.endIfAllDone(room);
     await this.store.save(room);
+  }
+
+  /**
+   * Keep the hand-over timer in step with the host's connection. Call whenever anyone connects or
+   * drops: if the whole crew went offline (or the server restarted), the hand-over has to be picked
+   * up again by whoever comes back first.
+   */
+  private watchHost(room: Room) {
+    const host = room.players[room.hostId];
+    clearTimeout(this.hostTimers.get(room.code));
+    this.hostTimers.delete(room.code);
+    if (!host || host.connected) return;
+    const wait = HOST_HANDOVER_MS - (Date.now() - (host.disconnectedAt ?? 0));
+    this.hostTimers.set(
+      room.code,
+      setTimeout(() => {
+        this.hostTimers.delete(room.code);
+        void this.handOverHost(room.code, host.id);
+      }, Math.max(0, wait)),
+    );
   }
 
   private assignNewHost(room: Room) {

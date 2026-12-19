@@ -25,6 +25,12 @@ export interface JoinOk {
   round: RoundStartPayload | null;
 }
 
+/** The screen the host was looking at when they tapped; the server ignores taps that arrive too late. */
+export interface NextRoundFrom {
+  from: 'round' | 'round_result';
+  index: number;
+}
+
 /** Client -> server. Every handler is validated server-side. */
 export interface ClientToServerEvents {
   create_room: (p: { name: string }, ack: Ack<JoinOk>) => void;
@@ -36,7 +42,7 @@ export interface ClientToServerEvents {
   assign_team: (p: { playerId: string; teamId: string }) => void;
   shuffle_teams: () => void;
   start_game: (ack: Ack) => void;
-  next_round: () => void;
+  next_round: (p?: NextRoundFrom) => void;
   play_again: () => void;
   team_chat: (p: { text: string }) => void;
   typing: () => void;

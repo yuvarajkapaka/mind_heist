@@ -5,6 +5,8 @@ import { useFx } from './state/fx';
 import { VaultDoors } from './components/VaultDoors';
 import { ConnBadge, Spinner, Toasts } from './components/ui';
 import { loadSession } from './net/session';
+import { screenCode } from './lib/route';
+import { useWakeLock } from './lib/wakeLock';
 
 // Every screen is its own chunk.
 const load = {
@@ -34,13 +36,15 @@ const idle = (fn: () => void) => ('requestIdleCallback' in window ? requestIdleC
 
 const Background = lazy(() => import('./fx/Background'));
 
-const isBigScreen = /^\/screen\/[A-Za-z]{4}\/?$/.test(location.pathname);
+const isBigScreen = !!screenCode;
 
 export function App() {
   const phase = useGame((s) => s.phase);
   const booting = useGame((s) => s.booting);
   const key: keyof typeof load = isBigScreen ? 'screen' : (phase ?? 'home');
   const restoring = booting && !isBigScreen && !phase && !!loadSession();
+
+  useWakeLock(isBigScreen || (!!phase && phase !== 'game_over'));
 
   useEffect(() => {
     for (const n of NEXT[key] ?? []) idle(() => void load[n]());

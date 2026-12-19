@@ -55,7 +55,7 @@ export default function Lobby() {
           <Button tone="ghost" size="sm" onClick={share}>
             Invite
           </Button>
-          <Button tone="ghost" size="sm" onClick={() => window.open(`/screen/${code}`, '_blank')}>
+          <Button tone="ghost" size="sm" onClick={() => window.open(`/screen/${code}`, '_blank', 'noopener')}>
             Big screen ↗
           </Button>
         </div>

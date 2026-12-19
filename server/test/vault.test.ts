@@ -111,6 +111,24 @@ test('solve -> answer_result with points, then round_end reveals the answer', as
   assert.equal((await ask(a, 'submit_answer', { answer: code })).ok, false, 'no answers after round end');
 });
 
+test('messages typed while offline arrive once the session is restored; abandoned requests do not', async () => {
+  const a = await client();
+  const ra = await ask<JoinOk>(a, 'create_room', { name: 'Ann' });
+  const b = await client();
+  const rb = await ask<JoinOk>(b, 'join_room', { code: ra.session.code, name: 'Ben' });
+  await ask(a, 'update_settings', { puzzleTypes: ['vault'] });
+  await ask(a, 'start_game');
+  b.disconnect();
+  b.emit('team_chat', { text: 'typed offline' });
+  await assert.rejects(b.timeout(30).emitWithAck('hint_request'));
+  b.on('connect', () => ask(b, 'player_reconnect', rb.session));
+  const got = next<ChatMessage>(a, 'team_chat', (m) => m.text === 'typed offline');
+  b.connect();
+  assert.equal((await got).from, rb.session.playerId);
+  await sleep(150);
+  assert.equal(a.log.some((e) => e.ev === 'hint'), false, 'a request that timed out offline is not sent later');
+});
+
 test('late joiner mid-round gets a copy of a clue', async () => {
   const { code } = await startVault(3);
   const d = await client();
