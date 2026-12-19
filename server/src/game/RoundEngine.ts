@@ -1,8 +1,7 @@
 import {
   HINT_COST,
   LIMITS,
-  LOCKOUT_MS,
-  SCORE,
+  lockoutMs,
   type ChatMessage,
   type FinalStanding,
   type GameOverPayload,
@@ -14,6 +13,7 @@ import {
   type RoundStartPayload,
   type TeamProgress,
 } from '@shared';
+import { solvePoints } from './scoring';
 import { ch, GameError, type GameService, type GameSocket } from './GameService';
 import type { Room, RoundState, TeamRoundState } from './model';
 import type { BasePuzzle, PuzzleBank } from '../puzzles/types';
@@ -387,13 +387,19 @@ export class RoundEngine {
       team.solveMs = now - round.startedAt;
       team.rank = Object.values(round.teams).filter((t) => t.solved).length;
       team.solvedBy = player.id;
-      team.points = this.score(round, team, now);
+      team.points = solvePoints({
+        leftMs: round.endsAt - now,
+        totalMs: round.endsAt - round.startedAt,
+        rank: Object.keys(round.teams).length > 1 ? team.rank : null,
+        hints: team.hintsUsed,
+        wrong: team.wrong,
+      });
       const t = room.teams.find((x) => x.id === team.teamId);
       if (t) t.score += team.points;
       player.stats.correct++;
     } else {
       team.wrong++;
-      team.lockoutUntil = now + LOCKOUT_MS;
+      team.lockoutUntil = now + lockoutMs(team.wrong);
       team.guesses.push(guess);
       if (team.guesses.length > 8) team.guesses.shift();
       player.stats.wrong++;
@@ -426,17 +432,6 @@ export class RoundEngine {
   /** Every member left, or has been offline past the clue-share grace period (its timer has fired). */
   private isGone(room: Room, team: TeamRoundState) {
     return team.members.every((id) => !room.players[id]?.connected && !this.shareTimers.has(`${room.code}:${id}`));
-  }
-
-  /** Faster = more. Placement bonus only matters when teams race each other. */
-  private score(round: RoundState, team: TeamRoundState, now: number) {
-    const total = round.endsAt - round.startedAt;
-    const left = Math.max(0, round.endsAt - now);
-    const timeBonus = Math.round(SCORE.TIME_BONUS_MAX * (left / total));
-    const multiTeam = Object.keys(round.teams).length > 1;
-    const placement = multiTeam ? (SCORE.PLACEMENT[(team.rank ?? 99) - 1] ?? 0) : 0;
-    const raw = SCORE.BASE + timeBonus + placement - team.hintsUsed * HINT_COST;
-    return Math.max(SCORE.MIN_SOLVE, raw);
   }
 
   async hint(socket: GameSocket) {

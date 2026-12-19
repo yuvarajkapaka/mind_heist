@@ -19,9 +19,12 @@ export const LIMITS = {
 /** Room code alphabet: no I/O/0/1 so codes are easy to read aloud. */
 export const ROOM_CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
 
-export const LOCKOUT_MS = 10_000;
+/** Team-wide lockout after its nth wrong answer in a round: 10 s, 20 s, then 30 s each. */
+export const lockoutMs = (wrong: number) => 10_000 * Math.min(3, Math.max(1, wrong));
+/** Points a wrong answer takes off the solve. With the lockout, this makes blind guessing a bad plan. */
+export const WRONG_COST = 100;
 export const HINT_COST = 150;
-/** Points: base for a solve + time bonus (scaled by time left) + placement bonus. */
+/** Points: base for a solve + time bonus (scaled by time left) + placement bonus - hints - wrong answers. */
 export const SCORE = {
   BASE: 500,
   TIME_BONUS_MAX: 1000,

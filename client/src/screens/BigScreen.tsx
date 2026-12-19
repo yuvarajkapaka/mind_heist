@@ -11,6 +11,8 @@ import { COPY } from '../lib/copy';
 import { toLocal, useGame } from '../state/game';
 import { useFx } from '../state/fx';
 import { screenCode } from '../lib/route';
+import { QrCode } from '../components/QrCode';
+import { initSound, play, toggleSound, useSound } from '../fx/sound';
 
 /**
  * /screen/:roomCode: a read-only spectator view for a TV or projector.
@@ -25,6 +27,7 @@ export default function BigScreen() {
   useEffect(() => {
     document.title = `MIND HEIST · ${code} · Big screen`;
   }, [code]);
+  useEffect(initSound, []);
 
   // Background mood follows the phase (RoundView drives the timer-based mood itself).
   useEffect(() => {
@@ -49,9 +52,12 @@ export default function BigScreen() {
     <div className="relative mx-auto flex min-h-dvh w-full max-w-[110rem] flex-col px-[4vw] py-[3vh]">
       <header className="flex items-center justify-between">
         <Logo small />
-        <span className="font-mono text-[clamp(0.8rem,1.2vw,1.1rem)] tracking-[0.3em] text-dim">
-          ROOM <span className="text-cyan">{code}</span>
-        </span>
+        <div className="flex items-center gap-5">
+          <SoundButton />
+          <span className="font-mono text-[clamp(0.8rem,1.2vw,1.1rem)] tracking-[0.3em] text-dim">
+            ROOM <span className="text-cyan">{code}</span>
+          </span>
+        </div>
       </header>
       <AnimatePresence mode="wait">
         <m.div
@@ -72,6 +78,20 @@ export default function BigScreen() {
   );
 }
 
+function SoundButton() {
+  const on = useSound((s) => s.on);
+  const blocked = useSound((s) => s.blocked);
+  const label = !on ? '🔇 Sound off' : blocked ? '🔈 Click for sound' : '🔊 Sound on';
+  return (
+    <button
+      onClick={toggleSound}
+      className={`h-11 rounded-xl border px-4 font-mono text-[clamp(0.75rem,1vw,0.95rem)] ${on && blocked ? 'border-gold/50 text-gold' : 'border-line text-dim'}`}
+    >
+      {label}
+    </button>
+  );
+}
+
 /** After a few seconds without a room, suggest why (re-renders only itself). */
 function SlowHint() {
   const [t0] = useState(Date.now);
@@ -86,13 +106,18 @@ function LobbyView({ code }: { code: string }) {
   const order = useGame((s) => s.order);
   const players = useGame((s) => s.players);
   const settings = useGame((s) => s.settings);
-  const joinUrl = `${location.host}/?room=${code}`;
   return (
     <div className="grid flex-1 items-center gap-[4vw] lg:grid-cols-[1.1fr_1fr]">
       <section className="flex flex-col items-center gap-[3vh] text-center lg:items-start lg:text-left">
-        <p className="label !text-[clamp(0.8rem,1.3vw,1.2rem)]">Join on your phone</p>
-        <p className="font-mono text-[clamp(1.1rem,2.4vw,2.2rem)] text-fg">{joinUrl}</p>
-        <p className="label !text-[clamp(0.8rem,1.3vw,1.2rem)]">Room code</p>
+        <div className="flex flex-col items-center gap-[2vw] sm:flex-row">
+          <QrCode text={`${location.origin}/?room=${code}`} label={`QR code to join room ${code}`} className="w-[clamp(10rem,32vh,24rem)] shrink-0" />
+          <div className="flex flex-col gap-[1.5vh]">
+            <p className="font-display text-[clamp(1.4rem,2.6vw,2.6rem)] leading-tight">Scan to join</p>
+            <p className="label !text-[clamp(0.75rem,1.1vw,1rem)]">or open</p>
+            <p className="break-all font-mono text-[clamp(0.9rem,1.3vw,1.4rem)] text-cyan">{location.host}</p>
+            <p className="label !text-[clamp(0.75rem,1.1vw,1rem)]">and enter the code</p>
+          </div>
+        </div>
         <RoomCode code={code} size="xl" />
         {settings && (
           <p className="font-mono text-[clamp(0.8rem,1.3vw,1.2rem)] text-dim">
@@ -145,6 +170,13 @@ function RoundView() {
     if (info) useFx.getState().setMood('round', start, end);
   }, [info?.index, start, end]); // eslint-disable-line react-hooks/exhaustive-deps
 
+  // Only when the round really is starting, not when the screen is opened or refreshed mid-round.
+  useEffect(() => {
+    if (Date.now() - start > 3000) return;
+    const t = setTimeout(() => play('start'), 50);
+    return () => clearTimeout(t);
+  }, [info?.index]); // eslint-disable-line react-hooks/exhaustive-deps
+
   if (!info) return null;
   const meta = PUZZLE_META[info.type];
   return (
@@ -172,6 +204,10 @@ function BigClock({ start, end }: { start: number; end: number }) {
   const now = useNow(250);
   const left = Math.max(0, end - now);
   const color = timeColor(left, end - start);
+  const secs = Math.ceil(left / 1000);
+  useEffect(() => {
+    if (secs > 0 && secs <= 10) play(secs <= 3 ? 'tickHigh' : 'tick');
+  }, [secs]);
   return (
     <TimerRing start={start} end={end} size={Math.min(260, innerWidth * 0.17)} stroke={12} color={color} pulse={left > 0 && left <= 10_000}>
       <span className="font-mono text-[clamp(1.6rem,3.6vw,3.6rem)] font-bold tabular-nums" style={{ color }}>
@@ -192,6 +228,7 @@ const TeamCard = memo(function TeamCard({ team, p }: { team: TeamInfo; p?: TeamP
     if (!p) return;
     if (p.wrong > prevWrong.current) {
       useFx.getState().red();
+      play('alarm');
       ref.current?.animate(
         [{ transform: 'translateX(0)' }, { transform: 'translateX(-10px)' }, { transform: 'translateX(8px)' }, { transform: 'translateX(-4px)' }, { transform: 'translateX(0)' }],
         { duration: 360 },
@@ -199,6 +236,7 @@ const TeamCard = memo(function TeamCard({ team, p }: { team: TeamInfo; p?: TeamP
     }
     if (p.solved && !prevSolved.current) {
       useFx.getState().gold();
+      play('unlock');
       void import('../fx/celebrate').then((m) => m.burstCelebration());
     }
     prevWrong.current = p.wrong;
@@ -253,6 +291,12 @@ function ResultView() {
   const r = useGame((s) => s.result);
   const teams = useGame((s) => s.teams);
   const deltas = useMemo(() => Object.fromEntries((r?.results ?? []).map((x) => [x.teamId, x.points])), [r]);
+  const failed = !!r && !r.results.some((x) => x.solved);
+  useEffect(() => {
+    if (!failed) return;
+    const t = setTimeout(() => play('fail'), 300);
+    return () => clearTimeout(t);
+  }, [failed, r?.index]);
   if (!r) return null;
   const winner = r.results.find((x) => x.rank === 1);
   const winTeam = teams.find((t) => t.id === winner?.teamId);
@@ -292,7 +336,10 @@ function FinalView() {
   const teams = useMemo(() => (final?.standings ?? []).map((s) => ({ id: s.teamId, name: s.name, color: s.color, score: s.score })), [final]);
   useEffect(() => {
     if (!final) return;
-    const t = setTimeout(() => void import('../fx/celebrate').then((m) => m.confetti(1.3)), 1400);
+    const t = setTimeout(() => {
+      play('fanfare');
+      void import('../fx/celebrate').then((m) => m.confetti(1.3));
+    }, 1400);
     return () => clearTimeout(t);
   }, [final]);
   if (!final) return null;

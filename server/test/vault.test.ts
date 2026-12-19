@@ -65,7 +65,7 @@ test('team chat reaches teammates; validation + rate limit', async () => {
   assert.ok(spam.some((r) => r.error === 'Slow down!'));
 });
 
-test('wrong answer -> team-wide result + 10s lockout; correct -> solve + round_end reveal', async () => {
+test('wrong answer -> team-wide result + 10s lockout, 20s the second time', async () => {
   const { a, b, c, payloads } = await startVault(3);
   const code = answerFor(payloads.flatMap((p) => p.clues));
   const wrong = code === '0000' ? '1111' : '0000';
@@ -79,6 +79,13 @@ test('wrong answer -> team-wide result + 10s lockout; correct -> solve + round_e
   const locked = await ask(a, 'submit_answer', { answer: code });
   assert.match(locked.error, /Locked out/);
   assert.equal((await ask(a, 'submit_answer', { answer: '1'.repeat(80) })).ok, false, 'oversized answer rejected');
+
+  // Second miss: a longer lockout, for the whole team.
+  await sleep(ar.lockoutUntil - ar.serverNow + 100);
+  const again = next<AnswerResult>(c, 'answer_result');
+  assert.equal((await ask(a, 'submit_answer', { answer: wrong })).correct, false);
+  const ar2 = await again;
+  assert.equal(ar2.lockoutUntil - ar2.serverNow, 20_000);
 });
 
 test('reconnect mid-round restores the same clue, chat and lockout', async () => {

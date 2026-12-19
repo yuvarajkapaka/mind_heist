@@ -1,6 +1,6 @@
 import { memo, useEffect, useRef, useState } from 'react';
 import { AnimatePresence, m } from 'motion/react';
-import { PUZZLE_META } from '@shared';
+import { lockoutMs, PUZZLE_META, WRONG_COST } from '@shared';
 import { Button, Screen } from '../components/ui';
 import { ClueCard } from '../components/ClueCard';
 import { AnswerInput } from '../components/answers';
@@ -193,11 +193,17 @@ function CrackPanel({ accent }: { accent: string }) {
   if (solved) return <Solved accent={accent} />;
 
   return (
-    <div className="relative flex flex-col gap-3">
-      <div className={locked ? 'pointer-events-none opacity-25 transition-opacity' : 'transition-opacity'}>
-        <AnswerInput spec={input} disabled={locked} onSubmit={async (a) => (await submitAnswer(a)).ok && !!useGame.getState().solved} />
+    <div className="flex flex-col gap-3">
+      {/* The lockout covers only the input; min-h keeps room for its ring over short inputs. */}
+      <div className={`relative ${locked ? 'min-h-32' : ''}`}>
+        <div className={locked ? 'pointer-events-none opacity-25 transition-opacity' : 'transition-opacity'}>
+          <AnswerInput spec={input} disabled={locked} onSubmit={async (a) => (await submitAnswer(a)).ok && !!useGame.getState().solved} />
+        </div>
+        <AnimatePresence>{locked && <Lockout until={lockoutUntil} now={now} total={lockoutMs(guesses.length)} />}</AnimatePresence>
       </div>
-      <AnimatePresence>{locked && <Lockout until={lockoutUntil} now={now} />}</AnimatePresence>
+      {guesses.length === 0 && input.kind !== 'none' && (
+        <p className="text-center font-mono text-[0.7rem] text-dim">Wrong answers cost {WRONG_COST} pts and lock your crew out</p>
+      )}
       {guesses.length > 0 && (
         <p className="font-mono text-[0.7rem] text-dim">
           Tried: {guesses.map((g, i) => (
@@ -215,7 +221,7 @@ function CrackPanel({ accent }: { accent: string }) {
   );
 }
 
-function Lockout({ until, now }: { until: number; now: number }) {
+function Lockout({ until, now, total }: { until: number; now: number; total: number }) {
   return (
     <m.div
       initial={{ opacity: 0, scale: 0.9 }}
@@ -225,10 +231,10 @@ function Lockout({ until, now }: { until: number; now: number }) {
       role="alert"
     >
       <div className="flex flex-col items-center gap-2">
-        <TimerRing start={until - 10_000} end={until} size={96} stroke={6} color="#ff3b5c" track="rgba(255,59,92,.15)">
+        <TimerRing start={until - total} end={until} size={96} stroke={6} color="#ff3b5c" track="rgba(255,59,92,.15)">
           <span className="font-mono text-3xl font-bold text-danger">{Math.ceil((until - now) / 1000)}</span>
         </TimerRing>
-        <p className="font-display text-xs uppercase tracking-widest text-danger">Alarm tripped — locked</p>
+        <p className="font-display text-xs uppercase tracking-widest text-danger">Alarm tripped · −{WRONG_COST} pts</p>
       </div>
     </m.div>
   );

@@ -5,7 +5,7 @@ A real-time multiplayer party puzzle game played on phones. Each round a puzzle 
 - **3–5 players:** one crew against the clock.
 - **6–30 players:** several crews of 3–5 race each other on the same puzzle.
 - **Puzzle types:** 🔐 Vault Code · 🧩 Broken Riddle · 🗺 Split Map · 🃏 Odd One Out · 🖼 Describe & Pick
-- **Big Screen mode** (`/screen/ROOM`) for a TV or projector: room code, live team progress, results and the podium.
+- **Big Screen mode** (`/screen/ROOM`) for a TV or projector: QR code to join, live team progress, sound effects, results and the podium.
 
 The server is the only authority. Full puzzles and answers never leave it: each client gets only its own clue cards, and the answer arrives only in the round-end payload.
 
@@ -55,7 +55,7 @@ Each tab keeps its own identity (sessionStorage), so ordinary tabs act as separa
 4. In tab 1 (the host), open **Heist setup**: rounds, timer, puzzle types, auto/manual teams. Then **Start heist**.
 5. Things to try:
    - Refresh a player tab mid-round: it rejoins and gets its own clue back.
-   - Enter a wrong answer: the whole team is locked out for 10 s.
+   - Enter a wrong answer: it costs 100 points and locks the whole team out (10 s, then 20 s, then 30 s each).
    - Buy a hint: it costs points and every teammate sees it.
    - Use 2+ manual teams to race.
 
